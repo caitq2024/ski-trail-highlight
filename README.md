@@ -145,8 +145,8 @@ your runs, shows you a `route_check` overview to confirm, and renders. Please co
 **Can it make up the copy for me?** It won't. The pros, cons and intro lines are shown exactly as you wrote them. Slopes come only from the official
 tables in `trails.json`, and when there is no official number the slope is left out.
 
-**How long does it take to render?** About 1–2 min per page on 8 cores. The author's 13-page season (two looks, plus an HD master) takes roughly
-30–60 min. `--stills-only` previews take seconds.
+**How long does it take to render?** The author's 13-page season, both looks plus HD masters, took 27 min on a 96-core machine. Expect about 1–2 min
+per page on a laptop. `--stills-only` previews take seconds.
 
 **Vertical video?** `--aspect 9:16` (or `aspect: "9:16"` in the config). The card moves to the top or bottom automatically.
 
