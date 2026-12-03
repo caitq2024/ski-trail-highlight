@@ -1,0 +1,723 @@
+{
+ "resort": "南山滑雪场 / 密云南山滑雪度假村 (Nanshan Ski Village / NAN SHAN RESORT, Miyun, Beijing)",
+ "recommended_map": "nanshanski_2026.jpg (4666x3499)",
+ "recommended_map_size": [
+  4666,
+  3499
+ ],
+ "coordinate_note": "所有 *_xy 是推荐图 4666x3499 原图像素坐标 [x,y]。label_xy = 雪道编号圆圈中心（目测网格图，±15px）；C1/C2 的 start/end 取自 ski-trail-highlight 描线结果；其余 start/end 为目测（±40px），null = 未定位。换算到 resorts/nanshan/base.jpg：base = (orig - (180,40)) * 0.6",
+ "official_summary": "官网 2026-27 雪季简介：30 条初、中、高级雪道（含猫跳、公园），3 条四人吊椅、17 条魔毯、6 条拖牵。图例正好 30 个编号：A1–A7、B1–B6、C1–C4、D1–D2、E1–E4、M1–M4、P1–P3。",
+ "legend_colors": "编号圆圈：绿=初级，浅蓝=中级，黑=高级（D/M3/M4/P3）。雪道线：绿=初级，浅蓝 (≈RGB 77,165,219)=中级，黑=高级，橙底=波浪道，浅蓝椭圆=猫跳，橙框=麦罗公园。缆车=深蓝粗线，红线=旱地雪橇。",
+ "difficulty_source": "图例编号圆圈的颜色（绿/浅蓝/黑）；E1–E4 圆圈都是浅蓝",
+ "trail_count": 30,
+ "trails": [
+  {
+   "number": "A1",
+   "name_cn": "双板初学者教学1区",
+   "name_en": "Ski Beginner's Learning Area NO.1",
+   "difficulty": "初级",
+   "length_m": 320,
+   "slope_deg": 8,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "最下方「双板教学区 Ski Learning Area」下半圈：绿色环线绕最下面一条魔毯（x≈960–2850, y≈3100–3290）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1931,
+    3156
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "A2",
+   "name_cn": "双板初学者教学2区",
+   "name_en": "Ski Beginner's Learning Area NO.2",
+   "difficulty": "初级",
+   "length_m": 320,
+   "slope_deg": 8,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "双板教学区上半圈：绿色环线绕第二条魔毯（x≈1150–2840, y≈2960–3140）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1993,
+    3002
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "A3",
+   "name_cn": "儿童双板滑雪教学道",
+   "name_en": "Kid's Ski Learning Trail",
+   "difficulty": "初级",
+   "length_m": 160,
+   "slope_deg": 6,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "双板教学区上方小环线的下半（x≈1890–2770, y≈2860–2970）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2153,
+    2947
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "A4",
+   "name_cn": "儿童单板滑雪教学道",
+   "name_en": "Kid's Snowboard Learning Trail",
+   "difficulty": "初级",
+   "length_m": 160,
+   "slope_deg": 6,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "同一小环线的上半（y≈2790–2860）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2142,
+    2802
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "A5",
+   "name_cn": "幼儿滑雪练习道",
+   "name_en": "Children's Practice Trail",
+   "difficulty": "初级",
+   "length_m": 45,
+   "slope_deg": 4,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "南山大食堂右下「儿童雪地乐园区 Kid's Snow Park」里的短绿环（x≈2940–3170, y≈2850–2890）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    3082,
+    2856
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "A6",
+   "name_cn": "单板初学者教学1区",
+   "name_en": "Snowboard Beginner's Learning Area NO.1",
+   "difficulty": "初级",
+   "length_m": 130,
+   "slope_deg": 8,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "右下「单板教学区 Snowboard Learning Area」外圈下段",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    3723,
+    2583
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "A7",
+   "name_cn": "单板初学者教学2区",
+   "name_en": "Snowboard Beginner's Learning Area NO.2",
+   "difficulty": "初级",
+   "length_m": 140,
+   "slope_deg": 7,
+   "type": "learning_area",
+   "on_map": true,
+   "map_location": "单板教学区上段环线",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    3890,
+    2393
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "B1",
+   "name_cn": "初级道",
+   "name_en": "Beginner Trail",
+   "difficulty": "初级",
+   "length_m": 120,
+   "slope_deg": 8,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "单板教学区左侧、浅蓝框（儿童雪橇道）右边的绿色环线（x≈3130–3600, y≈2510–2900）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    3487,
+    2658
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "B2",
+   "name_cn": "初级道",
+   "name_en": "Beginner Trail",
+   "difficulty": "初级",
+   "length_m": 265,
+   "slope_deg": 8,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "X-BIONIC 雪山咖啡吧右侧绿线，平行于新中级道缆车向右下，绕回到拖牵底部",
+   "start_xy": [
+    2640,
+    1820
+   ],
+   "end_xy": [
+    3080,
+    2450
+   ],
+   "label_xy": [
+    2830,
+    2076
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "起终点为目测（±40px）"
+  },
+  {
+   "number": "B3",
+   "name_cn": "初级小\"S\"道",
+   "name_en": "Beginner Small S-turn Trail",
+   "difficulty": "初级",
+   "length_m": 900,
+   "slope_deg": 9,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左侧大弧绿线：高级道循环站下方向左绕到 B3 标签（左侧山脚树林边），再向右下沿 C1 外侧到中线4人缆车下站",
+   "start_xy": [
+    1700,
+    1400
+   ],
+   "end_xy": [
+    2600,
+    2560
+   ],
+   "label_xy": [
+    928,
+    1752
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "起点目测；下段在 (2500,2530) 附近并入 C1 旁"
+  },
+  {
+   "number": "B4",
+   "name_cn": "初级大\"S\"道",
+   "name_en": "Beginner Big S-turn Trail",
+   "difficulty": "初级",
+   "length_m": 1000,
+   "slope_deg": 9,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右上大S绿线：东区（雪场顶部右侧）绕一大圈，经 B4 标签 3 处 (2453,963)/(2808,1170)/(3010,1770)，沿 M1 外侧到西区4人缆车下站",
+   "start_xy": [
+    2080,
+    950
+   ],
+   "end_xy": [
+    3390,
+    2000
+   ],
+   "label_xy": [
+    2808,
+    1170
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "3 个 B4 标签；起终点目测（±50px）"
+  },
+  {
+   "number": "B5",
+   "name_cn": "初级练习道",
+   "name_en": "Beginner Practice Trail",
+   "difficulty": "初级",
+   "length_m": 260,
+   "slope_deg": 7.5,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "高级道循环站右上「西向豁口-西区」绿线附近，B5 标签在 (2137,1055)",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2137,
+    1055
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "起终点未精确定位"
+  },
+  {
+   "number": "B6",
+   "name_cn": "后山连接道",
+   "name_en": "Backside Connector Trail",
+   "difficulty": "初级",
+   "length_m": 140,
+   "slope_deg": 6,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左上后山区下沿的绿线（钻石湖下方，E4 右侧），向左箭头",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1185,
+    1430
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "起终点未精确定位"
+  },
+  {
+   "number": "C1",
+   "name_cn": "老中级道",
+   "name_en": "Old Intermediate Trail",
+   "difficulty": "中级",
+   "length_m": 500,
+   "slope_deg": 18,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中央雪区左侧的浅蓝长弧线：中线4人缆车上站（中间站，P2 公园左上）出发，向左绕出，沿雪区左边缘向右下（C1 标签+箭头在 (1925,1990)），到中线4人缆车下站（苔露丝餐吧右上）",
+   "start_xy": [
+    1824,
+    1462
+   ],
+   "end_xy": [
+    2656,
+    2597
+   ],
+   "label_xy": [
+    1925,
+    1990
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "已在 ski-trail-highlight 描线：route key mid_old（922.5 px on base.jpg）"
+  },
+  {
+   "number": "C2",
+   "name_cn": "新中级道",
+   "name_en": "New Intermediate Trail",
+   "difficulty": "中级",
+   "length_m": 700,
+   "slope_deg": 15,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中央雪区右侧的浅蓝线：新中级道4人缆车上站出发，沿 M2 猫跳/P 公园右上边缘向右下（C2 标签 (2347,1503)），在 (2720,1735) 处 E1 波浪道从内侧分出，C2 走外侧（第二个 C2 标签 (2897,1867)），E1 在 (3160,2160) 并回，终点新中级道4人缆车下站",
+   "start_xy": [
+    1949,
+    1403
+   ],
+   "end_xy": [
+    3268,
+    2263
+   ],
+   "label_xy": [
+    2347,
+    1503
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "已描线：route key mid_new（981.0 px）。底站旁写着「新中级道 4人缆车 New Intermediate Trail Chair Lift (4p)」"
+  },
+  {
+   "number": "C3",
+   "name_cn": "西中级道",
+   "name_en": "West Intermediate Trail",
+   "difficulty": "中级",
+   "length_m": 800,
+   "slope_deg": 18,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右上浅蓝线：西区4人缆车上站附近起，经 C3 标签 (2708,1215) 向下，再沿右侧（C3 标签 (3283,1728)）到西区4人缆车下站",
+   "start_xy": [
+    2620,
+    1010
+   ],
+   "end_xy": [
+    3390,
+    1960
+   ],
+   "label_xy": [
+    2708,
+    1215
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "起终点目测（±40px）"
+  },
+  {
+   "number": "C4",
+   "name_cn": "初中级道",
+   "name_en": "Intermediate Trail",
+   "difficulty": "中级",
+   "length_m": 200,
+   "slope_deg": 12,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左上后山区（钻石湖上方）浅蓝 Z 形线，C4 标签 (1163,1168)",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1163,
+    1168
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "起终点未精确定位"
+  },
+  {
+   "number": "D1",
+   "name_cn": "高级道",
+   "name_en": "Advanced Trail",
+   "difficulty": "高级",
+   "length_m": 510,
+   "slope_deg": 30,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "山顶钟楼（双人吊椅上站 (1142,180)）向左下的黑线，D1 标签 (1013,397)；之后折回经 E3 向右下，止于高级道循环站附近黑点",
+   "start_xy": [
+    1130,
+    200
+   ],
+   "end_xy": null,
+   "label_xy": [
+    1013,
+    397
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "内侧黑线与 M3 并行，D1/M3 具体分界未核对"
+  },
+  {
+   "number": "D2",
+   "name_cn": "极限雪沟",
+   "name_en": "X-Chute",
+   "difficulty": "高级",
+   "length_m": 400,
+   "slope_deg": 35,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "山顶向左的外侧黑线（带双黑方块），D2 标签 (733,503)，沿后山左侧下到 M4 旁",
+   "start_xy": [
+    1120,
+    200
+   ],
+   "end_xy": null,
+   "label_xy": [
+    733,
+    503
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "终点未核对"
+  },
+  {
+   "number": "E1",
+   "name_cn": "波浪练习道",
+   "name_en": "Wave Practice Trail",
+   "difficulty": "中级",
+   "length_m": 150,
+   "slope_deg": 18,
+   "type": "wave",
+   "on_map": true,
+   "map_location": "C2 下段内侧、橙色波浪区内的浅蓝线；从 C2 分出（约 (2720,1735)）再并回（约 (3160,2160)）",
+   "start_xy": [
+    2735,
+    1750
+   ],
+   "end_xy": [
+    3160,
+    2160
+   ],
+   "label_xy": [
+    2850,
+    1913
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "图例圆圈浅蓝=中级"
+  },
+  {
+   "number": "E2",
+   "name_cn": "连排小波浪道",
+   "name_en": "Connected Wave Trail",
+   "difficulty": "中级",
+   "length_m": 40,
+   "slope_deg": 5,
+   "type": "wave",
+   "on_map": true,
+   "map_location": "高级道循环站左侧的小橙色波浪区",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1618,
+    1218
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "图例圆圈为浅蓝（=中级），但坡度只有 5–6°，实际偏初级；起终点未定位"
+  },
+  {
+   "number": "E3",
+   "name_cn": "中级波浪道练习区",
+   "name_en": "Intermediate Wave Practice Area",
+   "difficulty": "中级",
+   "length_m": 90,
+   "slope_deg": 6,
+   "type": "wave",
+   "on_map": true,
+   "map_location": "后山区上方的橙色波浪区（D1 下段经过）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1003,
+    935
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "E4",
+   "name_cn": "分体小波浪道",
+   "name_en": "Separated Wave Trail",
+   "difficulty": "中级",
+   "length_m": 75,
+   "slope_deg": 6,
+   "type": "wave",
+   "on_map": true,
+   "map_location": "钻石湖下方左侧小橙区（B6 旁）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    1093,
+    1378
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "图例圆圈为浅蓝（=中级），但坡度只有 5–6°，实际偏初级；起终点未定位"
+  },
+  {
+   "number": "M1",
+   "name_cn": "\"猫跳\"初级道",
+   "name_en": "Beginner Mogul Trail",
+   "difficulty": "初级",
+   "length_m": 110,
+   "slope_deg": 16,
+   "type": "mogul",
+   "on_map": true,
+   "map_location": "西区缆车左侧、B4 内侧的浅蓝椭圆",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    3188,
+    1792
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "M2",
+   "name_cn": "\"猫跳\"中级道",
+   "name_en": "Intermediate Mogul Trail",
+   "difficulty": "中级",
+   "length_m": 180,
+   "slope_deg": 16,
+   "type": "mogul",
+   "on_map": true,
+   "map_location": "中央雪区上部、新中级道缆车旁的浅蓝椭圆（C2 起点附近有一条浅蓝支线下到这里）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2252,
+    1625
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "M3",
+   "name_cn": "\"猫跳\"高级道",
+   "name_en": "Advanced Mogul Trail",
+   "difficulty": "高级",
+   "length_m": 510,
+   "slope_deg": 30,
+   "type": "mogul",
+   "on_map": true,
+   "map_location": "山顶左侧大浅蓝椭圆（D1/D2 之间）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    867,
+    487
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "M4",
+   "name_cn": "雪上技巧训练区",
+   "name_en": "Mogul Practice Area",
+   "difficulty": "高级",
+   "length_m": 180,
+   "slope_deg": 16,
+   "type": "mogul",
+   "on_map": true,
+   "map_location": "左上后山区左侧竖向浅蓝椭圆，M4 标签 (517,1038)",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    517,
+    1038
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "图例 M4 为黑圈 → 高级"
+  },
+  {
+   "number": "P1",
+   "name_cn": "公园初级练习区",
+   "name_en": "Beginner Practice Park",
+   "difficulty": "初级",
+   "length_m": 117,
+   "slope_deg": 6,
+   "type": "park",
+   "on_map": true,
+   "map_location": "麦罗公园（橙框）右下部的绿线",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2793,
+    2360
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  },
+  {
+   "number": "P2",
+   "name_cn": "公园中级练习区",
+   "name_en": "Intermediate Practice Park",
+   "difficulty": "中级",
+   "length_m": {
+    "upper": 125,
+    "lower": 220
+   },
+   "slope_deg": {
+    "upper": 8,
+    "lower": 12
+   },
+   "type": "park",
+   "on_map": true,
+   "map_location": "麦罗公园内两段浅蓝线（P2 标签 (2040,1622) 上段、(2452,2122) 下段）",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2040,
+    1622
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ],
+   "note": "上段 125m 8°，下段 220m 12°"
+  },
+  {
+   "number": "P3",
+   "name_cn": "跳台雪道",
+   "name_en": "Jumps",
+   "difficulty": "高级",
+   "length_m": 350,
+   "slope_deg": 18,
+   "type": "park",
+   "on_map": true,
+   "map_location": "麦罗公园中间的黑线，P3 标签 (2398,1925)",
+   "start_xy": null,
+   "end_xy": null,
+   "label_xy": [
+    2398,
+    1925
+   ],
+   "source": [
+    "nanshanski_2026.jpg 右上图例（编号/中英文名/长度/坡度）",
+    "nanshanski_2026.jpg 图面（官网 https://www.nanshanski.com/nsjj，2026-27 雪季页）"
+   ]
+  }
+ ],
+ "lifts": [
+  "中线4人缆车 Midline Chair Lift (4p)",
+  "新中级道4人缆车 New Intermediate Trail Chair Lift (4p)",
+  "西区4人缆车 West Area Chair Lift (4p)",
+  "高级道循环站 Loop Chair Lift Station（图上标注；山顶另有一座缆车上站，名称图上未写）",
+  "魔毯、拖牵若干"
+ ],
+ "older_numbering": "skiresort_info_2025-26.jpg（旧版手绘图，约 2013 年）用圈号：④ 老中级道 Old Intermediate Trail 500m 18°、⑥ 新中级道 New Intermediate Trail 700m 15°、⑮ 西中级道 800m 25°。长度和名字与新版 C1/C2 一致。"
+}

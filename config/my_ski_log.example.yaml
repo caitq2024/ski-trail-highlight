@@ -1,0 +1,161 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# my_ski_log.example.yaml — the author's real 2025-26 season log (the published 74.6 s film).
+# Copy it to my_ski_log.yaml, replace with your own trails and feelings, then:
+#
+#   python3 scripts/make_video.py --config config/my_ski_log.yaml              # 原特效 default look
+#   python3 scripts/make_video.py --config config/my_ski_log.yaml --style tech # 科技特效 tech look
+#
+# 这是作者本季真实的滑雪记录（已公开发布那支 74.6 s 视频的全部文案和路线）。
+# 复制成 my_ski_log.yaml，改成你自己的雪道和感受，一条命令出片。
+#
+# Structure / 结构:
+#   sections  = 阶段 (stages of your progress). Each has a colour theme, an intro card sentence and pages.
+#   pages     = one page per resort: which trails, title/subtitle, and your own pros / cons.
+#   routes    = route keys in resorts/<resort>/routes.json.
+#               "a,b"      -> ONE trail made of chained segments (a then b)
+#               [a, b]     -> SEVERAL trails highlighted on the same page
+#   feeling   = free notes for yourself / your agent; NOT rendered. Only pros / cons / intro appear in the video,
+#               and they appear word for word: write them in your own words.
+# ─────────────────────────────────────────────────────────────────────────────
+
+output:
+  dir: ../out              # relative to this file -> <repo>/out/default/ and <repo>/out/tech/
+  name: ski_trails_full    # -> ski_trails_full_mobile.mp4 (+ _master.mp4)
+  style: default           # default (原特效) | tech (科技特效); --style on the command line wins
+  aspect: "16:9"           # "16:9" | "9:16" (竖屏 for 小红书 / 抖音)
+  mobile_max_mb: 24        # size budget of the full mobile film
+  section_max_mb: 23       # size budget of each section film
+  master: true             # also write an HD master (CRF 18)
+
+defaults:
+  render: {}               # extra render.py flags for every page, e.g. {speed: 3, reveal: draw}
+
+sections:
+  # ── 🟢 Stage 1: beginner ────────────────────────────────────────────────────
+  - id: green
+    theme: green                         # cyan | lightblue | green | purple | red | gold | hard | meh
+    kicker: "双板 · 入门道"
+    intro: "这时候我学会了犁式转弯，滑行速度只能控制在30以下。"
+    tag: "双板 · 初级 ●"                  # small line on each card; trailing ● ■ ◆ ★ become the map's legend symbol
+    pages:
+      - id: wanlong
+        resort: wanlong
+        routes: changlong_to_lift
+        names: ["01 长龙道"]
+        title: "万龙 · 长龙道"
+        subtitle: "01 长龙道 · 4.16 km｜万龙滑雪场"
+        pros: "最佳体验，5公里长度适中。"
+        cons: "贵。"
+      - id: cuiyunshan
+        resort: cuiyunshan
+        routes: virgo
+        names: ["B5 处女座"]
+        title: "翠云山 · 处女座"
+        subtitle: "B5 Virgo｜翠云山银河滑雪场"
+        pros: "很有意思的一条道，长度适中。"
+        cons: "人多、窄。"
+      - id: yanqing
+        resort: yanqing_alpine
+        routes: "haituo_full,ski_out_lower"          # one long run: 海陀穿越 then 回村下
+        names: ["海陀穿越 → 回村"]
+        title: "国家高山 · 海陀穿越到底"
+        subtitle: "Haituo + Ski Out｜国家高山滑雪中心"
+        pros: "单板少，雪道极长，适合放速。"
+        cons: "道窄。"
+
+  # ── 🔵 Stage 2: half-plough → parallel ──────────────────────────────────────
+  - id: lightblue
+    theme: lightblue
+    kicker: "双板 · 半犁之后该玩"
+    intro: "半犁式进阶平行阶段，我的速度一般在40以下"
+    tag: "双板 · 中级 ■"
+    pages:
+      - id: nanshan
+        resort: nanshan
+        routes: [mid_old, mid_new]
+        names: ["老中级道 C1", "新中级道 C2"]
+        title: "南山 · 新老中级道"
+        subtitle: "C1 Old · C2 New Intermediate｜南山滑雪场"
+        cons: "短。"
+        render: {spot: 0.5}
+      - id: wanlong
+        resort: wanlong
+        routes: [yulong, youlong]
+        names: ["玉龙", "游龙"]
+        title: "万龙 · 玉龙 + 游龙"
+        subtitle: "06 玉龙道 · 03 游龙道｜万龙滑雪场"
+        pros: "游龙人超少且有意思。"
+        cons: "阴面风大很冷。"
+        render: {stagger: 0, pace_by: length}       # both share the 长龙道 ridge: draw it once, then split
+      - id: wucai
+        resort: wanlong
+        routes: wucai
+        names: ["五彩龙"]
+        title: "万龙 · 五彩龙"
+        subtitle: "30 五彩龙道｜万龙滑雪场"
+      - id: aranya
+        resort: aranya
+        routes: [A3, A4, A5, A6_full, A7, A8]
+        names: ["A3 星穹", "A4 青川", "A5 流光", "A6 风谷", "A7 飞鸟", "A8 月弦"]
+        title: "阿那亚 · 全部蓝道"
+        subtitle: "A3–A8 中级道｜阿那亚·崇礼"
+        pros: "人爆少，单板更少，纯享。"
+        cons: "道短且贵。"
+      - id: yanqing
+        resort: yanqing_alpine
+        routes: "haituo_upper,ski_out_upper"
+        names: ["海坨上段 → 回村上"]
+        title: "国家高山 · 海坨上段 + 回村上"
+        subtitle: "Haituo · Ski Out Upper｜国家高山滑雪中心"
+        tag: "双板 · 初中级"
+        pros: "单板少，雪道极长，适合放速。"
+        cons: "道窄。"
+      - id: genting
+        resort: genting
+        routes: 8E_22G_22A_lower
+        names: ["8E → 22G → 22A下段"]
+        title: "云顶 · 8E→22G→22A下段"
+        subtitle: "水杨梅 · 布勒道 · 蓝刺头下段｜云顶滑雪公园"
+        difficulty: 中级
+        cons: "人多、单板多。"
+
+  # ── 🟣 Stage 3: intermediate and up ─────────────────────────────────────────
+  - id: purple
+    theme: purple
+    kicker: "双板 · 中级以上练活路线"
+    intro: "漫长的平行进阶，速度在60以下。"
+    tag: "双板 · 中级以上 ■"
+    pages:
+      - id: wanlong
+        resort: wanlong
+        routes: [yinlong, tenglong, hailong, weilong]
+        names: ["银龙", "腾龙", "海龙", "威龙"]
+        title: "万龙 · 简单黑道"
+        subtitle: "银龙 · 腾龙 · 海龙 · 威龙｜万龙滑雪场"
+      - id: xueruyi
+        resort: xueruyi
+        routes: [A5, A6, C1, C5, C2_lower]
+        names: ["A5", "A6", "C1", "C5", ""]          # "" = draw the trail but no name tag
+        title: "雪如意 · A5 + A6 + C1 + C5"
+        subtitle: "A5 · A6 · C1 · C5｜雪如意滑雪场"
+        tag: "双板 · 中高级 ■"
+        pros: "3公里中上难度人不多。"
+        cons: "大冰面，冰面多难度比显示的更高。"
+      - id: taiwu
+        resort: thaiwoo
+        routes: waltz_4c
+        names: ["华尔兹 4C"]
+        title: "太舞 · 华尔兹"
+        subtitle: "4C Waltz｜太舞滑雪小镇"
+        tag: "双板 · 中级 ■"
+        pros: "小镇配套好。"
+        cons: "风大，雪包和冰面交替会增大难度。"
+      - id: yanqing
+        resort: yanqing_alpine
+        routes: [rainbow, rosy_clouds, rock_upper]
+        names: ["彩虹", "彩霞", "岩石雪道上段"]
+        title: "国家高山 · 彩虹 + 彩霞 + 岩石上段"
+        subtitle: "Rainbow · Rosy Clouds · Rock｜国家高山滑雪中心"
+        tag: "双板 · 高级 + 专家 ■"
+        cons: "雪硬且大冰面。"
+        render: {spot: 0.3, width: 1.0, underdim_radius: 1.7}   # short trails: tighter light, thinner glow

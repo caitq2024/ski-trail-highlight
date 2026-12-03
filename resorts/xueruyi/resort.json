@@ -1,0 +1,76 @@
+{
+ "name": "雪如意滑雪场",
+ "name_en": "Snow Ruyi Ski Resort",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://www.chonglihuaxue.cn/uploadfile/image/x/xdt/2000xryq.jpg",
+  "page": "https://www.chonglihuaxue.cn/info.asp?id=165",
+  "original_file_name": "official_overview_chonglihuaxue_2000.jpg",
+  "sha256": "f8f5cee6773b58e82bed40887aa2e6d5fe61e58679b307f296cca1413d90f372",
+  "original_size": [
+   2000,
+   1085
+  ],
+  "crop": null,
+  "scale": 1.0,
+  "base_size": [
+   2000,
+   1085
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official 《雪如意滑雪场总览》 overview map, third-party repost",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort xueruyi to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels."
+ },
+ "base_source": "official_overview_chonglihuaxue_2000.jpg (2000x1085, official 《雪如意滑雪场总览 Overview of Snow Ruyi Ski Resort》 map, reposted at https://www.chonglihuaxue.cn/uploadfile/image/x/xdt/2000xryq.jpg on https://www.chonglihuaxue.cn/info.asp?id=165). Used whole: no crop, no scale, no watermark. original_xy = base_xy. NOT the screenshot 作者 uploaded (user_upload_20261202.jpg = a 1080px phone screenshot of a later 《雪道开放计划》 poster built on the same artwork; right edge cut off).",
+ "source_crop": null,
+ "source_scale": 1.0,
+ "line_px": 5.0,
+ "crop": null,
+ "cover": [],
+ "legend": "滑雪道技能等级: green=初级道 Easiest, blue=中级道 Intermediate, red=高级道 Advanced, black=黑道 Expert. Purple = 索道 (G1/G2/G3/G5/G6), 魔毯 M1/M2, 拖牵 T1. Round badges carry the trail number; small chevrons show direction.",
+ "legend_colors_on_map": {
+  "green": "#4B9B58",
+  "blue": "#0C6C8F",
+  "red": "#D03635",
+  "purple_lift": "#962F88"
+ },
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#4B9B58"
+  },
+  "中级": {
+   "color": "#0C6C8F"
+  },
+  "高级": {
+   "color": "#D03635"
+  },
+  "专家": {
+   "color": "#141414"
+  }
+ },
+ "style": {
+  "theme": "purple"
+ },
+ "notes": "Lines ~5 px wide. Map has no watermark. On this overview A6/C1 branch off green B2 (reached from G1 top via ~70 px green + short C3 traverse) and A6 ends on green A1 ~215 px above G1 bottom; route keys A5/A6 include those green connectors (color_segments) so they run G1 top -> G1 bottom as 作者 describes. The 《雪道开放计划》 posters (作者's screenshot; 2025-11-18 version in trail_maps/xueruyi/) redraw these as single red/blue lines G1 top -> G1 bottom. Slopes: official table gives percent (坡度百分比) only; show as %, do not convert.",
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "number",
+  "format": "均坡 {official_table.avg_slope_pct}%",
+  "_note": "official overview map table: 平均坡度(百分比). Degrees on chonglihuaxue.cn are arctan conversions by a third party, not used. C2_lower is only the part after the C1/C5 merge; the table value is for the whole C2, so it is labelled C2全段.",
+  "routes": {
+   "A6": "A6",
+   "A6_blue": "A6",
+   "A6_lower_shared": "A6",
+   "A5": "A5",
+   "A5_red": "A5",
+   "C1": "C1",
+   "C5": "C5",
+   "C2": "C2",
+   "C2_lower": {
+    "trail": "C2",
+    "format": "全段 均坡 {official_table.avg_slope_pct}%"
+   }
+  }
+ }
+}

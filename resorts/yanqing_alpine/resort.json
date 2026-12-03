@@ -1,0 +1,92 @@
+{
+ "name": "国家高山滑雪中心（延庆·雪飞燕）",
+ "name_en": "Yanqing National Alpine Skiing Centre",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://gips3.baidu.com/it/u=3228664920,3133364336&fm=3074&app=3074&f=JPEG",
+  "page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4849057913749375114",
+  "original_file_name": "yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg",
+  "sha256": "d27dc66debedc10b995505972e5c046aa9ea85f4f94811bed10508eec67009dc",
+  "original_size": [
+   1594,
+   1156
+  ],
+  "crop": [
+   77,
+   51,
+   1513,
+   1097
+  ],
+  "scale": 1.0,
+  "base_size": [
+   1436,
+   1046
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official 2024-25 map, Baidu third-party repost (hand-drawn dashed frame cropped off)",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort yanqing_alpine to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels.",
+  "jpeg": {
+   "encoder": "pil",
+   "quality": 97,
+   "subsampling": 0
+  }
+ },
+ "base_source": "yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg (1594x1156, official 2024-25 map, third-party repost); cropped to x77:1513, y51:1097 (1436x1046) to remove the hand-drawn dashed frame. base coords + (77,51) = 1594 coords. The _1440 copy (no frame) = 1594 coords - (75,49).",
+ "line_px": 4.0,
+ "crop": null,
+ "cover": [],
+ "legend": "green=初级  blue★=中级  red■=高级  black☆=专家 (differs from aranya, where black=高级)",
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#7DDC3C",
+   "shape": "circle"
+  },
+  "中级": {
+   "color": "#1E3CC8"
+  },
+  "高级": {
+   "color": "#D81E1E",
+   "lift": false
+  },
+  "专家": {
+   "color": "#141414",
+   "star": true,
+   "lift": false
+  }
+ },
+ "style": {
+  "theme": "red",
+  "width": 1.6,
+  "kicker": "YANQING ALPINE · TRAIL HIGHLIGHT",
+  "note": "red theme because 作者 asked for 标红. This map's own red = 高级, so the glow runs wider (width 1.6) and hotter (red theme gains) than those lines. Thin map lines (line_px 4) -> width 1.6. For short close-up segments add --fill 0.33 --spot 0.3 on the CLI."
+ },
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "name_cn",
+  "format": "{stats_from_map_table.avg_slope}/{stats_from_map_table.max_slope}",
+  "_note": "map table gives 平均/最大坡度 in PERCENT (grade), shown as % - never convert to degrees. haituo_upper/_alt/_full are parts of 海陀穿越. rock_* keys are only parts of 岩石雪道; the table has whole-trail values only, so they are labelled 岩石全段.",
+  "routes": {
+   "rock_silkroad": {
+    "trail": "岩石雪道",
+    "format": "岩石全段 {stats_from_map_table.avg_slope}/{stats_from_map_table.max_slope}"
+   },
+   "rainbow": "彩虹雪道",
+   "rainbow_peak": "彩虹雪道",
+   "rosy_clouds": "彩霞雪道",
+   "haituo_upper": "海陀穿越",
+   "haituo_upper_alt": "海陀穿越",
+   "haituo_full": "海陀穿越",
+   "ski_out_upper": "回村雪道（上）",
+   "ski_out_lower": "回村雪道（下）",
+   "rock_upper": {
+    "trail": "岩石雪道",
+    "format": "岩石全段 {stats_from_map_table.avg_slope}/{stats_from_map_table.max_slope}"
+   },
+   "rock_upper_from_h2": {
+    "trail": "岩石雪道",
+    "format": "岩石全段 {stats_from_map_table.avg_slope}/{stats_from_map_table.max_slope}"
+   }
+  }
+ }
+}

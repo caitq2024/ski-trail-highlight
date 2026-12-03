@@ -1,0 +1,46 @@
+{
+ "name": "阿那亚·崇礼",
+ "name_en": "Aranya Chongli",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://www.chonglihuaxue.com/uploadfile/image/x/xdt/2000sxcq.jpg",
+  "page": "https://www.chonglihuaxue.com/info.asp?id=164",
+  "original_file_name": "chonglihuaxue_2026.jpg",
+  "sha256": "c932dae78db6c16bb988b412adc0f1c4da1a5787b961ca691fc81b25b8d05f49",
+  "original_size": [
+   2000,
+   1648
+  ],
+  "crop": null,
+  "scale": 1.0,
+  "base_size": [
+   2000,
+   1648
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "Aranya Chongli official trail map, reposted by a third-party travel agency site",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort aranya to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels."
+ },
+ "base_source": "chonglihuaxue_2026.jpg (2000x1648, official map, no watermark)",
+ "line_px": 9.2,
+ "crop": null,
+ "cover": [],
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "number",
+  "format": "{avg_slope_deg}°/{max_slope_deg}°",
+  "_note": "third-party agency table (chonglihuaxue.com, 帝和) 平均/最大坡度, degrees; A6 values are for the whole A6",
+  "routes": {
+   "A3": "A3",
+   "A4": "A4",
+   "A5": "A5",
+   "A6_upper": "A6",
+   "A6_lower": "A6",
+   "A6_full": "A6",
+   "A6_blue": "A6",
+   "A7": "A7",
+   "A8": "A8"
+  }
+ }
+}

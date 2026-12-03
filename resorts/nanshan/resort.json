@@ -1,0 +1,67 @@
+{
+ "name": "南山滑雪场",
+ "name_en": "Nanshan Ski Village (NAN SHAN RESORT)",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://img.wanwang.xin/contents/sitefiles2059/10295688/images/177612854.jpg",
+  "page": "https://www.nanshanski.com/nsjj",
+  "original_file_name": "nanshanski_2026.jpg",
+  "sha256": "b5b172fa7adf3124aa61724e4f9c7c1a8d0d78d45786975b7d2489e5291ab326",
+  "original_size": [
+   4666,
+   3499
+  ],
+  "crop": [
+   180,
+   40,
+   4620,
+   3499
+  ],
+  "scale": 0.6,
+  "base_size": [
+   2664,
+   2075
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official 2026-27 map on nanshanski.com",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort nanshan to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels."
+ },
+ "base_source": "nanshanski_2026.jpg (4666x3499, official 2026-27 map from nanshanski.com/nsjj). Crop x180:4620, y40:3499 (4440x3459) then resize x0.6 -> 2664x2075. original_xy = base_xy / 0.6 + (180, 40).",
+ "source_crop": [
+  180,
+  40,
+  4620,
+  3499
+ ],
+ "source_scale": 0.6,
+ "line_px": 13.0,
+ "crop": null,
+ "cover": [],
+ "legend": "green=初级, light sky-blue=中级 (C1 老中级道, C2 新中级道, C3, C4), black=高级 (D1, D2, M3, M4, P3). Lifts = thick navy lines.",
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#21A74B"
+  },
+  "中级": {
+   "color": "#4DA5DB"
+  },
+  "高级": {
+   "color": "#141414"
+  }
+ },
+ "style": {
+  "theme": "lightblue"
+ },
+ "notes": "Intermediate trail lines are ~22px wide on the 4666 original (~13px on base). They are light blue, so trace_route.py preset \"blue\" also catches navy lift lines and tree texture. routes.json was made with (a scratch script) (lightblue gate). trails.json coordinates are in 4666px original coords.",
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "number",
+  "format": "坡度 {slope_deg}°",
+  "_note": "official map legend gives one slope value per trail (degrees)",
+  "routes": {
+   "mid_old": "C1",
+   "mid_new": "C2"
+  }
+ }
+}

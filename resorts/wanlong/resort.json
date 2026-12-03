@@ -1,0 +1,80 @@
+{
+ "name": "万龙滑雪场（万龙度假天堂）",
+ "name_en": "Wanlong Paradise Resort",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://66ski.com/img/trailmap/wanlong.jpg",
+  "page": "https://66ski.com/pages/guides/wanlongguide.html",
+  "original_file_name": "66ski_wanlong_2025-10.jpg",
+  "sha256": "f4dd6b9119439de149c47c1ac5a5088f852aa91862b53cbebad4f1690176ae54",
+  "original_size": [
+   7334,
+   5018
+  ],
+  "crop": [
+   144,
+   836,
+   7194,
+   3961
+  ],
+  "scale": 0.52,
+  "base_size": [
+   3666,
+   1625
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official 2025.10 panorama map, 66ski repost",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort wanlong to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels."
+ },
+ "base_source": "66ski_wanlong_2025-10.jpg (7334x5018, official 2025.10 map, 66ski repost). Map area only: original crop x144:7194, y836:3961 (7050x3125; header banner and bottom trail-info table removed), resized by 0.52 -> 3666x1625. original_xy = base_xy / 0.52 + (144, 836).",
+ "source_crop": [
+  144,
+  836,
+  7194,
+  3961
+ ],
+ "source_scale": 0.52,
+ "line_px": 7.0,
+ "crop": null,
+ "cover": [],
+ "legend": "green=初级  blue■=中级  black◆=高级  double black◆◆=专家 (16 大奔头, 24 霜龙, 26 风龙). Lifts are thin dark-red lines.",
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#3CB43C",
+   "shape": "circle"
+  },
+  "中级": {
+   "color": "#1E6EB4"
+  },
+  "高级": {
+   "color": "#141414"
+  }
+ },
+ "notes": "trails.json label_xy are in 7334px original coords (convert with the formula above). routes.json tenglong has color_segments (blue upper 0-285.8px, black after).",
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "name_cn",
+  "format": "{avg_max_slope}",
+  "_note": "official table 平均/最大坡度 (avg/max, degrees). Chained keys show the main named trail: yulong/youlong include the shared 01 长龙道 ridge but show 玉龙道/游龙道; changlong_to_lift includes the 05 卧龙道 run-out but shows 长龙道. jinlong (default) includes the 玉龙道 lower half to the lift base, matching the official 金龙道 length, so it shows the 金龙道 figure.",
+  "routes": {
+   "yinlong": "银龙道",
+   "tenglong": "腾龙道",
+   "hailong": "海龙道",
+   "yulong": "玉龙道",
+   "yulong_blue": "玉龙道",
+   "youlong": "游龙道",
+   "youlong_east": "游龙道",
+   "youlong_blue": "游龙道",
+   "changlong": "长龙道",
+   "changlong_to_lift": "长龙道",
+   "wucai": "五彩龙道",
+   "wucai_from_summit": "五彩龙道",
+   "yunlong": "云龙道",
+   "yunlong_from_summit": "云龙道",
+   "jinlong": "金龙道",
+   "jinlong_upper": "金龙道",
+   "weilong": "威龙道"
+  }
+ }
+}

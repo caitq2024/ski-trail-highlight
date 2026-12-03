@@ -1,0 +1,71 @@
+{
+ "name": "太舞滑雪小镇",
+ "name_en": "Thaiwoo Ski Resort",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://www.skiresort.com/fileadmin/_processed_/83/38/81/19/77da8f343f.jpg",
+  "page": "https://www.skiresort.com/en/ski-resort/thaiwoo/trail-map/",
+  "original_file_name": "skiresort_info_2025-26.jpg",
+  "sha256": "019108b85b403756e1a027a0932dfa790eee3557918a2097b3ed938e40e6c7fc",
+  "original_size": [
+   2375,
+   1323
+  ],
+  "crop": null,
+  "scale": 1.0,
+  "base_size": [
+   2375,
+   1323
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official Thaiwoo hand-painted map, skiresort.info repost (season 2025/26)",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort thaiwoo to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels."
+ },
+ "base_source": "skiresort_info_2025-26.jpg (2375x1323, official Thaiwoo hand-painted trail map, skiresort.info repost labelled season 2025/26; see SOURCES.md there). Used whole: no crop, no scale, no watermark (legend box bottom-left is part of the artwork). original_xy = base_xy.",
+ "source_crop": null,
+ "source_scale": 1.0,
+ "line_px": 3.5,
+ "crop": null,
+ "cover": [],
+ "legend": "Ski Trail Ability Level 滑雪道技能等级: green ●=初级道 Easiest, blue ■=中级道 Intermediate, black ◆=高级道 Advanced, double black ◆◆=专业道 Professional. Lifts = thin red lines; dashed blue with arrow = 滑雪道动线 Piste Moving Lines.",
+ "legend_colors_on_map": {
+  "green_symbol": "#00A339",
+  "blue_symbol": "#2B74C3",
+  "blue_trail_line": "#14487A",
+  "black": "#1E1D1D",
+  "red_lift": "#BC1728"
+ },
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#00A339",
+   "shape": "circle"
+  },
+  "中级": {
+   "color": "#2B74C3"
+  },
+  "高级": {
+   "color": "#141414"
+  },
+  "专家": {
+   "color": "#141414",
+   "star": true,
+   "lift": false,
+   "_note": "map legend calls it 专业道 Professional (double black diamond); renderer has no double-diamond shape, uses the 专家 star square"
+  }
+ },
+ "style": {
+  "theme": "purple"
+ },
+ "notes": "Trail lines are thin (~3 px dark-blue core #14487A on 2375 px). Labels sit ON the line (line is replaced by the text), so label stretches are fixed splines (fit:false) in trace_spec. 4C crosses the red 4索 lift line near (1398,557). trails.json coords are in this same 2375 px space. 作者's 「萨莎」 = map label 「Salsa-莎萨-■-4J」 (two labels: upper (870-995,120-165), lower vertical (805-860,655-770)); no other 萨莎/莎萨/Salsa label on the map.",
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "number",
+  "format": "{avg_max_slope}",
+  "_note": "平均/最大坡度（度）from chonglihuaxue.com/info.asp?id=238 2026-27 trail table (third-party agency 帝和, page cites 张家口崇礼太舞山地度假小镇 as source; lengths match trails.json). The degree values look like arctan of round percents (e.g. 14.6°=26%, 20.3°=37%), but no percent original was found; shown as given. thaiwoo.com unreachable, not cross-checked.",
+  "routes": {
+   "waltz_4c": "4C",
+   "salsa_4j": "4J"
+  }
+ }
+}

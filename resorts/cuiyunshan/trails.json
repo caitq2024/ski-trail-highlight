@@ -1,0 +1,270 @@
+{
+  "resort": "翠云山银河滑雪场 Cuiyunshan Galaxy Ski Resort（崇礼）",
+  "recommended_map": "official_trail_status_2023-12-29.png",
+  "recommended_map_size": [
+    1873,
+    1068
+  ],
+  "coordinate_note": "map_location 里的 (x,y) 是推荐图 1873×1068 像素坐标，人工目视估计，误差约 ±20px",
+  "lift_note": "A缆车在图上是一根清楚的紫色竖线（约 x=780，从 y≈75 到 570）；B缆车在这一版里被淡化/抹去（只剩隐约的灰色斜线和褪色的“缆车站B”），可能当天没开",
+  "stats_note": "stats_from_map_table 是从图底部表格的小字读出来的（雪道长度/平均宽度/平均坡度），个别数字可能读错",
+  "trail_count": 14,
+  "trails": [
+    {
+      "name_cn": "天蝎座",
+      "name_en": "Scorpio",
+      "number": "B1",
+      "old_number_on_skiresortinfo_map": "A1",
+      "difficulty": "中级",
+      "on_map": true,
+      "map_location": "蓝线；从顶部A缆车站向右，沿山上部横切（经过 (1005,158)、(1220,198) 两个交汇点），在最右侧 (1415,335) 一带大弯折回，再斜向左下到底部 (1055,518) 交汇点。徽标位置 (905,130)、(1393,265)、(1325,465)",
+      "stats_from_map_table": {
+        "length_m": 1538,
+        "avg_width_m": 31,
+        "avg_slope_deg": 10.8
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "双鱼座",
+      "name_en": "Pisces",
+      "number": "B2",
+      "old_number_on_skiresortinfo_map": "B2",
+      "difficulty": "中级",
+      "on_map": true,
+      "map_location": "蓝线；右半部中下段，从右侧 (1415,335) 斜向左下到 (1070,475)。徽标 (1262,405)",
+      "stats_from_map_table": {
+        "length_m": 260,
+        "avg_width_m": 44,
+        "avg_slope_deg": 16.7
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "巨蟹座",
+      "name_en": "Cancer",
+      "number": "B3",
+      "old_number_on_skiresortinfo_map": "B3",
+      "difficulty": "中级",
+      "on_map": true,
+      "map_location": "蓝线；右半部中段，从 (1265,230) 交汇点斜向左下到 (1070,420)。徽标 (1190,335)",
+      "stats_from_map_table": {
+        "length_m": 405,
+        "avg_width_m": 37,
+        "avg_slope_deg": 24.7
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "金牛座",
+      "name_en": "Taurus",
+      "number": "B4",
+      "old_number_on_skiresortinfo_map": "B4",
+      "difficulty": "高级",
+      "on_map": true,
+      "map_location": "黑线；中上部，从 (1220,198) 交汇点斜向左下到 (995,302)。徽标 (1155,240)",
+      "stats_from_map_table": {
+        "length_m": 222,
+        "avg_width_m": 35,
+        "avg_slope_deg": 22.3
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "处女座",
+      "name_en": "Virgo",
+      "number": "B5",
+      "old_number_on_skiresortinfo_map": "A5",
+      "difficulty": "初级",
+      "on_map": true,
+      "map_location": "绿线；从A缆车山顶站左侧 (715,95) 出发，先在中上部走一段之字形（徽标 (880,205)、(960,270)），再沿中轴线经 (1065,420)、(1055,518) 一路下到底部 (950,580) 雪具大厅一带。全场最长（1860m），整条都可见，最适合做高光",
+      "stats_from_map_table": {
+        "length_m": 1860,
+        "avg_width_m": 35,
+        "avg_slope_deg": 9.1
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "摩羯座",
+      "name_en": "Capricorn",
+      "number": "A6",
+      "old_number_on_skiresortinfo_map": "A6",
+      "difficulty": "中级",
+      "on_map": true,
+      "map_location": "蓝线；从A缆车山顶站左下侧下来（徽标 (727,175)），沿A缆车线左侧往下，下段徽标 (835,410)，最后到A缆车底站 (780,570) 附近",
+      "stats_from_map_table": {
+        "length_m": 892,
+        "avg_width_m": 14,
+        "avg_slope_deg": 16.2
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ],
+      "note": "平均宽度的小字读作 14m，可能有误"
+    },
+    {
+      "name_cn": "射手座",
+      "name_en": "Sagittarius",
+      "number": "A7",
+      "old_number_on_skiresortinfo_map": "A7",
+      "difficulty": "高级",
+      "on_map": true,
+      "map_location": "黑线；左中部的短黑道，从 (845,300) 斜向左下到 (697,397)，就在A缆车线左侧。徽标 (815,335)",
+      "stats_from_map_table": {
+        "length_m": 166,
+        "avg_width_m": 40,
+        "avg_slope_deg": 24.2
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "白羊座",
+      "name_en": "Aries",
+      "number": "A8",
+      "old_number_on_skiresortinfo_map": "A8",
+      "difficulty": "中级",
+      "on_map": true,
+      "map_location": "蓝线；左侧，从 (742,208) 交汇点往下到 (665,480)。徽标 (688,330)",
+      "stats_from_map_table": {
+        "length_m": 688,
+        "avg_width_m": 51,
+        "avg_slope_deg": 15.1
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "狮子座",
+      "name_en": "Leo",
+      "number": "A9",
+      "old_number_on_skiresortinfo_map": "A9",
+      "difficulty": "高级",
+      "on_map": true,
+      "map_location": "黑线；最左侧向外鼓的大弧，从 (742,208) 交汇点往左绕下，回到 (665,480)。徽标 (552,383)",
+      "stats_from_map_table": {
+        "length_m": 623,
+        "avg_width_m": 24,
+        "avg_slope_deg": 16.2
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "双子座",
+      "name_en": "Gemini",
+      "number": "B10",
+      "old_number_on_skiresortinfo_map": "B10",
+      "difficulty": "初级",
+      "on_map": true,
+      "map_location": "绿线；底部右侧初级区，最下面那条魔毯道。徽标 (1058,600)",
+      "stats_from_map_table": {
+        "length_m": 235,
+        "avg_width_m": 100,
+        "avg_slope_deg": 8
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "天秤座",
+      "name_en": "Libra",
+      "number": "B11",
+      "old_number_on_skiresortinfo_map": "B11",
+      "difficulty": "初级",
+      "on_map": true,
+      "map_location": "绿线；底部右侧初级区，双子座上方。徽标 (1178,545)",
+      "stats_from_map_table": {
+        "length_m": 235,
+        "avg_width_m": 100,
+        "avg_slope_deg": 8
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ]
+    },
+    {
+      "name_cn": "水瓶座",
+      "name_en": "Aquarius",
+      "number": "B12",
+      "old_number_on_skiresortinfo_map": "A12（旧图上是左中部的一条中级蓝道）",
+      "difficulty": "初级（儿童区）",
+      "on_map": true,
+      "map_location": "底部右侧儿童区。徽标 (1285,568)，旁边有红字“全天封道”",
+      "stats_from_map_table": {
+        "length_m": 235,
+        "avg_width_m": 100,
+        "avg_slope_deg": 8
+      },
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）",
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ],
+      "note": "旧版 skiresort.info 图上 A12 水瓶座位置不同，疑似改位"
+    },
+    {
+      "name_cn": "滑进滑出",
+      "name_en": "Ski-in/Ski-out",
+      "number": "",
+      "old_number_on_skiresortinfo_map": null,
+      "difficulty": "连接道（未分级）",
+      "on_map": true,
+      "map_location": "红线，标号 1–6；从初级区右侧 (1335,560) 往下，经“滑进滑出”标识 (1340,620)，到星澜谷公寓和闸机 (1215,800)",
+      "source": [
+        "官方《雪道开放计划》2023-12-29 版（official_trail_status_2023-12-29.png，图上的雪道和底部表格）",
+        "2024-25 官方开放计划海报（douyin_note_2024-25.jpg）"
+      ]
+    },
+    {
+      "name_cn": "飞马座（滑雪公园）",
+      "name_en": "Pegasus (terrain park)",
+      "number": "A13",
+      "old_number_on_skiresortinfo_map": "A13",
+      "difficulty": null,
+      "on_map": false,
+      "map_location": "推荐图上没有；只在旧版 skiresort.info 图的左中部（红色斜线区）",
+      "source": [
+        "skiresort.info 旧版雪道图（skiresortinfo_2025-26.jpg）"
+      ],
+      "note": "2023-24 和 2024-25 的官方开放计划都没列，可能已取消"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# trail maps are downloaded at run time (copyright of the resorts) — never commit them
+resorts/*/base*.jpg
+resorts/*/base*.png
+resorts/*/original/
+resorts/*/route_check*.png
+# outputs
+out/
+route_check/
+*.mp4
+!docs/preview/*.mp4
+# python
+__pycache__/
+*.pyc
+.venv/
+# personal logs (keep the example + template)
+config/my_ski_log.yaml
+config/*.local.yaml
+.env

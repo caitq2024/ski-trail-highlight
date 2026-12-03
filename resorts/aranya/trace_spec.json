@@ -1,0 +1,1274 @@
+{
+ "image": "base.jpg",
+ "tracer": "scripts/trace_multi.py (skill v0.5; reproduces routes.json exactly, 2026-12-02)",
+ "notes": "Guide points: eyeballed on zoom crops of the 1311x1080 upload, scaled x1.52555/y1.52593 to base.jpg (chonglihuaxue_2026.jpg, 2000x1648, no watermark), then snapped by trace_route.py. Map draws trails as strokes broken by direction arrows; each break = new stroke.",
+ "routes": {
+  "A6_upper": {
+   "label": "A6 风谷 Whisper Valley（上段：山顶→2号索道顶站）",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       1290.2,
+       198.8
+      ],
+      [
+       1203.7,
+       369.3
+      ]
+     ],
+     "deg": 1,
+     "pin_start": true,
+     "half": 9.0
+    },
+    {
+     "guide": [
+      [
+       1188.4,
+       393.7
+      ],
+      [
+       1078.6,
+       578.3
+      ]
+     ],
+     "deg": 1,
+     "half": 9.0
+    }
+   ]
+  },
+  "A5": {
+   "label": "A5 流光 Lost Hours",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       997.2,
+       639.0
+      ],
+      [
+       843.6,
+       811.8
+      ]
+     ],
+     "deg": 1,
+     "pin_start": true,
+     "half": 9.0
+    },
+    {
+     "guide": [
+      [
+       823.8,
+       833.2
+      ],
+      [
+       511.0,
+       1287.8
+      ]
+     ],
+     "deg": 2,
+     "pin_end": true,
+     "half": 9.0
+    }
+   ]
+  }
+ },
+ "routes_percolor": {
+  "_note": "Routes whose strokes change colour (A6 blue->black). scripts/trace_route.py v0.2 only supports one colour per route, so these are NOT in \"routes\" (re-running trace_route.py would otherwise overwrite A6_lower with the old short blue-only version). Traced 2026-12-02 with a wrapper ((a scratch script)) that imports fit_stroke/weight_map and uses the per-stroke \"color\". The v0.1 A6_lower spec (blue only, (1078.6,578.3)->(924.5,848.4), ended inside the arrowhead, no black section) was replaced.",
+  "A6_lower": {
+   "label": "A6 风谷 Whisper Valley（下段：2号索道顶站旁→蓝线箭头→黑色高级段→黑圈终点）",
+   "color": "blue",
+   "difficulty": "高级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       1081.6,
+       580.0
+      ],
+      [
+       936.0,
+       840.0
+      ]
+     ],
+     "deg": 1,
+     "half": 9.0,
+     "color": "blue"
+    },
+    {
+     "guide": [
+      [
+       913.5,
+       874.5
+      ],
+      [
+       757.5,
+       1147.5
+      ]
+     ],
+     "deg": 1,
+     "half": 9.0,
+     "color": "black",
+     "pin_end": true
+    }
+   ]
+  },
+  "A6_full": {
+   "label": "A6 风谷 Whisper Valley（整条：山顶蓝圈→黑圈终点，上段中级蓝、下段高级黑）",
+   "color": "blue",
+   "difficulty": "高级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       1290.2,
+       198.8
+      ],
+      [
+       1203.7,
+       369.3
+      ]
+     ],
+     "deg": 1,
+     "pin_start": true,
+     "half": 9.0,
+     "color": "blue"
+    },
+    {
+     "guide": [
+      [
+       1188.4,
+       393.7
+      ],
+      [
+       936.0,
+       840.0
+      ]
+     ],
+     "deg": 1,
+     "half": 9.0,
+     "color": "blue"
+    },
+    {
+     "guide": [
+      [
+       913.5,
+       874.5
+      ],
+      [
+       757.5,
+       1147.5
+      ]
+     ],
+     "deg": 1,
+     "half": 9.0,
+     "color": "black",
+     "pin_end": true
+    }
+   ]
+  }
+ },
+ "routes_track": {
+  "_note": "2026-12-02 lightblue batch (all blue trails). Traced with (a scratch script) (copy of the (a scratch script) wrapper: imports scripts/trace_route.py read-only; adds per-stroke colour, 'mode':'track' dense centroid tracking, 'fit':false fixed splines). Plain trace_route.py ignores these keys, so they live outside \"routes\". Guides = per-row colour-gated centroids (scan), end circles from HoughCircles. A4 here REPLACES the v0.1 deg-5 draft (which drifted ~0.7 px mean / 1.8 px p95); the draft spec was moved to \"superseded\" so re-running trace_route.py no longer overwrites A4.",
+  "A3": {
+   "label": "A3 星穹 Star Dome（2号索道顶站左侧蓝圈 → A1 与 A4 之间的小圈）",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_start": true,
+     "pin_end": true,
+     "guide": [
+      [
+       1052.5,
+       537.5
+      ],
+      [
+       1025,
+       554.6
+      ],
+      [
+       1000,
+       569.9
+      ],
+      [
+       975,
+       585.2
+      ],
+      [
+       950,
+       600.5
+      ],
+      [
+       925,
+       615.9
+      ],
+      [
+       900,
+       631.2
+      ],
+      [
+       875,
+       646.6
+      ],
+      [
+       850,
+       661.9
+      ],
+      [
+       825,
+       677.2
+      ],
+      [
+       800,
+       692.5
+      ],
+      [
+       775,
+       707.9
+      ],
+      [
+       750,
+       723.1
+      ],
+      [
+       725,
+       738.4
+      ],
+      [
+       700,
+       753.8
+      ],
+      [
+       675,
+       769.1
+      ],
+      [
+       650,
+       784.5
+      ],
+      [
+       625,
+       799.8
+      ],
+      [
+       599.5,
+       815.5
+      ]
+     ],
+     "note": "one straight stroke, no direction arrow on the map; ■ marker (894,614) above the line and the 「A3 星穹 Star Dome」 text below it are beside, not on, the line; start = upper-left of the two blue circles left of 索道2 top (Hough (1052.5,537.5) r9.6), end = small circle (599.5,815.5)"
+    }
+   ]
+  },
+  "A4": {
+   "label": "A4 青川 Crystal Creek（2号索道顶站第二个蓝圈 → 雪场底部）",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_start": true,
+     "guide": [
+      [
+       1070.5,
+       549.5
+      ],
+      [
+       1063.2,
+       556
+      ],
+      [
+       1038.5,
+       576
+      ],
+      [
+       1014.2,
+       596
+      ],
+      [
+       990,
+       616
+      ],
+      [
+       965.9,
+       636
+      ],
+      [
+       942,
+       656
+      ],
+      [
+       918.4,
+       676
+      ],
+      [
+       895,
+       696
+      ],
+      [
+       871.9,
+       716
+      ],
+      [
+       849.3,
+       736
+      ],
+      [
+       826.8,
+       756
+      ],
+      [
+       804.7,
+       776
+      ],
+      [
+       793,
+       786
+      ]
+     ],
+     "note": "start = lower-right blue circle at 索道2 top (Hough (1070.5,549.5)); stroke ends before the arrowhead (tip ~(777,804))"
+    },
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_end": true,
+     "guide": [
+      [
+       767.5,
+       812.5
+      ],
+      [
+       764.7,
+       815
+      ],
+      [
+       749.4,
+       830
+      ],
+      [
+       734.9,
+       845
+      ],
+      [
+       720.9,
+       860
+      ],
+      [
+       707.4,
+       875
+      ],
+      [
+       694.2,
+       890
+      ],
+      [
+       681.5,
+       905
+      ],
+      [
+       668.9,
+       920
+      ],
+      [
+       656.8,
+       935
+      ],
+      [
+       644.9,
+       950
+      ],
+      [
+       633.4,
+       965
+      ],
+      [
+       622.1,
+       980
+      ],
+      [
+       610.9,
+       995
+      ],
+      [
+       600.1,
+       1010
+      ],
+      [
+       589.6,
+       1025
+      ],
+      [
+       579.1,
+       1040
+      ],
+      [
+       569.7,
+       1054
+      ],
+      [
+       560.6,
+       1068
+      ],
+      [
+       551.6,
+       1082
+      ],
+      [
+       542.9,
+       1096
+      ],
+      [
+       534.3,
+       1110
+      ],
+      [
+       526.1,
+       1124
+      ],
+      [
+       518.1,
+       1138
+      ],
+      [
+       514.2,
+       1145
+      ],
+      [
+       505.9,
+       1160
+      ],
+      [
+       498.2,
+       1175
+      ],
+      [
+       490.5,
+       1190
+      ],
+      [
+       483.4,
+       1205
+      ],
+      [
+       476.5,
+       1220
+      ],
+      [
+       469.9,
+       1235
+      ],
+      [
+       463.5,
+       1250
+      ],
+      [
+       455.5,
+       1271.5
+      ]
+     ],
+     "note": "v0.4 re-trace (dense track instead of the v0.1 deg-5 poly, which drifted ~1 px): after the arrow the line bends gently; 「A4 青川 Crystal Creek」 runs left of the line and 「A5 流光」 right of it (both off the line); end circle Hough (455.5,1271.5)"
+    }
+   ]
+  },
+  "A6_blue": {
+   "label": "A6 风谷 Whisper Valley（蓝色中级部分：山顶蓝圈 → 2号索道顶站旁 → 第二个蓝箭头尖 = 蓝转黑处）",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_start": true,
+     "guide": [
+      [
+       1290.2,
+       198.8
+      ],
+      [
+       1287.6,
+       205
+      ],
+      [
+       1280.1,
+       221
+      ],
+      [
+       1271.8,
+       237
+      ],
+      [
+       1263.7,
+       253
+      ],
+      [
+       1255.7,
+       269
+      ],
+      [
+       1247.5,
+       285
+      ],
+      [
+       1239.4,
+       301
+      ],
+      [
+       1231,
+       317
+      ],
+      [
+       1222.7,
+       333
+      ],
+      [
+       1214.3,
+       349
+      ],
+      [
+       1205.5,
+       365.5
+      ]
+     ],
+     "note": "same start as A6_upper/A6_full (start circle (1290.2,198.8)); stops before the first arrowhead (y~370-393)"
+    },
+    {
+     "fit": false,
+     "guide": [
+      [
+       1187.61,
+       393.7
+      ],
+      [
+       1151.03,
+       458
+      ],
+      [
+       1115.75,
+       520
+      ],
+      [
+       1091.86,
+       562
+      ],
+      [
+       1012.8,
+       701
+      ],
+      [
+       933.7,
+       840
+      ],
+      [
+       919.47,
+       865
+      ]
+     ],
+     "note": "after the first arrow the blue is one straight line: least-squares x = 1411.599 - 0.568932*y over 111 clean rows (y458-840, excluding the 索道2 sign y520-562), residual max 0.30 px. Fixed (not fitted) because 索道1 (orange) runs on the line at y~400-455 and the 「索道2」 sign covers it at y~525-560. Ends at the tip of the second blue arrow (918,865); the black 高级 section starts ~6 px below (916,871)."
+    }
+   ]
+  },
+  "A7": {
+   "label": "A7 飞鸟 Free Bird（1号索道右侧蓝圈 → 1号索道下站旁蓝圈）",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_start": true,
+     "guide": [
+      [
+       1250.5,
+       406.5
+      ],
+      [
+       1242.4,
+       415
+      ],
+      [
+       1237.5,
+       430
+      ],
+      [
+       1229.7,
+       445
+      ],
+      [
+       1221.8,
+       460
+      ],
+      [
+       1213.8,
+       475
+      ],
+      [
+       1205.8,
+       490
+      ],
+      [
+       1201,
+       498
+      ]
+     ],
+     "note": "start circle Hough (1250.5,406.5) r11; stroke stops before the arrowhead (tip ~(1187,526))"
+    },
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "guide": [
+      [
+       1179.5,
+       543
+      ],
+      [
+       1177.6,
+       545
+      ],
+      [
+       1169.6,
+       560
+      ],
+      [
+       1161.9,
+       575
+      ],
+      [
+       1154.1,
+       590
+      ],
+      [
+       1146.3,
+       605
+      ],
+      [
+       1138.5,
+       620
+      ],
+      [
+       1130.6,
+       635
+      ],
+      [
+       1122.7,
+       650
+      ],
+      [
+       1114.9,
+       665
+      ],
+      [
+       1107,
+       680
+      ],
+      [
+       1099.2,
+       695
+      ],
+      [
+       1091.3,
+       710
+      ],
+      [
+       1083.5,
+       725
+      ],
+      [
+       1075.6,
+       740
+      ],
+      [
+       1067.8,
+       755
+      ],
+      [
+       1060,
+       770
+      ],
+      [
+       1052.1,
+       785
+      ],
+      [
+       1044.3,
+       800
+      ],
+      [
+       1036.5,
+       815
+      ],
+      [
+       1028.6,
+       830
+      ],
+      [
+       1020.8,
+       845
+      ],
+      [
+       1012.9,
+       860
+      ],
+      [
+       1005.3,
+       875
+      ],
+      [
+       997.3,
+       890
+      ],
+      [
+       989.5,
+       905
+      ],
+      [
+       981.6,
+       920
+      ],
+      [
+       973.8,
+       935
+      ],
+      [
+       965.9,
+       950
+      ],
+      [
+       958,
+       965
+      ],
+      [
+       950.2,
+       980
+      ],
+      [
+       942.4,
+       995
+      ]
+     ],
+     "note": "■ marker (1187,566) + 「A7 飞鸟 Free Bird」 label (x+25..+60) are beside the line"
+    },
+    {
+     "fit": false,
+     "guide": [
+      [
+       942.4,
+       995
+      ],
+      [
+       899.3,
+       1077.5
+      ],
+      [
+       856.2,
+       1160
+      ]
+     ],
+     "note": "索道1 (orange) runs on top of the blue line here and its cabin icon sits on it at ~(876,1135) -> fixed straight segment (line is straight: rows 995 and 1160..1280 are collinear within 0.2 px)"
+    },
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_end": true,
+     "guide": [
+      [
+       856.2,
+       1160
+      ],
+      [
+       848.3,
+       1175
+      ],
+      [
+       840.5,
+       1190
+      ],
+      [
+       832.6,
+       1205
+      ],
+      [
+       824.8,
+       1220
+      ],
+      [
+       817,
+       1235
+      ],
+      [
+       809.2,
+       1250
+      ],
+      [
+       801.3,
+       1265
+      ],
+      [
+       793.4,
+       1280
+      ],
+      [
+       781.5,
+       1303.5
+      ]
+     ],
+     "note": "end circle Hough (781.5,1303.5), next to 索道1 bottom station"
+    }
+   ]
+  },
+  "A8": {
+   "label": "A8 月弦 Crescent（最右侧蓝圈 → 右侧大弧 → 魔毯区3 左侧蓝圈）",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_start": true,
+     "guide": [
+      [
+       1301.5,
+       377.5
+      ],
+      [
+       1301.7,
+       392
+      ],
+      [
+       1305.8,
+       404
+      ],
+      [
+       1308.8,
+       416
+      ],
+      [
+       1312.1,
+       428
+      ],
+      [
+       1316.1,
+       440
+      ],
+      [
+       1320.6,
+       452
+      ],
+      [
+       1325.6,
+       464
+      ],
+      [
+       1331.4,
+       476
+      ],
+      [
+       1337.6,
+       488
+      ],
+      [
+       1344.9,
+       500
+      ],
+      [
+       1353.5,
+       512
+      ],
+      [
+       1363.8,
+       524
+      ],
+      [
+       1375.3,
+       536
+      ],
+      [
+       1385,
+       546
+      ]
+     ],
+     "note": "start circle Hough (1301.5,377.5) r11; stroke stops before the arrowhead (tip ~(1408,568))"
+    },
+    {
+     "mode": "track",
+     "half": 6.0,
+     "sigma": 6,
+     "pin_end": true,
+     "guide": [
+      [
+       1417,
+       576.5
+      ],
+      [
+       1422,
+       580
+      ],
+      [
+       1432.3,
+       590
+      ],
+      [
+       1443,
+       600
+      ],
+      [
+       1453.1,
+       610
+      ],
+      [
+       1462.2,
+       620
+      ],
+      [
+       1470.1,
+       630
+      ],
+      [
+       1476.8,
+       640
+      ],
+      [
+       1482.1,
+       650
+      ],
+      [
+       1485.9,
+       660
+      ],
+      [
+       1488.3,
+       670
+      ],
+      [
+       1489.2,
+       680
+      ],
+      [
+       1488.7,
+       690
+      ],
+      [
+       1486.6,
+       700
+      ],
+      [
+       1483.2,
+       710
+      ],
+      [
+       1479.5,
+       720
+      ],
+      [
+       1475,
+       730
+      ],
+      [
+       1470,
+       740
+      ],
+      [
+       1462.9,
+       750
+      ],
+      [
+       1455.8,
+       760
+      ],
+      [
+       1449,
+       770
+      ],
+      [
+       1442,
+       780
+      ],
+      [
+       1434.7,
+       790
+      ],
+      [
+       1427.3,
+       800
+      ],
+      [
+       1419.6,
+       810
+      ],
+      [
+       1411.7,
+       820
+      ],
+      [
+       1403.6,
+       830
+      ],
+      [
+       1395.5,
+       840
+      ],
+      [
+       1387.1,
+       850
+      ],
+      [
+       1378.7,
+       860
+      ],
+      [
+       1370.1,
+       870
+      ],
+      [
+       1361.5,
+       880
+      ],
+      [
+       1352.6,
+       890
+      ],
+      [
+       1343.7,
+       900
+      ],
+      [
+       1334.9,
+       910
+      ],
+      [
+       1325.8,
+       920
+      ],
+      [
+       1316.7,
+       930
+      ],
+      [
+       1307.5,
+       940
+      ],
+      [
+       1298.3,
+       950
+      ],
+      [
+       1289,
+       960
+      ],
+      [
+       1279.7,
+       970
+      ],
+      [
+       1270.4,
+       980
+      ],
+      [
+       1261,
+       990
+      ],
+      [
+       1251.6,
+       1000
+      ],
+      [
+       1242,
+       1010
+      ],
+      [
+       1232.7,
+       1020
+      ],
+      [
+       1223.2,
+       1030
+      ],
+      [
+       1213.6,
+       1040
+      ],
+      [
+       1204.2,
+       1050
+      ],
+      [
+       1194.7,
+       1060
+      ],
+      [
+       1184.9,
+       1070
+      ],
+      [
+       1175,
+       1080
+      ],
+      [
+       1164.9,
+       1090
+      ],
+      [
+       1154.6,
+       1100
+      ],
+      [
+       1144.2,
+       1110
+      ],
+      [
+       1133.9,
+       1120
+      ],
+      [
+       1123.3,
+       1130
+      ],
+      [
+       1112.9,
+       1140
+      ],
+      [
+       1102.2,
+       1150
+      ],
+      [
+       1091.5,
+       1160
+      ],
+      [
+       1080.7,
+       1170
+      ],
+      [
+       1070,
+       1180
+      ],
+      [
+       1059,
+       1190
+      ],
+      [
+       1047.6,
+       1200
+      ],
+      [
+       1035.9,
+       1210
+      ],
+      [
+       1023.4,
+       1220
+      ],
+      [
+       1010.2,
+       1230
+      ],
+      [
+       996.8,
+       1240
+      ],
+      [
+       982.9,
+       1250
+      ],
+      [
+       968.4,
+       1260
+      ],
+      [
+       953.3,
+       1270
+      ],
+      [
+       938.1,
+       1280
+      ],
+      [
+       922.2,
+       1290
+      ],
+      [
+       906.1,
+       1300
+      ],
+      [
+       888.6,
+       1310
+      ],
+      [
+       871.4,
+       1320
+      ],
+      [
+       854.5,
+       1329.5
+      ]
+     ],
+     "note": "big right-hand arc, then one long line down-left; ■ markers (1504,697),(1265,1012) and both 「A8 月弦 Crescent」 labels are beside the line; end circle Hough (854.5,1329.5), left of 魔毯区3"
+    }
+   ]
+  }
+ },
+ "superseded": {
+  "A4_v01_draft": {
+   "label": "A4 青川 Crystal Creek",
+   "color": "blue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       1070.9,
+       549.3
+      ],
+      [
+       785.7,
+       788.9
+      ]
+     ],
+     "deg": 1,
+     "pin_start": true,
+     "half": 9.0
+    },
+    {
+     "guide": [
+      [
+       767.4,
+       808.7
+      ],
+      [
+       640.7,
+       946.1
+      ],
+      [
+       541.6,
+       1098.7
+      ],
+      [
+       455.5,
+       1271.5
+      ]
+     ],
+     "deg": 5,
+     "pin_end": true,
+     "half": 9.0
+    }
+   ],
+   "status": "draft: lower stroke ~0.5px drift in places, re-verify before use"
+  }
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "resort": "阿那亚·崇礼 / 阿那亚拾雪川滑雪场 (Aranya Chongli / Shixuechuan, Chongli)",
+ "recommended_map": "chonglihuaxue_2026.jpg (2000x1648)",
+ "recommended_map_size": [
+  2000,
+  1648
+ ],
+ "coordinate_note": "所有 *_xy 为推荐图 2000x1648 像素坐标 [x,y]，目测带网格裁图估计，误差约±15px；start=起点圈，end=终点圈/线端，label=雪道名文字中心。换算到 user_upload_xhs_20261202.jpg (1311x1080) 乘以 0.6555",
+ "official_summary": "第三方旅行社表：8条雪道，总长约5公里（2条初级、6条中级）；官网 aranya.cc 崇礼页无雪道数据。",
+ "difficulty_source": "初/中级分级来自 chonglihuaxue.com 表，与图上绿圈/蓝方块符号一致；A6下段的高级（黑线+黑钻）只来自图面，表中未单列",
+ "vertical_note": "没有找到任何来源给出各雪道落差，vertical_m 全部为 null（未编造）",
+ "trail_count": 8,
+ "trails": [
+  {
+   "number": "A1",
+   "name_cn": "晴空",
+   "name_en": "Blue Sky",
+   "difficulty": "初级",
+   "length_m": 1200,
+   "avg_slope_deg": 6.6,
+   "max_slope_deg": 8,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "最左侧长绿线：山顶1号索道上站左侧绿圈起，向左下斜穿全山（箭头约(875,460)），在(663,645)绿圈与A2汇合，再弯向下到左下雪场底部",
+   "start_xy": [
+    1255,
+    178
+   ],
+   "end_xy": [
+    421,
+    1267
+   ],
+   "label_xy": [
+    1020,
+    300
+   ],
+   "note": "全场最长雪道；初级",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A2",
+   "name_cn": "沐风",
+   "name_en": "Breeze",
+   "difficulty": "初级",
+   "length_m": 230,
+   "avg_slope_deg": 8,
+   "max_slope_deg": 9.6,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中部短绿线：2号索道上站旁绿圈起，先向左（箭头约(990,502)），再弧形向左下汇入A1的绿圈(663,645)",
+   "start_xy": [
+    1060,
+    515
+   ],
+   "end_xy": [
+    663,
+    645
+   ],
+   "label_xy": [
+    830,
+    570
+   ],
+   "note": "终点汇入A1，之后沿A1下山",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A3",
+   "name_cn": "星穹",
+   "name_en": "Star Dome",
+   "difficulty": "中级",
+   "length_m": 270,
+   "avg_slope_deg": 10.8,
+   "max_slope_deg": 15.6,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "2号索道上站左侧蓝圈起，向左下的短蓝线，止于A1与A4之间的小圈(600,815)",
+   "start_xy": [
+    1053,
+    538
+   ],
+   "end_xy": [
+    600,
+    815
+   ],
+   "label_xy": [
+    800,
+    670
+   ],
+   "note": "中级道中最短",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A4",
+   "name_cn": "青川",
+   "name_en": "Crystal Creek",
+   "difficulty": "中级",
+   "length_m": 560,
+   "avg_slope_deg": 9.6,
+   "max_slope_deg": 11.3,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "2号索道上站第二个蓝圈起，向左下长蓝线（箭头约(780,800)），紧贴A1右侧下到雪场底部",
+   "start_xy": [
+    1070,
+    550
+   ],
+   "end_xy": [
+    455,
+    1271
+   ],
+   "label_xy": [
+    610,
+    950
+   ],
+   "note": "",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A5",
+   "name_cn": "流光",
+   "name_en": "Lost Hours",
+   "difficulty": "中级",
+   "length_m": 500,
+   "avg_slope_deg": 15.1,
+   "max_slope_deg": 16.7,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "2号索道左侧的蓝圈(997,639)起，向左下平行于A4（箭头约(840,820)），止于底部(511,1288)",
+   "start_xy": [
+    997,
+    639
+   ],
+   "end_xy": [
+    511,
+    1288
+   ],
+   "label_xy": [
+    650,
+    1040
+   ],
+   "note": "平均坡度15.1°，中级道里最陡",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A6",
+   "name_cn": "风谷",
+   "name_en": "Whisper Valley",
+   "difficulty": "中级（下段高级）",
+   "length_m": 700,
+   "avg_slope_deg": 12.4,
+   "max_slope_deg": 15.6,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "山顶1号索道上站右侧蓝圈起，沿1号索道左侧向左下（箭头约(1200,375)），穿过2号索道上站一带继续下行，到约(915,870)箭头处转为黑色粗线（高级段），止于黑圈(757,1147)；图上A6标签出现两次：上段约(1160,400)，下段约(890,890)",
+   "start_xy": [
+    1288,
+    198
+   ],
+   "end_xy": [
+    757,
+    1147
+   ],
+   "label_xy": [
+    1160,
+    400
+   ],
+   "segments": [
+    {
+     "part": "upper",
+     "difficulty": "中级",
+     "color": "blue",
+     "start_xy": [
+      1288,
+      198
+     ],
+     "end_xy": [
+      915,
+      870
+     ],
+     "label_xy": [
+      1160,
+      400
+     ],
+     "symbol_xy": [
+      1232,
+      282
+     ],
+     "desc": "山顶→中段，蓝线，经2号索道上站附近"
+    },
+    {
+     "part": "lower",
+     "difficulty": "高级",
+     "color": "black",
+     "start_xy": [
+      912,
+      875
+     ],
+     "end_xy": [
+      757,
+      1147
+     ],
+     "label_xy": [
+      890,
+      890
+     ],
+     "symbol_xy": [
+      815,
+      995
+     ],
+     "desc": "下段黑色粗线（黑钻符号约(815,995)），止于黑圈(757,1147)，下方接魔毯区2上端附近"
+    }
+   ],
+   "note": "来源表只把A6列为中级道；图上下段画成黑线+黑钻（高级），以图面为准标“下段高级”。高级段长度来源未给出。",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A7",
+   "name_cn": "飞鸟",
+   "name_en": "Free Bird",
+   "difficulty": "中级",
+   "length_m": 830,
+   "avg_slope_deg": 9.6,
+   "max_slope_deg": 13.5,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "1号索道右侧蓝圈(1250,407)起，向左下（箭头约(1195,515)），平行于1号索道右侧一直下到底部1号索道下站旁(782,1303)；A7标签出现两次（约(1140,670)和(960,1060)）",
+   "start_xy": [
+    1250,
+    407
+   ],
+   "end_xy": [
+    782,
+    1303
+   ],
+   "label_xy": [
+    1140,
+    670
+   ],
+   "note": "",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "number": "A8",
+   "name_cn": "月弦",
+   "name_en": "Crescent",
+   "difficulty": "中级",
+   "length_m": 800,
+   "avg_slope_deg": 9.6,
+   "max_slope_deg": 12.4,
+   "vertical_m": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "最右侧蓝线：蓝圈(1302,378)起向右下弧（箭头约(1395,560)），沿右侧大弧转向左下，经(1260,1020)下到底部魔毯区3左侧(856,1330)；A8标签出现两次（约(1480,760)和(1180,1100)）",
+   "start_xy": [
+    1302,
+    378
+   ],
+   "end_xy": [
+    856,
+    1330
+   ],
+   "label_xy": [
+    1480,
+    760
+   ],
+   "note": "",
+   "source": [
+    "https://www.chonglihuaxue.com/info.asp?id=164 (第三方旅行社'帝和'整理，日期2026-6-11；同表见 info.asp?id=234，2026-9-18，2026-27雪季页；长度/平均坡度/最大坡度/初中级分级)",
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  }
+ ],
+ "lifts": [
+  {
+   "name_cn": "1号索道",
+   "name_en": "Lift 1",
+   "type": "lift",
+   "on_map": true,
+   "bottom_xy": [
+    790,
+    1330
+   ],
+   "top_xy": [
+    1250,
+    210
+   ],
+   "map_location": "橙红细线，从底部中央（索道1标牌约(790,1335)，儿童娱雪区左上）直上山顶，止于A1/A6起点之间的索道1标牌(1250,215)",
+   "note": "线上同时画有吊厢(Gondola)和吊椅(Chairlift)图标（约(875,1135)、(983,877)、(1088,620)），图面未说明是否为吊椅吊厢混挂；未编造",
+   "source": [
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "name_cn": "2号索道",
+   "name_en": "Lift 2",
+   "type": "lift",
+   "on_map": true,
+   "bottom_xy": [
+    600,
+    1238
+   ],
+   "top_xy": [
+    1100,
+    540
+   ],
+   "map_location": "橙红细线，从左下A5与A6之间的索道2标牌(600,1240)向右上，止于中站索道2标牌(1095,540)（A2/A3/A4起点）",
+   "note": "线上有吊椅/吊厢图标（约(700,1092)、(995,675)）；只到中站",
+   "source": [
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "name_cn": "魔毯区1",
+   "name_en": "Moving Carpet 1",
+   "type": "magic_carpet",
+   "on_map": true,
+   "start_xy": [
+    343,
+    1026
+   ],
+   "end_xy": [
+    386,
+    1232
+   ],
+   "map_location": "最左侧A1外侧的绿色短虚线（带绿圈和箭头）",
+   "note": "",
+   "source": [
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "name_cn": "魔毯区2",
+   "name_en": "Moving Carpet 2",
+   "type": "magic_carpet",
+   "on_map": true,
+   "start_xy": [
+    626,
+    1350
+   ],
+   "end_xy": [
+    740,
+    1168
+   ],
+   "map_location": "A5与A7之间、2号索道右侧的绿色斜线，上端接近A6黑段终点",
+   "note": "",
+   "source": [
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  },
+  {
+   "name_cn": "魔毯区3",
+   "name_en": "Moving Carpet 3",
+   "type": "magic_carpet",
+   "on_map": true,
+   "start_xy": [
+    1115,
+    1392
+   ],
+   "end_xy": [
+    915,
+    1367
+   ],
+   "map_location": "底部右侧、儿童娱雪区右边的绿色短线，箭头向左",
+   "note": "",
+   "source": [
+    "chonglihuaxue_2026.jpg 图面标注（中英文名/编号/难度符号/箭头）"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2967 @@
+{
+ "image": "base.jpg",
+ "tracer": "scripts/trace_multi.py (skill v0.5; reproduces routes.json exactly, 2026-12-02)",
+ "notes": "base.jpg = 1594px repost cropped to [77:1513, 51:1097] (x0,y0 offset 77,51 vs the uncropped 1594x1156 file; 1:1 scale, same content as the _1440 copy offset by -2,-2). Map legend: green=初 blue=中 red=高 black=专家. rock_silkroad = black 岩石雪道 between the two crossings with green 海陀穿越 (upper long line -> lower loop), label 「岩石雪道 Rock」 sits on it; the black label box hides the line for ~45px, the fit bridges it.",
+ "routes": {
+  "rock_silkroad": {
+   "label": "丝绸之路 Silk Road（岩石雪道段：上段海陀穿越交叉 → 下段海陀穿越交叉，中间平台上方）",
+   "color": "black",
+   "difficulty": "专家",
+   "strokes": [
+    {
+     "guide": [
+      [
+       623.5,
+       193.5
+      ],
+      [
+       638.0,
+       209.5
+      ]
+     ],
+     "deg": 1,
+     "half": 5.0,
+     "note": "upper visible part: from the upper green 海陀穿越 crossing (green hides black y191-196) past the star marker"
+    },
+    {
+     "guide": [
+      [
+       677.5,
+       243.0
+      ],
+      [
+       700.5,
+       266.5
+      ]
+     ],
+     "deg": 1,
+     "half": 5.0,
+     "note": "lower visible part below the label box, ends inside the lower green loop crossing (green hides black y265-267)"
+    }
+   ],
+   "bridge_note": "the black 「岩石雪道 Rock」 label box hides the line between y~211 and y~243; the auto tangent-matched cubic bridge spans it"
+  },
+  "rainbow": {
+   "label": "彩虹雪道 Rainbow",
+   "color": "red",
+   "difficulty": "高级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       745.5,
+       226.5
+      ],
+      [
+       757.5,
+       203
+      ]
+     ],
+     "deg": 1,
+     "half": 3.5,
+     "note": "left leg: from the D-lift top station / green 海陀穿越 crossing up to the apex (drawn uphill on the map; included by coordinator decision)"
+    },
+    {
+     "guide": [
+      [
+       758.5,
+       202.5
+      ],
+      [
+       766,
+       212
+      ],
+      [
+       779,
+       229.5
+      ]
+     ],
+     "deg": 2,
+     "half": 4.0,
+     "note": "upper visible part: from the apex (peak right of D lift top) down-right to the top edge of the 「彩虹雪道 Rainbow」 label"
+    },
+    {
+     "guide": [
+      [
+       808,
+       266.5
+      ],
+      [
+       822,
+       281
+      ],
+      [
+       840,
+       295.5
+      ]
+     ],
+     "deg": 2,
+     "half": 4.0,
+     "note": "below the label down to the junction with the black line right of 竞技结束区"
+    }
+   ],
+   "bridge_note": "Whole red line: left leg from the D-lift top station / green 海陀穿越 (base 745,226) up to the apex, sharp turn at the apex (tiny auto bridge, matches the map corner), then down-right; the 「彩虹雪道 Rainbow」 label hides y~230-265 (auto cubic bridge). Left leg included by coordinator decision 2026-12-02."
+  },
+  "rosy_clouds": {
+   "label": "彩霞雪道 Rosy Clouds",
+   "color": "red",
+   "difficulty": "高级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       700.5,
+       238
+      ],
+      [
+       716,
+       245.5
+      ]
+     ],
+     "deg": 1,
+     "half": 4.0,
+     "note": "from the green 海陀穿越 loop (inner edge) to the 「彩霞雪道 Rosy clouds」 label"
+    },
+    {
+     "guide": [
+      [
+       762,
+       275
+      ],
+      [
+       780,
+       282
+      ],
+      [
+       794,
+       286
+      ]
+     ],
+     "deg": 2,
+     "half": 4.0,
+     "note": "below the label to where the red hands over to the blue line just right of the C-lift-bottom pin"
+    }
+   ],
+   "bridge_note": "the red 「彩霞雪道 Rosy clouds」 label box hides the line between x~717 and x~761; auto cubic bridge. End = where the red hands over to the blue line just right of the C-lift-bottom pin."
+  },
+  "rainbow_peak": {
+   "label": "彩虹雪道 Rainbow（备选：从山尖起）",
+   "color": "red",
+   "difficulty": "高级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       758.5,
+       202.5
+      ],
+      [
+       766,
+       212
+      ],
+      [
+       779,
+       229.5
+      ]
+     ],
+     "deg": 2,
+     "half": 4.0,
+     "note": "upper visible part: from the apex (peak right of D lift top) down-right to the top edge of the 「彩虹雪道 Rainbow」 label"
+    },
+    {
+     "guide": [
+      [
+       808,
+       266.5
+      ],
+      [
+       822,
+       281
+      ],
+      [
+       840,
+       295.5
+      ]
+     ],
+     "deg": 2,
+     "half": 4.0,
+     "note": "below the label down to the junction with the black line right of 竞技结束区"
+    }
+   ],
+   "bridge_note": "Alternative: same as rainbow but starting at the apex (no left leg)."
+  },
+  "haituo_upper": {
+   "label": "海陀穿越 Haituo · 上段（雪飞燕山顶 → 中间平台）",
+   "color": "green",
+   "difficulty": "初级",
+   "tracer": "scripts/trace_multi.py (was (a scratch script))",
+   "strokes": [
+    {
+     "guide": [
+      [
+       656,
+       86
+      ],
+      [
+       640,
+       87.5
+      ],
+      [
+       628,
+       91.5
+      ],
+      [
+       620,
+       97
+      ],
+      [
+       615,
+       104
+      ],
+      [
+       608,
+       109
+      ],
+      [
+       595,
+       110
+      ],
+      [
+       582,
+       110
+      ],
+      [
+       575,
+       112
+      ],
+      [
+       578,
+       116.5
+      ],
+      [
+       595,
+       118
+      ],
+      [
+       610,
+       120
+      ],
+      [
+       604,
+       124.5
+      ],
+      [
+       585,
+       125
+      ],
+      [
+       565,
+       125
+      ],
+      [
+       551,
+       126.5
+      ],
+      [
+       556,
+       130.5
+      ],
+      [
+       570,
+       132.5
+      ],
+      [
+       582,
+       134.5
+      ],
+      [
+       575,
+       137
+      ],
+      [
+       555,
+       136.5
+      ],
+      [
+       535,
+       136
+      ],
+      [
+       528,
+       137.5
+      ],
+      [
+       536,
+       141.5
+      ],
+      [
+       547,
+       145.5
+      ],
+      [
+       547.5,
+       149
+      ],
+      [
+       546,
+       152
+      ],
+      [
+       542,
+       154
+      ],
+      [
+       539.5,
+       156
+      ],
+      [
+       535.5,
+       158
+      ],
+      [
+       533,
+       161
+      ],
+      [
+       528,
+       166
+      ]
+     ],
+     "fit": false,
+     "note": "summit (雪飞燕/C-gondola top) zig-zag scribble: thick marker strokes overlap into one blob, spline through the traverse centres (up-stubs at 607,87 and 577,100 skipped)"
+    },
+    {
+     "guide": [
+      [
+       528,
+       166
+      ],
+      [
+       520,
+       167
+      ],
+      [
+       510,
+       169
+      ],
+      [
+       500,
+       169.5
+      ],
+      [
+       490,
+       170
+      ],
+      [
+       480,
+       170.5
+      ],
+      [
+       470,
+       171
+      ],
+      [
+       460,
+       172
+      ],
+      [
+       450,
+       174
+      ],
+      [
+       442,
+       175.5
+      ]
+     ],
+     "fit": false,
+     "note": "along T-bar H2 from the H2 top station (black Rock apex 535,163) down to the H2 bottom; column-centre spline (track/fit got pulled by the thick lower strand and the pink 「索道H2」 label at x470-490)"
+    },
+    {
+     "guide": [
+      [
+       442,
+       175.5
+      ],
+      [
+       438.5,
+       176.5
+      ],
+      [
+       443,
+       178.5
+      ],
+      [
+       452,
+       179.5
+      ]
+     ],
+     "fit": false,
+     "note": "sharp hairpin at H2 bottom where the lower 海陀穿越 strand leaves the H2 line (瑞雪 green continues left to H1)"
+    },
+    {
+     "guide": [
+      [
+       452,
+       179.5
+      ],
+      [
+       488,
+       185.5
+      ],
+      [
+       516,
+       188
+      ]
+     ],
+     "deg": 2,
+     "half": 3.5,
+     "note": "lower strand to the 「海陀穿越 Haituo」 label (green dot at 488,186 rejected as outlier)"
+    },
+    {
+     "guide": [
+      [
+       516,
+       188
+      ],
+      [
+       536,
+       190.5
+      ],
+      [
+       556,
+       192.5
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the green 「海陀穿越 Haituo」 label box x~517-555"
+    },
+    {
+     "guide": [
+      [
+       556,
+       192.5
+      ],
+      [
+       600,
+       196
+      ],
+      [
+       623,
+       198
+      ],
+      [
+       660,
+       201
+      ],
+      [
+       700,
+       203
+      ],
+      [
+       722,
+       202.5
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "long traverse right, crosses black 岩石 at ~623,197 (= rock_silkroad start)"
+    },
+    {
+     "guide": [
+      [
+       722,
+       202.5
+      ],
+      [
+       727,
+       199
+      ],
+      [
+       730,
+       194
+      ],
+      [
+       733,
+       188
+      ],
+      [
+       737,
+       182.5
+      ],
+      [
+       745,
+       180
+      ],
+      [
+       752,
+       180
+      ],
+      [
+       749,
+       184
+      ],
+      [
+       746,
+       189
+      ],
+      [
+       744.5,
+       195
+      ],
+      [
+       742.5,
+       202
+      ],
+      [
+       741.5,
+       209
+      ],
+      [
+       741.5,
+       215
+      ],
+      [
+       742.5,
+       221
+      ],
+      [
+       739,
+       227.5
+      ]
+     ],
+     "fit": false,
+     "note": "inverted-U wiggle next to the C-gondola cabin icon: up the outer leg, over the top, down the inner leg x~744 to the D-lift top station (right hook to 762,192 is a dead-end spur, skipped)"
+    },
+    {
+     "guide": [
+      [
+       739,
+       227.5
+      ],
+      [
+       725,
+       230
+      ],
+      [
+       708,
+       232
+      ],
+      [
+       694,
+       233.5
+      ]
+     ],
+     "mode": "track",
+     "half": 4.5,
+     "note": "traverse left above the 彩霞 label"
+    },
+    {
+     "guide": [
+      [
+       694,
+       233.5
+      ],
+      [
+       690,
+       235
+      ],
+      [
+       692,
+       240
+      ]
+     ],
+     "fit": false,
+     "note": "hairpin turning down"
+    },
+    {
+     "guide": [
+      [
+       692,
+       240
+      ],
+      [
+       697,
+       247
+      ],
+      [
+       702,
+       255
+      ],
+      [
+       705,
+       262
+      ],
+      [
+       703,
+       267.5
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "down to the lower 岩石 crossing just above the 中间平台 label (= rock_silkroad end 700.3,266.7)"
+    },
+    {
+     "guide": [
+      [
+       703,
+       267.5
+      ],
+      [
+       702,
+       275
+      ],
+      [
+       705,
+       283
+      ],
+      [
+       711,
+       290
+      ],
+      [
+       720,
+       293.5
+      ],
+      [
+       734,
+       291.5
+      ],
+      [
+       748,
+       290
+      ],
+      [
+       758,
+       293
+      ],
+      [
+       767,
+       294.5
+      ],
+      [
+       775,
+       294
+      ]
+     ],
+     "fit": false,
+     "note": "link to the 中间平台 pin (C-gondola bottom / B2 top): hidden under the opaque orange 「中间平台」 capsule (x<714), then a green band is visible THROUGH the translucent icon boxes (x716-760, y289-296) running to the pin; this is where 回村上 (blue) starts"
+    }
+   ],
+   "bridge_note": "Split candidate A: summit → 2nd 岩石 crossing (base 703,268, visible) → last ~85px to the 中间平台 pin (base 775,294) = start of 回村上. That last link is under the 中间平台 label (opaque capsule + translucent icon boxes showing a green band), so its exact path is estimated."
+  },
+  "haituo_upper_alt": {
+   "label": "海陀穿越 Haituo · 上段备选（山顶 → 瑞雪雪道汇合处）",
+   "color": "green",
+   "difficulty": "初级",
+   "tracer": "scripts/trace_multi.py (was (a scratch script))",
+   "strokes": [
+    {
+     "guide": [
+      [
+       656,
+       86
+      ],
+      [
+       640,
+       87.5
+      ],
+      [
+       628,
+       91.5
+      ],
+      [
+       620,
+       97
+      ],
+      [
+       615,
+       104
+      ],
+      [
+       608,
+       109
+      ],
+      [
+       595,
+       110
+      ],
+      [
+       582,
+       110
+      ],
+      [
+       575,
+       112
+      ],
+      [
+       578,
+       116.5
+      ],
+      [
+       595,
+       118
+      ],
+      [
+       610,
+       120
+      ],
+      [
+       604,
+       124.5
+      ],
+      [
+       585,
+       125
+      ],
+      [
+       565,
+       125
+      ],
+      [
+       551,
+       126.5
+      ],
+      [
+       556,
+       130.5
+      ],
+      [
+       570,
+       132.5
+      ],
+      [
+       582,
+       134.5
+      ],
+      [
+       575,
+       137
+      ],
+      [
+       555,
+       136.5
+      ],
+      [
+       535,
+       136
+      ],
+      [
+       528,
+       137.5
+      ],
+      [
+       536,
+       141.5
+      ],
+      [
+       547,
+       145.5
+      ],
+      [
+       547.5,
+       149
+      ],
+      [
+       546,
+       152
+      ],
+      [
+       542,
+       154
+      ],
+      [
+       539.5,
+       156
+      ],
+      [
+       535.5,
+       158
+      ],
+      [
+       533,
+       161
+      ],
+      [
+       528,
+       166
+      ]
+     ],
+     "fit": false,
+     "note": "summit (雪飞燕/C-gondola top) zig-zag scribble: thick marker strokes overlap into one blob, spline through the traverse centres (up-stubs at 607,87 and 577,100 skipped)"
+    },
+    {
+     "guide": [
+      [
+       528,
+       166
+      ],
+      [
+       520,
+       167
+      ],
+      [
+       510,
+       169
+      ],
+      [
+       500,
+       169.5
+      ],
+      [
+       490,
+       170
+      ],
+      [
+       480,
+       170.5
+      ],
+      [
+       470,
+       171
+      ],
+      [
+       460,
+       172
+      ],
+      [
+       450,
+       174
+      ],
+      [
+       442,
+       175.5
+      ]
+     ],
+     "fit": false,
+     "note": "along T-bar H2 from the H2 top station (black Rock apex 535,163) down to the H2 bottom; column-centre spline (track/fit got pulled by the thick lower strand and the pink 「索道H2」 label at x470-490)"
+    },
+    {
+     "guide": [
+      [
+       442,
+       175.5
+      ],
+      [
+       438.5,
+       176.5
+      ],
+      [
+       443,
+       178.5
+      ],
+      [
+       452,
+       179.5
+      ]
+     ],
+     "fit": false,
+     "note": "sharp hairpin at H2 bottom where the lower 海陀穿越 strand leaves the H2 line (瑞雪 green continues left to H1)"
+    },
+    {
+     "guide": [
+      [
+       452,
+       179.5
+      ],
+      [
+       488,
+       185.5
+      ],
+      [
+       516,
+       188
+      ]
+     ],
+     "deg": 2,
+     "half": 3.5,
+     "note": "lower strand to the 「海陀穿越 Haituo」 label (green dot at 488,186 rejected as outlier)"
+    },
+    {
+     "guide": [
+      [
+       516,
+       188
+      ],
+      [
+       536,
+       190.5
+      ],
+      [
+       556,
+       192.5
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the green 「海陀穿越 Haituo」 label box x~517-555"
+    },
+    {
+     "guide": [
+      [
+       556,
+       192.5
+      ],
+      [
+       600,
+       196
+      ],
+      [
+       623,
+       198
+      ],
+      [
+       660,
+       201
+      ],
+      [
+       700,
+       203
+      ],
+      [
+       722,
+       202.5
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "long traverse right, crosses black 岩石 at ~623,197 (= rock_silkroad start)"
+    },
+    {
+     "guide": [
+      [
+       722,
+       202.5
+      ],
+      [
+       727,
+       199
+      ],
+      [
+       730,
+       194
+      ],
+      [
+       733,
+       188
+      ],
+      [
+       737,
+       182.5
+      ],
+      [
+       745,
+       180
+      ],
+      [
+       752,
+       180
+      ],
+      [
+       749,
+       184
+      ],
+      [
+       746,
+       189
+      ],
+      [
+       744.5,
+       195
+      ],
+      [
+       742.5,
+       202
+      ],
+      [
+       741.5,
+       209
+      ],
+      [
+       741.5,
+       215
+      ],
+      [
+       742.5,
+       221
+      ],
+      [
+       739,
+       227.5
+      ]
+     ],
+     "fit": false,
+     "note": "inverted-U wiggle next to the C-gondola cabin icon: up the outer leg, over the top, down the inner leg x~744 to the D-lift top station (right hook to 762,192 is a dead-end spur, skipped)"
+    },
+    {
+     "guide": [
+      [
+       739,
+       227.5
+      ],
+      [
+       725,
+       230
+      ],
+      [
+       708,
+       232
+      ],
+      [
+       694,
+       233.5
+      ]
+     ],
+     "mode": "track",
+     "half": 4.5,
+     "note": "traverse left above the 彩霞 label"
+    },
+    {
+     "guide": [
+      [
+       694,
+       233.5
+      ],
+      [
+       690,
+       235
+      ],
+      [
+       692,
+       240
+      ]
+     ],
+     "fit": false,
+     "note": "hairpin turning down"
+    },
+    {
+     "guide": [
+      [
+       692,
+       240
+      ],
+      [
+       697,
+       247
+      ],
+      [
+       702,
+       255
+      ],
+      [
+       705,
+       262
+      ],
+      [
+       703,
+       267.5
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "down to the lower 岩石 crossing just above the 中间平台 label (= rock_silkroad end 700.3,266.7)"
+    },
+    {
+     "guide": [
+      [
+       703,
+       267.5
+      ],
+      [
+       698,
+       272
+      ],
+      [
+       690,
+       275.5
+      ],
+      [
+       680,
+       277
+      ]
+     ],
+     "fit": false,
+     "note": "hook left below the Rock crossing"
+    },
+    {
+     "guide": [
+      [
+       680,
+       277
+      ],
+      [
+       662,
+       269
+      ],
+      [
+       645,
+       260
+      ],
+      [
+       628,
+       252
+      ],
+      [
+       614,
+       249
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the diagonal green 「海陀穿越 Haituo」 label (x~610-680)"
+    },
+    {
+     "guide": [
+      [
+       614,
+       249
+      ],
+      [
+       600,
+       250
+      ],
+      [
+       588,
+       251.5
+      ],
+      [
+       584,
+       256
+      ],
+      [
+       584,
+       263
+      ],
+      [
+       578,
+       266
+      ],
+      [
+       566,
+       265.5
+      ],
+      [
+       556,
+       262.5
+      ],
+      [
+       551,
+       262
+      ],
+      [
+       552,
+       270
+      ],
+      [
+       554,
+       280
+      ],
+      [
+       554.5,
+       291
+      ]
+     ],
+     "fit": false,
+     "note": "small zig-zag left of the 中间平台 (labels/blobs, spline through centres)"
+    },
+    {
+     "guide": [
+      [
+       554.5,
+       291
+      ],
+      [
+       565,
+       302
+      ],
+      [
+       577,
+       314
+      ],
+      [
+       589,
+       326
+      ],
+      [
+       596,
+       335
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the second diagonal 「海陀穿越 Haituo」 label (x~555-600, y~294-340)"
+    },
+    {
+     "guide": [
+      [
+       596,
+       335
+      ],
+      [
+       580,
+       335
+      ],
+      [
+       560,
+       334.5
+      ],
+      [
+       540,
+       334.5
+      ],
+      [
+       520,
+       333.5
+      ],
+      [
+       506,
+       331.5
+      ],
+      [
+       497,
+       330
+      ],
+      [
+       499,
+       336
+      ],
+      [
+       503,
+       341
+      ],
+      [
+       506.5,
+       346
+      ]
+     ],
+     "fit": false,
+     "note": "traverse left to a hairpin, then down to where the red 瑞雪 run-out (from 483,350) merges"
+    }
+   ],
+   "bridge_note": "Split candidate B: continues past the 中间平台 through the left-side zig-zag to the merge with the red 瑞雪 run-out (base 506,346); below it the line is shared with the downhill finish run to 竞速结束区/VIP (possible 竞技段)."
+  },
+  "ski_out_upper": {
+   "label": "回村雪道（上） Ski Out (upper)",
+   "color": "blue",
+   "difficulty": "中级",
+   "tracer": "scripts/trace_multi.py (was (a scratch script))",
+   "strokes": [
+    {
+     "guide": [
+      [
+       776,
+       293
+      ],
+      [
+       788,
+       291
+      ],
+      [
+       801,
+       289
+      ]
+     ],
+     "fit": false,
+     "note": "start at the 中间平台 / C-gondola-bottom pin (blue visible either side of the pin; 彩霞 red hands over here)"
+    },
+    {
+     "guide": [
+      [
+       801,
+       289
+      ],
+      [
+       815,
+       293
+      ],
+      [
+       833,
+       302
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the pink 「索道B2 Gondola B2」 label"
+    },
+    {
+     "guide": [
+      [
+       833,
+       302
+      ],
+      [
+       850,
+       310
+      ],
+      [
+       866,
+       317
+      ],
+      [
+       885,
+       325
+      ],
+      [
+       900,
+       331
+      ],
+      [
+       910,
+       339
+      ],
+      [
+       914,
+       348
+      ],
+      [
+       911,
+       356
+      ],
+      [
+       904,
+       361
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "below 竞技结束区, past G-lift bottom, arc right (black 冰河 run-out crosses at ~858,314)"
+    },
+    {
+     "guide": [
+      [
+       904,
+       361
+      ],
+      [
+       890,
+       372
+      ],
+      [
+       875,
+       385
+      ],
+      [
+       862,
+       395
+      ],
+      [
+       850,
+       401
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the blue 「回村雪道(上) Ski Out」 label"
+    },
+    {
+     "guide": [
+      [
+       850,
+       401
+      ],
+      [
+       830,
+       405
+      ],
+      [
+       812,
+       412
+      ],
+      [
+       801,
+       419
+      ],
+      [
+       795,
+       426
+      ],
+      [
+       792,
+       432
+      ]
+     ],
+     "mode": "track",
+     "half": 4.5,
+     "note": "down-left to the 高山集散广场 / VIP hall junction"
+    }
+   ],
+   "bridge_note": "Whole blue line: 中间平台 (776,293) → G-lift bottom arc → 高山集散广场 (792,432)."
+  },
+  "ski_out_lower": {
+   "label": "回村雪道（下） Ski Out (lower)",
+   "color": "green",
+   "difficulty": "初级",
+   "tracer": "scripts/trace_multi.py (was (a scratch script))",
+   "strokes": [
+    {
+     "guide": [
+      [
+       789,
+       436
+      ],
+      [
+       790,
+       450
+      ],
+      [
+       797,
+       461
+      ],
+      [
+       815,
+       468
+      ],
+      [
+       834,
+       477
+      ]
+     ],
+     "mode": "track",
+     "half": 4.5,
+     "note": "from the VIP hall / A-lift top junction (where 海陀穿越, 岩石 and 回村上 meet)"
+    },
+    {
+     "guide": [
+      [
+       834,
+       477
+      ],
+      [
+       840,
+       479
+      ],
+      [
+       844,
+       482
+      ],
+      [
+       841,
+       486
+      ],
+      [
+       834,
+       489
+      ],
+      [
+       828,
+       491
+      ]
+     ],
+     "fit": false,
+     "note": "right hairpin"
+    },
+    {
+     "guide": [
+      [
+       828,
+       491
+      ],
+      [
+       805,
+       497
+      ],
+      [
+       788,
+       503
+      ],
+      [
+       778,
+       511
+      ],
+      [
+       773,
+       522
+      ],
+      [
+       770,
+       532
+      ],
+      [
+       762,
+       541
+      ],
+      [
+       752,
+       548
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "back left across A2 (green dot ~783,505)"
+    },
+    {
+     "guide": [
+      [
+       752,
+       548
+      ],
+      [
+       735,
+       557
+      ],
+      [
+       715,
+       567
+      ],
+      [
+       695,
+       577
+      ],
+      [
+       684,
+       584
+      ],
+      [
+       676,
+       589
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the green 「回村雪道(下) Ski Out」 label"
+    },
+    {
+     "guide": [
+      [
+       676,
+       589
+      ],
+      [
+       672,
+       593.5
+      ],
+      [
+       673,
+       599
+      ],
+      [
+       678,
+       604
+      ],
+      [
+       684,
+       608
+      ]
+     ],
+     "fit": false,
+     "note": "left hairpin"
+    },
+    {
+     "guide": [
+      [
+       684,
+       608
+      ],
+      [
+       695,
+       614
+      ],
+      [
+       708,
+       622
+      ],
+      [
+       718,
+       630
+      ],
+      [
+       726,
+       639
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": ""
+    },
+    {
+     "guide": [
+      [
+       726,
+       639
+      ],
+      [
+       738,
+       644
+      ],
+      [
+       750,
+       648
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the A2 gondola-cabin icon"
+    },
+    {
+     "guide": [
+      [
+       750,
+       648
+      ],
+      [
+       768,
+       654
+      ],
+      [
+       785,
+       660
+      ],
+      [
+       793,
+       665
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": ""
+    },
+    {
+     "guide": [
+      [
+       793,
+       665
+      ],
+      [
+       797,
+       669
+      ],
+      [
+       792,
+       673
+      ],
+      [
+       783,
+       678
+      ]
+     ],
+     "fit": false,
+     "note": "right hairpin"
+    },
+    {
+     "guide": [
+      [
+       783,
+       678
+      ],
+      [
+       762,
+       688
+      ],
+      [
+       744,
+       697
+      ],
+      [
+       731,
+       706
+      ],
+      [
+       724,
+       714
+      ],
+      [
+       719,
+       722
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": ""
+    },
+    {
+     "guide": [
+      [
+       719,
+       722
+      ],
+      [
+       716,
+       727
+      ],
+      [
+       714,
+       732
+      ],
+      [
+       715,
+       737
+      ],
+      [
+       722,
+       741
+      ],
+      [
+       732,
+       742
+      ]
+     ],
+     "fit": false,
+     "note": "hairpin at the A mid-station (A索中间站)"
+    },
+    {
+     "guide": [
+      [
+       732,
+       742
+      ],
+      [
+       755,
+       741
+      ],
+      [
+       780,
+       741
+      ],
+      [
+       798,
+       742
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "to the second 「回村雪道(下)」 label"
+    },
+    {
+     "guide": [
+      [
+       798,
+       742
+      ],
+      [
+       818,
+       746
+      ],
+      [
+       840,
+       752
+      ],
+      [
+       858,
+       760
+      ],
+      [
+       868,
+       767
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the label"
+    },
+    {
+     "guide": [
+      [
+       868,
+       767
+      ],
+      [
+       874,
+       774.5
+      ],
+      [
+       886,
+       784
+      ],
+      [
+       898,
+       789.5
+      ],
+      [
+       906,
+       795
+      ],
+      [
+       914,
+       800
+      ],
+      [
+       922,
+       805
+      ],
+      [
+       930,
+       807
+      ],
+      [
+       942,
+       813.5
+      ],
+      [
+       950,
+       816
+      ]
+     ],
+     "fit": false,
+     "note": "past the 「索道A1」 label and A1 gondola-cabin icon (line broken by both)"
+    },
+    {
+     "guide": [
+      [
+       950,
+       816
+      ],
+      [
+       968,
+       824
+      ],
+      [
+       985,
+       831
+      ],
+      [
+       1002,
+       837
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the 魔毯 Magic Carpet label"
+    },
+    {
+     "guide": [
+      [
+       1002,
+       837
+      ],
+      [
+       1045,
+       840
+      ]
+     ],
+     "deg": 1,
+     "half": 4.0,
+     "note": "last visible piece, ends at the base (A-lift bottom / 雪具大厅 / 大众体验区)"
+    }
+   ],
+   "bridge_note": "Whole green 回村下 line: VIP/A-lift top (789,436) → A2 zig-zags → A mid-station → along A1 → base (1045,840). Many labels/icons break it; those spans are splines through estimated centres."
+  },
+  "haituo_full": {
+   "label": "海陀穿越 Haituo · 全程（雪飞燕山顶 → H2 → 长横切穿岩石 → C 缆车厢旁倒 U → 岩石下交叉 → 左侧之字（两处「海陀穿越」斜标）→ 瑞雪汇合 → 竞速结束区下方 → VIP、季卡接待大厅/高山集散广场）",
+   "color": "green",
+   "difficulty": "初级",
+   "strokes": [
+    {
+     "guide": [
+      [
+       656,
+       86
+      ],
+      [
+       640,
+       87.5
+      ],
+      [
+       628,
+       91.5
+      ],
+      [
+       620,
+       97
+      ],
+      [
+       615,
+       104
+      ],
+      [
+       608,
+       109
+      ],
+      [
+       595,
+       110
+      ],
+      [
+       582,
+       110
+      ],
+      [
+       575,
+       112
+      ],
+      [
+       578,
+       116.5
+      ],
+      [
+       595,
+       118
+      ],
+      [
+       610,
+       120
+      ],
+      [
+       604,
+       124.5
+      ],
+      [
+       585,
+       125
+      ],
+      [
+       565,
+       125
+      ],
+      [
+       551,
+       126.5
+      ],
+      [
+       556,
+       130.5
+      ],
+      [
+       570,
+       132.5
+      ],
+      [
+       582,
+       134.5
+      ],
+      [
+       575,
+       137
+      ],
+      [
+       555,
+       136.5
+      ],
+      [
+       535,
+       136
+      ],
+      [
+       528,
+       137.5
+      ],
+      [
+       536,
+       141.5
+      ],
+      [
+       547,
+       145.5
+      ],
+      [
+       547.5,
+       149
+      ],
+      [
+       546,
+       152
+      ],
+      [
+       542,
+       154
+      ],
+      [
+       539.5,
+       156
+      ],
+      [
+       535.5,
+       158
+      ],
+      [
+       533,
+       161
+      ],
+      [
+       528,
+       166
+      ]
+     ],
+     "fit": false,
+     "note": "summit (雪飞燕/C-gondola top) zig-zag scribble: thick marker strokes overlap into one blob, spline through the traverse centres (up-stubs at 607,87 and 577,100 skipped)"
+    },
+    {
+     "guide": [
+      [
+       528,
+       166
+      ],
+      [
+       520,
+       167
+      ],
+      [
+       510,
+       169
+      ],
+      [
+       500,
+       169.5
+      ],
+      [
+       490,
+       170
+      ],
+      [
+       480,
+       170.5
+      ],
+      [
+       470,
+       171
+      ],
+      [
+       460,
+       172
+      ],
+      [
+       450,
+       174
+      ],
+      [
+       442,
+       175.5
+      ]
+     ],
+     "fit": false,
+     "note": "along T-bar H2 from the H2 top station (black Rock apex 535,163) down to the H2 bottom; column-centre spline (track/fit got pulled by the thick lower strand and the pink 「索道H2」 label at x470-490)"
+    },
+    {
+     "guide": [
+      [
+       442,
+       175.5
+      ],
+      [
+       438.5,
+       176.5
+      ],
+      [
+       443,
+       178.5
+      ],
+      [
+       452,
+       179.5
+      ]
+     ],
+     "fit": false,
+     "note": "sharp hairpin at H2 bottom where the lower 海陀穿越 strand leaves the H2 line (瑞雪 green continues left to H1)"
+    },
+    {
+     "guide": [
+      [
+       452,
+       179.5
+      ],
+      [
+       488,
+       185.5
+      ],
+      [
+       516,
+       188
+      ]
+     ],
+     "deg": 2,
+     "half": 3.5,
+     "note": "lower strand to the 「海陀穿越 Haituo」 label (green dot at 488,186 rejected as outlier)"
+    },
+    {
+     "guide": [
+      [
+       516,
+       188
+      ],
+      [
+       536,
+       190.5
+      ],
+      [
+       556,
+       192.5
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the green 「海陀穿越 Haituo」 label box x~517-555"
+    },
+    {
+     "guide": [
+      [
+       556,
+       192.5
+      ],
+      [
+       600,
+       196
+      ],
+      [
+       623,
+       198
+      ],
+      [
+       660,
+       201
+      ],
+      [
+       700,
+       203
+      ],
+      [
+       722,
+       202.5
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "long traverse right, crosses black 岩石 at ~623,197 (= rock_silkroad start)"
+    },
+    {
+     "guide": [
+      [
+       722,
+       202.5
+      ],
+      [
+       727,
+       199
+      ],
+      [
+       730,
+       194
+      ],
+      [
+       733,
+       188
+      ],
+      [
+       737,
+       182.5
+      ],
+      [
+       745,
+       180
+      ],
+      [
+       752,
+       180
+      ],
+      [
+       749,
+       184
+      ],
+      [
+       746,
+       189
+      ],
+      [
+       744.5,
+       195
+      ],
+      [
+       742.5,
+       202
+      ],
+      [
+       741.5,
+       209
+      ],
+      [
+       741.5,
+       215
+      ],
+      [
+       742.5,
+       221
+      ],
+      [
+       739,
+       227.5
+      ]
+     ],
+     "fit": false,
+     "note": "inverted-U wiggle next to the C-gondola cabin icon: up the outer leg, over the top, down the inner leg x~744 to the D-lift top station (right hook to 762,192 is a dead-end spur, skipped)"
+    },
+    {
+     "guide": [
+      [
+       739,
+       227.5
+      ],
+      [
+       725,
+       230
+      ],
+      [
+       708,
+       232
+      ],
+      [
+       694,
+       233.5
+      ]
+     ],
+     "mode": "track",
+     "half": 4.5,
+     "note": "traverse left above the 彩霞 label"
+    },
+    {
+     "guide": [
+      [
+       694,
+       233.5
+      ],
+      [
+       690,
+       235
+      ],
+      [
+       692,
+       240
+      ]
+     ],
+     "fit": false,
+     "note": "hairpin turning down"
+    },
+    {
+     "guide": [
+      [
+       692,
+       240
+      ],
+      [
+       697,
+       247
+      ],
+      [
+       702,
+       255
+      ],
+      [
+       705,
+       262
+      ],
+      [
+       703,
+       267.5
+      ]
+     ],
+     "mode": "track",
+     "half": 5.0,
+     "note": "down to the lower 岩石 crossing just above the 中间平台 label (= rock_silkroad end 700.3,266.7)"
+    },
+    {
+     "guide": [
+      [
+       703,
+       267.5
+      ],
+      [
+       698,
+       272
+      ],
+      [
+       690,
+       275.5
+      ],
+      [
+       680,
+       277
+      ]
+     ],
+     "fit": false,
+     "note": "hook left below the Rock crossing"
+    },
+    {
+     "guide": [
+      [
+       680,
+       277
+      ],
+      [
+       662,
+       269
+      ],
+      [
+       645,
+       260
+      ],
+      [
+       628,
+       252
+      ],
+      [
+       614,
+       249
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the diagonal green 「海陀穿越 Haituo」 label (x~610-680)"
+    },
+    {
+     "guide": [
+      [
+       614,
+       249
+      ],
+      [
+       600,
+       250
+      ],
+      [
+       588,
+       251.5
+      ],
+      [
+       584,
+       256
+      ],
+      [
+       584,
+       263
+      ],
+      [
+       578,
+       266
+      ],
+      [
+       566,
+       265.5
+      ],
+      [
+       556,
+       262.5
+      ],
+      [
+       551,
+       262
+      ],
+      [
+       552,
+       270
+      ],
+      [
+       554,
+       280
+      ],
+      [
+       554.5,
+       291
+      ]
+     ],
+     "fit": false,
+     "note": "small zig-zag left of the 中间平台 (labels/blobs, spline through centres)"
+    },
+    {
+     "guide": [
+      [
+       554.5,
+       291
+      ],
+      [
+       565,
+       302
+      ],
+      [
+       577,
+       314
+      ],
+      [
+       589,
+       326
+      ],
+      [
+       596,
+       335
+      ]
+     ],
+     "fit": false,
+     "note": "hidden under the second diagonal 「海陀穿越 Haituo」 label (x~555-600, y~294-340)"
+    },
+    {
+     "guide": [
+      [
+       596,
+       335
+      ],
+      [
+       580,
+       335
+      ],
+      [
+       560,
+       334.5
+      ],
+      [
+       540,
+       334.5
+      ],
+      [
+       520,
+       333.5
+      ],
+      [
+       506,
+       331.5
+      ],
+      [
+       497,
+       330
+      ],
+      [
+       499,
+       336
+      ],
+      [
+       503,
+       341
+      ],
+      [
+       506.5,
+       346
+      ]
+     ],
+     "fit": false,
+     "note": "traverse left to a hairpin, then down to where the red 瑞雪 run-out (from 483,350) merges"
+    },
+    {
+     "fit": false,
+     "note": "瑞雪 run-out merge -> long run down-right toward the VIP hall. Fixed spline through neon-green column centroids (gate g>170, g-r>60, g-b>45): the plain 'green' preset also catches the dark blue-green trees just above/below and pulled the track 2-4 px off the line",
+     "guide": [
+      [
+       510,
+       346
+      ],
+      [
+       522,
+       346.7
+      ],
+      [
+       534,
+       348.8
+      ],
+      [
+       546,
+       352.8
+      ],
+      [
+       558,
+       358.3
+      ],
+      [
+       570,
+       364.2
+      ],
+      [
+       582,
+       370.8
+      ],
+      [
+       590,
+       374.5
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "note": "hidden under the green 「海陀穿越 Haituo」 label (4th label on the line)",
+     "guide": [
+      [
+       590,
+       374.5
+      ],
+      [
+       602,
+       379.5
+      ],
+      [
+       614,
+       384
+      ],
+      [
+       626,
+       388
+      ],
+      [
+       638,
+       391
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "note": "below 竞速结束区 to the VIP、季卡接待大厅 (purple F-lift line crosses at x~734); neon-centroid spline as above",
+     "guide": [
+      [
+       638,
+       391
+      ],
+      [
+       648,
+       391.6
+      ],
+      [
+       660,
+       392.8
+      ],
+      [
+       672,
+       395.5
+      ],
+      [
+       684,
+       400.7
+      ],
+      [
+       696,
+       405.9
+      ],
+      [
+       708,
+       411.4
+      ],
+      [
+       720,
+       415
+      ],
+      [
+       732,
+       416.8
+      ],
+      [
+       744,
+       416.6
+      ],
+      [
+       756,
+       418.3
+      ],
+      [
+       768,
+       420.8
+      ],
+      [
+       780,
+       425.3
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "pin_end": true,
+     "note": "end: junction at the VIP hall / A索道上站 / B索道下站 where black 岩石 and blue 回村上 also end and green 回村下 (ski_out_lower) starts",
+     "guide": [
+      [
+       780,
+       425.3
+      ],
+      [
+       786,
+       429
+      ],
+      [
+       790.5,
+       434
+      ]
+     ]
+    }
+   ]
+  },
+  "rock_upper": {
+   "label": "岩石雪道 Rock · 丝绸之路上面那段（雪飞燕山顶 C 索道上站 → 黑线西下（☆）→ H2 索道上站处急转 → 东南下 → 上段海陀穿越交叉 = rock_silkroad 起点；不含丝绸之路）",
+   "color": "black",
+   "difficulty": "专家",
+   "strokes": [
+    {
+     "fit": false,
+     "pin_start": true,
+     "guide": [
+      [
+       656,
+       88
+      ],
+      [
+       650,
+       88.6
+      ],
+      [
+       644,
+       89.8
+      ],
+      [
+       640.5,
+       91.5
+      ],
+      [
+       636.5,
+       94.5
+      ],
+      [
+       634.5,
+       97.5
+      ]
+     ],
+     "note": "start: the black's top end at the C-gondola top station (雪飞燕 Starting Area); its first ~15 px run under the start of the green 海陀穿越 (only the lower edge visible) -> fixed. 云海雪道 leaves the same station to the east as a separate black line (no shared segment)"
+    },
+    {
+     "mode": "track",
+     "half": 3.0,
+     "sigma": 3,
+     "guide": [
+      [
+       634.5,
+       97.5
+      ],
+      [
+       636.5,
+       100.5
+      ],
+      [
+       637,
+       103
+      ],
+      [
+       636.5,
+       106
+      ],
+      [
+       634.5,
+       109
+      ],
+      [
+       631.5,
+       112
+      ],
+      [
+       628.5,
+       115
+      ],
+      [
+       624,
+       118
+      ],
+      [
+       619.5,
+       121
+      ],
+      [
+       615.5,
+       124
+      ],
+      [
+       611.5,
+       127
+      ],
+      [
+       607.5,
+       130
+      ],
+      [
+       603,
+       133
+      ],
+      [
+       598,
+       136
+      ],
+      [
+       594,
+       138.5
+      ],
+      [
+       590,
+       140
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "guide": [
+      [
+       590,
+       140
+      ],
+      [
+       586,
+       141.6
+      ],
+      [
+       582,
+       143.3
+      ],
+      [
+       578,
+       145
+      ]
+     ],
+     "note": "white ☆ (expert) marker on the line"
+    },
+    {
+     "mode": "track",
+     "half": 3.0,
+     "sigma": 3,
+     "guide": [
+      [
+       578,
+       145
+      ],
+      [
+       574,
+       146.5
+      ],
+      [
+       570,
+       148.2
+      ],
+      [
+       566,
+       149.5
+      ],
+      [
+       562,
+       151
+      ],
+      [
+       558,
+       152.5
+      ],
+      [
+       554,
+       154
+      ],
+      [
+       550,
+       155.5
+      ],
+      [
+       546,
+       157.5
+      ],
+      [
+       543,
+       158.3
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "guide": [
+      [
+       543,
+       158.3
+      ],
+      [
+       540,
+       159.8
+      ],
+      [
+       537,
+       162
+      ],
+      [
+       540,
+       164.6
+      ],
+      [
+       544,
+       165.6
+      ]
+     ],
+     "note": "sharp hairpin at the H2 T-bar top station (green 海陀穿越 touches from the left)"
+    },
+    {
+     "mode": "track",
+     "half": 3.0,
+     "sigma": 3,
+     "guide": [
+      [
+       544,
+       165.6
+      ],
+      [
+       548,
+       166.5
+      ],
+      [
+       552,
+       168.5
+      ],
+      [
+       556,
+       170.5
+      ],
+      [
+       560,
+       172.5
+      ],
+      [
+       564,
+       174.5
+      ],
+      [
+       568,
+       178
+      ],
+      [
+       573,
+       183
+      ],
+      [
+       576,
+       184.5
+      ],
+      [
+       579,
+       186.5
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "pin_end": true,
+     "guide": [
+      [
+       579,
+       186.5
+      ],
+      [
+       585,
+       188.3
+      ],
+      [
+       591,
+       189.5
+      ],
+      [
+       597,
+       190
+      ],
+      [
+       603,
+       190.5
+      ],
+      [
+       609,
+       191
+      ],
+      [
+       615,
+       191.8
+      ],
+      [
+       619.5,
+       192.8
+      ],
+      [
+       622.86,
+       194.08
+      ]
+     ],
+     "note": "black runs along the upper edge of the long green 海陀穿越 (lower half hidden), then dips under it; end pinned to rock_silkroad's first point (622.86,194.08) exactly"
+    }
+   ],
+   "_provenance": "2026-12-02 round_1202b (tracing agent): guide points from per-row/column dark-run listings + 4-10x zoom crops; merged with scripts/trace_multi.py --merge-new --only; see fx_demo/out/round_1202b/route_check_yanqing_notes.md"
+  },
+  "rock_upper_from_h2": {
+   "label": "岩石雪道 Rock · 丝绸之路上面那段（备选起点：H2 拖牵上站急转处 → 东南下 → 上段海陀穿越交叉 = rock_silkroad 起点；不含山顶 → H2 那段）",
+   "color": "black",
+   "difficulty": "专家",
+   "strokes": [
+    {
+     "fit": false,
+     "pin_start": true,
+     "guide": [
+      [
+       536.5,
+       162.6
+      ],
+      [
+       540,
+       164.6
+      ],
+      [
+       544,
+       165.6
+      ]
+     ],
+     "note": "start at the hairpin tip at the H2 T-bar top station"
+    },
+    {
+     "mode": "track",
+     "half": 3.0,
+     "sigma": 3,
+     "guide": [
+      [
+       544,
+       165.6
+      ],
+      [
+       548,
+       166.5
+      ],
+      [
+       552,
+       168.5
+      ],
+      [
+       556,
+       170.5
+      ],
+      [
+       560,
+       172.5
+      ],
+      [
+       564,
+       174.5
+      ],
+      [
+       568,
+       178
+      ],
+      [
+       573,
+       183
+      ],
+      [
+       576,
+       184.5
+      ],
+      [
+       579,
+       186.5
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "pin_end": true,
+     "guide": [
+      [
+       579,
+       186.5
+      ],
+      [
+       585,
+       188.3
+      ],
+      [
+       591,
+       189.5
+      ],
+      [
+       597,
+       190
+      ],
+      [
+       603,
+       190.5
+      ],
+      [
+       609,
+       191
+      ],
+      [
+       615,
+       191.8
+      ],
+      [
+       619.5,
+       192.8
+      ],
+      [
+       622.86,
+       194.08
+      ]
+     ],
+     "note": "black runs along the upper edge of the long green 海陀穿越 (lower half hidden), then dips under it; end pinned to rock_silkroad's first point (622.86,194.08) exactly"
+    }
+   ],
+   "_provenance": "2026-12-02 round_1202b (tracing agent): guide points from per-row/column dark-run listings + 4-10x zoom crops; merged with scripts/trace_multi.py --merge-new --only; see fx_demo/out/round_1202b/route_check_yanqing_notes.md"
+  }
+ }
+}

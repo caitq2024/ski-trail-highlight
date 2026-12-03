@@ -1,0 +1,31 @@
+# my_ski_log.yaml — fill in your own season, then:
+#   python3 scripts/make_video.py --config config/my_ski_log.yaml [--style tech] [--aspect 9:16]
+# See my_ski_log.example.yaml for a full real example and comments on every field.
+# routes: "a,b" = one trail chained (a then b) · [a, b] = several trails on the same page.
+# Route keys: python3 scripts/route_check.py --resort <id> --list
+# intro / pros / cons appear WORD FOR WORD — use your own words.
+
+output:
+  dir: ../out
+  name: my_ski_season
+  style: default          # default | tech
+  aspect: "16:9"          # "16:9" | "9:16"
+  mobile_max_mb: 24
+  master: true
+
+sections:
+  - id: stage1
+    theme: green          # cyan | lightblue | green | purple | red | gold | hard | meh
+    kicker: "双板 · 入门道"
+    intro: "（这一阶段你会什么、速度多少，用你自己的话）"
+    tag: "双板 · 初级 ●"
+    pages:
+      - id: page1
+        resort: wanlong                 # a folder under resorts/
+        routes: changlong_to_lift
+        names: ["01 长龙道"]
+        title: "万龙 · 长龙道"
+        subtitle: "01 长龙道｜万龙滑雪场"
+        pros: "（你喜欢它的地方）"
+        cons: "（你不喜欢的地方）"
+        feeling: "（随手记，不会出现在视频里）"

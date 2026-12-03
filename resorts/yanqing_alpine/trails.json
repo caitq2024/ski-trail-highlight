@@ -1,0 +1,234 @@
+{
+  "resort": "国家高山滑雪中心（雪飞燕）National Alpine Skiing Centre, 延庆奥林匹克园区",
+  "recommended_map": "yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg",
+  "map_coord_note": "map_location 中的 x,y 是推荐图 1594x1156 像素的大约坐标",
+  "difficulty_color_on_this_map": "绿=初级(含零基础)，蓝★=中级，红■=高级，黑☆=专家（和阿那亚图『黑=高级』不同）",
+  "trail_count": 12,
+  "trails": [
+    {
+      "name_cn": "大众体验区",
+      "name_en": "Experience Area",
+      "number": null,
+      "difficulty": "初级",
+      "map_color": "绿色（浅绿色块）",
+      "on_map": true,
+      "map_location": "图右下山脚，魔毯旁、雪具大厅左下（约 x≈1100,y≈890）；是区域不是线",
+      "stats_from_map_table": {
+        "avg_slope": "9%",
+        "max_slope": "11%",
+        "width_m": 30,
+        "length_m": 140
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "官方级别为『零基础』，此处归为初级"
+    },
+    {
+      "name_cn": "海陀穿越",
+      "name_en": "Haituo",
+      "number": null,
+      "difficulty": "初级",
+      "map_color": "绿色",
+      "on_map": true,
+      "map_location": "最长的绿色线：从山顶『雪飞燕』出发区左侧之字形下山，经左上 H2 索道一带、中部左侧之字弯，到竞速结束区/VIP 接待大厅附近（约 x 580-900, y 130-500），图中多处标注『海陀穿越 Haituo』",
+      "stats_from_map_table": {
+        "avg_slope": "13%",
+        "max_slope": "15%",
+        "width_m": 9,
+        "length_m": 9600
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "2026-27 新闻称『14.5公里海陀穿越』，并分『山顶段』『竞技段』开放；图表写 9600m，长度口径不一致"
+    },
+    {
+      "name_cn": "回村雪道（下）",
+      "name_en": "Ski Out (lower)",
+      "number": null,
+      "difficulty": "初级",
+      "map_color": "绿色",
+      "on_map": true,
+      "map_location": "中下部绿色长线：从 VIP 接待大厅/A 索道上站往下，沿 A 索道（A2/A1）蜿蜒到山脚 A 索道下站/雪具大厅（约 x 760-1130, y 500-890），标注『回村雪道(下) Ski Out』",
+      "stats_from_map_table": {
+        "avg_slope": "11%",
+        "max_slope": "19%",
+        "width_m": 13,
+        "length_m": 3100
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）"
+    },
+    {
+      "name_cn": "回村雪道（上）",
+      "name_en": "Ski Out (upper)",
+      "number": null,
+      "difficulty": "中级",
+      "map_color": "蓝色",
+      "on_map": true,
+      "map_location": "中部偏右蓝色线：从竞技结束区下方经 G 索道下站，向右绕弧再回到高山集散广场（约 x 930-1000, y 340-500），标注『回村雪道(上) Ski Out』",
+      "stats_from_map_table": {
+        "avg_slope": "16%",
+        "max_slope": "26%",
+        "width_m": 15,
+        "length_m": 1800
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）"
+    },
+    {
+      "name_cn": "银河雪道",
+      "name_en": "Galaxy",
+      "number": null,
+      "difficulty": "中级",
+      "map_color": "蓝色",
+      "on_map": true,
+      "map_location": "右上部蓝色之字形线，位于云海雪道下方、冰河雪道左侧（约 x 830-920, y 185-260），标注『银河雪道 Galaxy』",
+      "stats_from_map_table": {
+        "avg_slope": "15%",
+        "max_slope": "17%",
+        "width_m": 6,
+        "length_m": 1122
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）"
+    },
+    {
+      "name_cn": "彩霞雪道",
+      "name_en": "Rosy Clouds",
+      "number": null,
+      "difficulty": "高级",
+      "map_color": "红色",
+      "on_map": true,
+      "map_location": "中部红色短线：C 索道中段下方斜向右下到中间平台附近（约 x 770-860, y 290-345），标注『彩霞雪道 Rosy clouds』",
+      "stats_from_map_table": {
+        "avg_slope": "39%",
+        "max_slope": "42%",
+        "width_m": 46,
+        "length_m": 665
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "新闻也称『彩霞大道』"
+    },
+    {
+      "name_cn": "彩虹雪道",
+      "name_en": "Rainbow",
+      "number": null,
+      "difficulty": "高级",
+      "map_color": "红色",
+      "on_map": true,
+      "map_location": "中部红色线，在彩霞雪道右侧、D 索道旁，自上而下到竞技结束区（约 x 830-930, y 255-350），标注『彩虹雪道 Rainbow』",
+      "stats_from_map_table": {
+        "avg_slope": "32%",
+        "max_slope": "40%",
+        "width_m": 50,
+        "length_m": 865
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "新闻也称『彩虹大道』；2026-27 开板首批开放"
+    },
+    {
+      "name_cn": "瑞雪雪道",
+      "name_en": "Auspicious Snow",
+      "number": null,
+      "difficulty": "高级",
+      "map_color": "红色（上段连接部分绿色）",
+      "on_map": true,
+      "map_location": "左侧：上段绿色线沿 H1/H2 拖牵（左上 x 330-600, y 200-265），下段红色长线沿 F 索道从 H1 索道下站斜向右下到中部左侧与海陀穿越汇合（约 x 335-560, y 265-400），均标注『瑞雪雪道 Auspicious Snow』",
+      "stats_from_map_table": {
+        "avg_slope": "28%",
+        "max_slope": "64%",
+        "width_m": 33,
+        "length_m": 2163
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "冬奥滑降赛道段，2024-12 首次对公众开放；新闻称『瑞雪大道』（2200米）"
+    },
+    {
+      "name_cn": "岩石雪道",
+      "name_en": "Rock",
+      "number": null,
+      "difficulty": "专家",
+      "map_color": "黑色",
+      "on_map": true,
+      "map_location": "中部黑色长线：从山顶左侧经『岩石雪道 Rock』标注处斜向右下穿过中间平台，再到竞速结束区与高山集散广场（约 x 610-870, y 130-480）",
+      "stats_from_map_table": {
+        "avg_slope": "30%",
+        "max_slope": "70%",
+        "width_m": 38,
+        "length_m": 3045
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "冬奥滑降/超级大回转赛道；新闻称『岩石大道』"
+    },
+    {
+      "name_cn": "冰河雪道",
+      "name_en": "Ice River",
+      "number": null,
+      "difficulty": "专家",
+      "map_color": "黑色",
+      "on_map": true,
+      "map_location": "右上部黑色线，竖向自 E/G 索道一带下到竞技结束区（约 x 940-990, y 210-340），标注『冰河雪道 Ice River』",
+      "stats_from_map_table": {
+        "avg_slope": "42%",
+        "max_slope": "68%",
+        "width_m": 50,
+        "length_m": 1122
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "冬奥技术项目（回转/大回转）赛道；新闻称『冰河大道』"
+    },
+    {
+      "name_cn": "冰川雪道",
+      "name_en": "Glacier",
+      "number": null,
+      "difficulty": "专家",
+      "map_color": "黑色",
+      "on_map": true,
+      "map_location": "最右上竖向黑色线，在冰河雪道右侧、G 索道左侧（约 x 965-1000, y 215-300），标注『冰川雪道 Glacier』",
+      "stats_from_map_table": {
+        "avg_slope": "34%",
+        "max_slope": "69%",
+        "width_m": 32,
+        "length_m": 1609
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "数据表来源 c5（第三方整理表）注『暂不开』，以当季公告为准"
+    },
+    {
+      "name_cn": "云海雪道",
+      "name_en": "Clouds Sea",
+      "number": null,
+      "difficulty": "专家",
+      "map_color": "黑色",
+      "on_map": true,
+      "map_location": "顶部黑色线：从山顶 C 索道上站沿山脊向右到 E 索道上站/G 索道上站（约 x 760-1020, y 125-195），标注『云海雪道 Clouds Sea』",
+      "stats_from_map_table": {
+        "avg_slope": "22%",
+        "max_slope": "57%",
+        "width_m": 43,
+        "length_m": 1250
+      },
+      "source": "官方雪道图 yanqing_olympic_zone_official_2024-25_baidu-repost_1594.jpg（图内雪道参数表）",
+      "note": "第三方整理表注『暂不开』，以当季公告为准"
+    }
+  ],
+  "not_on_map_extras": [
+    {
+      "name_cn": "彩虹蘑菇 / 瑞雪大波浪 / 瑞雪小树林",
+      "name_en": null,
+      "number": null,
+      "difficulty": "未知",
+      "on_map": false,
+      "map_location": "推荐图（2024-25 版）上没有",
+      "source": "新京报 2026-11-20 / 北控官网 2026-11-20 新闻：2026-27 雪季『新地形陆续上线』",
+      "note": "是地形/玩法区，不是独立雪道，难度未公布"
+    }
+  ],
+  "lifts_on_map": [
+    "A1/A2 吊厢 (8-MGD)",
+    "B1/B2 吊厢 (8-MGD)",
+    "C 吊厢 (8-MGD)",
+    "D 吊椅 (4-CLF)",
+    "E 吊椅 (4-CLF)",
+    "F 吊椅 (6-CLD-B)",
+    "G 吊椅 (6-CLD-B)",
+    "H1/H2 拖牵 (T-bar)",
+    "魔毯"
+  ],
+  "season_note": "2025-26 雪季官方说开放 13 条专业雪道，图表只列了 12 条（13 条怎么数的没查到）；2026-27 开板（11-20）先开彩虹雪道和海陀穿越山顶段、竞技段 3 条"
+}

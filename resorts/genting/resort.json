@@ -1,0 +1,72 @@
+{
+ "name": "云顶滑雪公园（密苑云顶乐园）",
+ "name_en": "Genting Snow Park (Genting Resort Secret Garden)",
+ "base": "base.jpg",
+ "map_source": {
+  "url": "https://q5.itc.cn/images01/20250226/4dfd7900f1454f15ad05014f7cdde4fc.jpeg",
+  "page": "http://news.sohu.com/a/864260752_121098595",
+  "original_file_name": "sohu_official_2024-25_3200.jpg",
+  "sha256": "f9ddbdf0c49296ed857c1a5a1125079bd794da323d4bdb27e716376bfeff302c",
+  "original_size": [
+   3200,
+   1750
+  ],
+  "crop": [
+   430,
+   0,
+   3200,
+   1750
+  ],
+  "scale": 1.0,
+  "base_size": [
+   2770,
+   1750
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official 2024-25 design map, reposted in a sohu article",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort genting to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels."
+ },
+ "base_source": "sohu_official_2024-25_3200.jpg (3200x1750, official 2024-25 design map via a sohu article, see trail_maps/genting/SOURCES.md). Crop x430:3200, y0:1750 (2770x1750; left legend + safety-code panel removed), scale 1.0 (no resize). original_xy = base_xy + (430, 0).",
+ "source_crop": [
+  430,
+  0,
+  3200,
+  1750
+ ],
+ "source_scale": 1.0,
+ "line_px": 4.0,
+ "crop": null,
+ "cover": [],
+ "legend": "green●=初级  blue■=中级  black◆=高级 (same as aranya). Lifts = thick red lines. No direction arrows on this map.",
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#2EA043"
+  },
+  "中级": {
+   "color": "#1E5AA0"
+  },
+  "高级": {
+   "color": "#141414"
+  }
+ },
+ "style": {
+  "theme": "lightblue"
+ },
+ "notes": "Thin map lines (~3-4 px navy/black). trails.json (copied from trail_maps/genting/) has map_location coords in the 3200px original frame: base = original - (430,0). Routes traced with scripts/trace_multi.py; route_check images in fx_demo/out/lightblue/route_check_genting*.png.",
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "name_cn",
+  "format": "均坡 {avg_slope_deg}°",
+  "_note": "third-party agency table (chonglihuaxue.cn info.asp?id=169, 2026-6-11) 平均坡度, degrees; matched by name_cn because number 6A is reused for a competition venue. 8E_22G_22A_lower is deliberately NOT mapped (no label): 22A 蓝刺头 37° covers the steep upper part the route skips, and the route includes an unnamed 8D connector.",
+  "routes": {
+   "8E": "水杨梅",
+   "22G": "布勒道",
+   "22G_rev": "布勒道",
+   "22A": "蓝刺头",
+   "mantuoluo_1a": "曼陀罗",
+   "shaoyao_6a": "芍药花",
+   "8E_22G_22A_lower": null
+  }
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "resort": "雪如意滑雪场 Snow Ruyi Ski Resort（张家口崇礼·太子城，国家跳台滑雪中心「雪如意」旁；北京冬奥古杨树场馆群）",
+ "recommended_map": "official_overview_chonglihuaxue_2000.jpg",
+ "recommended_map_size": [
+  2000,
+  1085
+ ],
+ "coordinate_note": "map_location_base_xy 坐标 = 推荐图 2000×1085 像素 = resorts/xueruyi/base.jpg 坐标（不裁不缩）",
+ "stats_note": "official_table = 官方总览图左下表的四列（百分比坡度，表上 31 条：初级 9、中级 15、高级 4、黑道 3）。小字 4x 放大读出，和 chonglihuaxue.cn 的米数逐条一致；A6 另有市文旅局通报核对。avg_slope_deg_thirdparty 是 chonglihuaxue.cn（帝和旅游，第三方）给的度数，逐条等于 arctan(官方百分比)，是换算值，不是官方原值。xuenarui.com 的坡度/长度（如 A5 19.4°/1.21km、A6 18.6°）是该站自测/估算，和官方表不一致，未采用。",
+ "legend_colors": {
+  "green": "初级道 Easiest",
+  "blue": "中级道 Intermediate",
+  "red": "高级道 Advanced",
+  "black": "黑道 Expert",
+  "purple": "索道/缆车 (G = Gondola 吊厢索道等, M = 魔毯, T = 拖牵)"
+ },
+ "trail_count": 31,
+ "trails": [
+  {
+   "number": "A1",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 452,
+    "avg_width_m": 36,
+    "horizontal_length_m": 3518,
+    "avg_slope_pct": 13
+   },
+   "avg_slope_deg_thirdparty": 7.4,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "D7",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 115,
+    "avg_width_m": 32,
+    "horizontal_length_m": 769,
+    "avg_slope_pct": 15
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "note": "D 系列在二期建设区（Phase 2 construction）附近，图上部分为灰色/浅色线"
+  },
+  {
+   "number": "B2",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 253,
+    "avg_width_m": 50,
+    "horizontal_length_m": 1333,
+    "avg_slope_pct": 19
+   },
+   "avg_slope_deg_thirdparty": 10.8,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B3",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 70,
+    "avg_width_m": 31,
+    "horizontal_length_m": 404,
+    "avg_slope_pct": 17
+   },
+   "avg_slope_deg_thirdparty": 9.6,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B10",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 235,
+    "avg_width_m": 37,
+    "horizontal_length_m": 1563,
+    "avg_slope_pct": 15
+   },
+   "avg_slope_deg_thirdparty": 8.5,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B11",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 33,
+    "avg_width_m": 107,
+    "horizontal_length_m": 210,
+    "avg_slope_pct": 16
+   },
+   "avg_slope_deg_thirdparty": 9.1,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C2",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 388,
+    "avg_width_m": 45,
+    "horizontal_length_m": 2562,
+    "avg_slope_pct": 15
+   },
+   "avg_slope_deg_thirdparty": 8.5,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "map_location_base_xy": "绿线；G6 索上站 (1497,238) 沿山脊向西（徽标 1350,241）→ C3 交汇 (1257,272) 折向下 → 徽标 (1340,428) → C5/C1 汇入 (1348,453–478) → 向右下到 G3 索下站 (1726,777)"
+  },
+  {
+   "number": "C10",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 18,
+    "avg_width_m": 179,
+    "horizontal_length_m": 120,
+    "avg_slope_pct": 15
+   },
+   "avg_slope_deg_thirdparty": 8.5,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C3",
+   "difficulty": "初级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "green",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 70,
+    "avg_width_m": 33,
+    "horizontal_length_m": 417,
+    "avg_slope_pct": 17
+   },
+   "avg_slope_deg_thirdparty": 9.6,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "D1",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 363,
+    "avg_width_m": 43,
+    "horizontal_length_m": 1616,
+    "avg_slope_pct": 22
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "note": "D 系列在二期建设区（Phase 2 construction）附近，图上部分为灰色/浅色线"
+  },
+  {
+   "number": "D6",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 155,
+    "avg_width_m": 50,
+    "horizontal_length_m": 608,
+    "avg_slope_pct": 25
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "note": "D 系列在二期建设区（Phase 2 construction）附近，图上部分为灰色/浅色线"
+  },
+  {
+   "number": "A2",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 52,
+    "avg_width_m": 39,
+    "horizontal_length_m": 204,
+    "avg_slope_pct": 25
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "A6",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 265,
+    "avg_width_m": 53,
+    "horizontal_length_m": 899,
+    "avg_slope_pct": 29
+   },
+   "avg_slope_deg_thirdparty": 16.2,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）",
+    "张家口市文旅局 2025-11-18 开板通报（垂直落差265米，平均宽度53米，水平长度899米）http://www.zjkchina.com.cn/index.php?c=show&id=2099 ; https://hbxw.hebnews.cn/news/569011.html"
+   ],
+   "map_location_base_xy": "蓝线；B2 绿道上分岔 (1135,356) 向左下，经徽标 (1020,497)，A5 在 (826,605) 汇入，止于 A1 绿道 (764,666)，A1 再到 G1 索下站 (771,881)"
+  },
+  {
+   "number": "B1",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 200,
+    "avg_width_m": 39,
+    "horizontal_length_m": 1080,
+    "avg_slope_pct": 19
+   },
+   "avg_slope_deg_thirdparty": 10.8,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B5",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 201,
+    "avg_width_m": 36,
+    "horizontal_length_m": 1021,
+    "avg_slope_pct": 20
+   },
+   "avg_slope_deg_thirdparty": 11.3,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B6",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 172,
+    "avg_width_m": 40,
+    "horizontal_length_m": 674,
+    "avg_slope_pct": 26
+   },
+   "avg_slope_deg_thirdparty": 14.6,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B7",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 54,
+    "avg_width_m": 35,
+    "horizontal_length_m": 561,
+    "avg_slope_pct": 10
+   },
+   "avg_slope_deg_thirdparty": null,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B8",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 172,
+    "avg_width_m": 42,
+    "horizontal_length_m": 718,
+    "avg_slope_pct": 24
+   },
+   "avg_slope_deg_thirdparty": 13.5,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "B12",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 126,
+    "avg_width_m": 38,
+    "horizontal_length_m": 507,
+    "avg_slope_pct": 25
+   },
+   "avg_slope_deg_thirdparty": 14.0,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C1",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 173,
+    "avg_width_m": 50,
+    "horizontal_length_m": 657,
+    "avg_slope_pct": 26
+   },
+   "avg_slope_deg_thirdparty": 14.6,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "map_location_base_xy": "蓝线；B2 绿道分岔 (1141,331) 向右下，徽标 (1262,428)，止于 C2 (1348,478)"
+  },
+  {
+   "number": "C6",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 271,
+    "avg_width_m": 48,
+    "horizontal_length_m": 1052,
+    "avg_slope_pct": 26
+   },
+   "avg_slope_deg_thirdparty": 14.6,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C7",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 117,
+    "avg_width_m": 37,
+    "horizontal_length_m": 404,
+    "avg_slope_pct": 29
+   },
+   "avg_slope_deg_thirdparty": 16.2,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C8",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 299,
+    "avg_width_m": 43,
+    "horizontal_length_m": 1510,
+    "avg_slope_pct": 20
+   },
+   "avg_slope_deg_thirdparty": 11.3,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C9",
+   "difficulty": "中级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "blue",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 388,
+    "avg_width_m": 46,
+    "horizontal_length_m": 1847,
+    "avg_slope_pct": 21
+   },
+   "avg_slope_deg_thirdparty": 11.9,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "A3",
+   "difficulty": "高级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "red",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 175,
+    "avg_width_m": 47,
+    "horizontal_length_m": 600,
+    "avg_slope_pct": 29
+   },
+   "avg_slope_deg_thirdparty": 16.2,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "A5",
+   "difficulty": "高级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "red",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 353,
+    "avg_width_m": 37,
+    "horizontal_length_m": 1477,
+    "avg_slope_pct": 24
+   },
+   "avg_slope_deg_thirdparty": 13.5,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "map_location_base_xy": "红线；J1（G1 索上站东南 ~70px 绿连接道上的 A1/C3 交汇点，base (1068,238)）向下，中段 A3 汇入 (846,556)，汇入 A6 蓝道 (826,605)。徽标 (980,422)"
+  },
+  {
+   "number": "B9",
+   "difficulty": "高级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "red",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 178,
+    "avg_width_m": 41,
+    "horizontal_length_m": 604,
+    "avg_slope_pct": 29
+   },
+   "avg_slope_deg_thirdparty": 16.2,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ]
+  },
+  {
+   "number": "C5",
+   "difficulty": "高级",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "red",
+   "on_official_overview": true,
+   "on_user_upload": true,
+   "official_table": {
+    "vertical_drop_m": 242,
+    "avg_width_m": 53,
+    "horizontal_length_m": 800,
+    "avg_slope_pct": 30
+   },
+   "avg_slope_deg_thirdparty": 16.7,
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "map_location_base_xy": "红线；G6 索上站旁红点 (1487,245) 向左下，徽标 (1420,370)，止于 C2 (1348,453)"
+  },
+  {
+   "number": "D2",
+   "difficulty": "专家",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "black",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 281,
+    "avg_width_m": 49,
+    "horizontal_length_m": 929,
+    "avg_slope_pct": 30
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "note": "D 系列在二期建设区（Phase 2 construction）附近，图上部分为灰色/浅色线"
+  },
+  {
+   "number": "D3",
+   "difficulty": "专家",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "black",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 280,
+    "avg_width_m": 47,
+    "horizontal_length_m": 1026,
+    "avg_slope_pct": 27
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "note": "D 系列在二期建设区（Phase 2 construction）附近，图上部分为灰色/浅色线"
+  },
+  {
+   "number": "D5",
+   "difficulty": "专家",
+   "difficulty_source": "official overview legend (滑雪道技能等级: 绿=初级道 Easiest, 蓝=中级道 Intermediate, 红=高级道 Advanced, 黑=黑道 Expert) + table section header",
+   "map_color": "black",
+   "on_official_overview": true,
+   "on_user_upload": false,
+   "official_table": {
+    "vertical_drop_m": 319,
+    "avg_width_m": 45,
+    "horizontal_length_m": 1323,
+    "avg_slope_pct": 24
+   },
+   "avg_slope_deg_thirdparty": "not listed",
+   "source": [
+    "official_overview_chonglihuaxue_2000.jpg 左下表（垂直落差/平均宽度/水平长度/平均坡度(百分比)），4x 放大读数",
+    "https://www.chonglihuaxue.cn/info.asp?id=165（度数表，第三方旅行社）"
+   ],
+   "note": "D 系列在二期建设区（Phase 2 construction）附近，图上部分为灰色/浅色线"
+  }
+ ],
+ "lifts": [
+  {
+   "id": "G1",
+   "name": "1索 Express 1",
+   "top": "base (1000,190) 索上站",
+   "bottom": "base (775,887) 索下站（雪如意综合服务大厅旁）"
+  },
+  {
+   "id": "G2",
+   "name": "2索 Express 2",
+   "top": "base (1262,590) 2索上站",
+   "bottom": "base (835,858)"
+  },
+  {
+   "id": "G3",
+   "name": "3索 Express 3",
+   "top": "base (1140,210) 3索上站",
+   "bottom": "base (1710,775) 3索下站"
+  },
+  {
+   "id": "G5",
+   "name": "5索 Express 5",
+   "note": "左上 G5（二期建设区旁）"
+  },
+  {
+   "id": "G6",
+   "name": "6索 Express 6",
+   "top": "base (1503,242) 6索上站",
+   "bottom": "base (1745,760) 6索下站"
+  },
+  {
+   "id": "M1",
+   "name": "魔毯 M1"
+  },
+  {
+   "id": "M2",
+   "name": "魔毯 M2"
+  },
+  {
+   "id": "T1",
+   "name": "拖牵 T1"
+  }
+ ]
+}

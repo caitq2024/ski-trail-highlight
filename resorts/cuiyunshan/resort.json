@@ -1,0 +1,73 @@
+{
+ "name": "翠云山银河滑雪场",
+ "name_en": "Cuiyunshan Galaxy Ski Resort",
+ "base": "base.jpg",
+ "map_source": {
+  "url": null,
+  "page": "http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4733683607508611243",
+  "original_file_name": "official_trail_status_2023-12-29.png",
+  "sha256": "2677a7a9286b2f4e429fdea15644ad5d11956cd9851f203e4b25e68c9674e618",
+  "original_size": [
+   1873,
+   1068
+  ],
+  "crop": [
+   56,
+   44,
+   1818,
+   810
+  ],
+  "scale": 1.0,
+  "base_size": [
+   1762,
+   766
+  ],
+  "resize": "cv2.INTER_AREA",
+  "what": "official 《雪道开放计划 TRAIL STATUS》 poster 2023-12-29, Baidu self-media repost (the image URL is signed, so it is scraped from the article page each time)",
+  "downloaded": "2026-12-02",
+  "note": "Run scripts/fetch_maps.py --resort cuiyunshan to download the original, crop [x0,y0,x1,y1], resize by scale and save base.jpg. All coordinates in routes.json / trace_spec.json are in base.jpg pixels.",
+  "url_regex": "https://miaobi-lite\\.bj\\.bcebos\\.com/miaobi/5mao/[^\"\\s\\\\]+0\\.png\\?authorization=[^\"\\s\\\\]+"
+ },
+ "base_source": "official_trail_status_2023-12-29.png (1873x1068, official 《雪道开放计划 TRAIL STATUS》 poster dated 2023-12-29, Baidu self-media repost, no watermark). Map area only: original crop x56:1818, y44:810 (1762x766; bottom trail table + rounded poster frame removed; title block and date/weather block kept, they are inside the map picture), scale 1.0. original_xy = base_xy / 1.0 + (56, 44).",
+ "source_crop": [
+  56,
+  44,
+  1818,
+  810
+ ],
+ "source_scale": 1.0,
+ "line_px": 6.5,
+ "crop": null,
+ "cover": [],
+ "legend": "green=初级 (BEGINNER)  blue=中级 (INTERMEDIATE)  black=高级 (ADVANCED). Trails carry round constellation badges (name + new number, e.g. ♍B5 处女座 Virgo); black square ✕ markers = junctions/crossings. A缆车 = purple vertical line; red lines = ski-in/ski-out + 魔毯.",
+ "difficulty_symbols": {
+  "初级": {
+   "color": "#7BAA3C",
+   "shape": "circle"
+  },
+  "中级": {
+   "color": "#1E3C8C"
+  },
+  "高级": {
+   "color": "#141414"
+  }
+ },
+ "style": {
+  "theme": "green"
+ },
+ "notes": "trails.json (copied from trail_maps/cuiyunshan/) map_location coordinates are in 1873px original coords: base = original - (56,44). Map has no direction arrows. Lines are ~6-7 px wide; light green (~#76A04C core) on pale green-white snow.",
+ "slopes": {
+  "trails_file": "trails.json",
+  "match": "name_cn",
+  "format": "均坡 {stats_from_map_table.avg_slope_deg}°",
+  "_note": "official poster table: 平均坡度 only (degrees)",
+  "routes": {
+   "virgo": "处女座",
+   "scorpio_b1": "天蝎座",
+   "pisces_b2": "双鱼座",
+   "cancer_b3": "巨蟹座",
+   "capricorn_a6": "摩羯座",
+   "aries_a8": "白羊座"
+  }
+ }
+}

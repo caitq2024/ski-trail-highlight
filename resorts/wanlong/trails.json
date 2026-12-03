@@ -1,0 +1,690 @@
+{
+  "resort": "万龙滑雪场 / 万龙度假天堂 (Wanlong Paradise Resort), 崇礼, 河北",
+  "recommended_map": "66ski_wanlong_2025-10.jpg",
+  "recommended_map_size": [
+    7334,
+    5018
+  ],
+  "coordinate_note": "label_xy 为推荐图（7334x5018）上雪道名称标签的大致像素位置，误差约 ±100px，仅供第 2 步定位起点",
+  "difficulty_note": "难度取自官方图雪道信息表‘级别’；表中只有初/中/高级，图上用双钻图标标出的 16 大奔头、24 霜龙道、26 风龙道 记为‘专家’（difficulty_official_table 保留原表级别）",
+  "official_trail_count": 32,
+  "retrieved": "2026-12-02",
+  "trails": [
+    {
+      "number": 1,
+      "name_cn": "长龙道",
+      "name_en": "Changlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "初级",
+      "difficulty_official_table": "初级",
+      "length_m": 4160,
+      "top_altitude_m": "1857",
+      "avg_max_slope": "8°/12°",
+      "on_map": true,
+      "map_location": "最长的初级绿道：从山顶万龙木屋西侧出发沿左侧山脊大回环（经八角亭休息室、B/C 野雪区上方），绕左半边整座山后从左下方回到卧龙道/盛龙公寓一带；地图左上至左下的长绿线",
+      "label_xy_on_recommended_map": [
+        1377,
+        2578
+      ],
+      "old_number_on_skiresort_map": 1,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 2,
+      "name_cn": "短龙道",
+      "name_en": "Duanlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "初级",
+      "difficulty_official_table": "初级",
+      "length_m": 800,
+      "top_altitude_m": "/",
+      "avg_max_slope": "6°/9°",
+      "on_map": true,
+      "map_location": "左上 B/C 野雪区右侧的短绿色竖向连接道，连接长龙道上下两段",
+      "label_xy_on_recommended_map": [
+        2131,
+        2166
+      ],
+      "old_number_on_skiresort_map": 2,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 3,
+      "name_cn": "游龙道",
+      "name_en": "Youlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 3500,
+      "top_altitude_m": "1885",
+      "avg_max_slope": "15°/22°",
+      "on_map": true,
+      "map_location": "左侧中部蓝色 S 形弯道，从长龙道分出，蜿蜒下行到盛龙公寓方向（标注‘通往盛龙公寓’），位于 D 区与中华龙道之间",
+      "label_xy_on_recommended_map": [
+        2102,
+        2692
+      ],
+      "old_number_on_skiresort_map": 3,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 4,
+      "name_cn": "中华龙道",
+      "name_en": "Zhonghualong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 3000,
+      "top_altitude_m": "1873",
+      "avg_max_slope": "16°/26°",
+      "on_map": true,
+      "map_location": "左半区中央长黑线，自上而下几乎笔直，位于游龙道右侧、E 区野雪林左侧，下端到卧龙道/初级练习区",
+      "label_xy_on_recommended_map": [
+        2401,
+        2635
+      ],
+      "old_number_on_skiresort_map": 4,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 5,
+      "name_cn": "卧龙道",
+      "name_en": "Wolong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "初级",
+      "difficulty_official_table": "初级",
+      "length_m": 300,
+      "top_altitude_m": "1668",
+      "avg_max_slope": "5°/12°",
+      "on_map": true,
+      "map_location": "山脚底部绿色横道（双龙酒店—万龙公寓之间），旁边为初级练习区及魔毯",
+      "label_xy_on_recommended_map": [
+        2880,
+        3440
+      ],
+      "old_number_on_skiresort_map": 5,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 6,
+      "name_cn": "玉龙道",
+      "name_en": "Yulong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 2500,
+      "top_altitude_m": "2110",
+      "avg_max_slope": "18°/20°",
+      "on_map": true,
+      "map_location": "从山顶西侧长龙道起点处分出的蓝线，沿 F 区左缘斜向左下，到半山后折向中间，最后汇入 1/2 号索道底站附近",
+      "label_xy_on_recommended_map": [
+        3060,
+        2022
+      ],
+      "old_number_on_skiresort_map": 6,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 7,
+      "name_cn": "金龙道",
+      "name_en": "Jinlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1900,
+      "top_altitude_m": "2109",
+      "avg_max_slope": "18°/26°",
+      "on_map": true,
+      "map_location": "山顶出发最左侧的黑线（F 区右侧），向下到半山汇入玉龙道",
+      "label_xy_on_recommended_map": [
+        3367,
+        1856
+      ],
+      "old_number_on_skiresort_map": 7,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 8,
+      "name_cn": "恐龙道",
+      "name_en": "Konglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1100,
+      "top_altitude_m": "2100",
+      "avg_max_slope": "20°/25°",
+      "on_map": true,
+      "map_location": "金龙道右侧黑线（标注旁有‘恐龙谷’），山顶到半山与小龙道交汇处",
+      "label_xy_on_recommended_map": [
+        3686,
+        1792
+      ],
+      "old_number_on_skiresort_map": 8,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 9,
+      "name_cn": "翔龙道",
+      "name_en": "Xianglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 900,
+      "top_altitude_m": "/",
+      "avg_max_slope": "19°/26°",
+      "on_map": true,
+      "map_location": "山顶正下方 G 区左侧短黑线，到半山小龙道附近",
+      "label_xy_on_recommended_map": [
+        3859,
+        1613
+      ],
+      "old_number_on_skiresort_map": 9,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 10,
+      "name_cn": "飞龙道",
+      "name_en": "Feilong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 1300,
+      "top_altitude_m": "2079",
+      "avg_max_slope": "20°/25°",
+      "on_map": true,
+      "map_location": "山顶中部 G 区与 K 区之间的蓝线，向下汇入小龙道",
+      "label_xy_on_recommended_map": [
+        3967,
+        1677
+      ],
+      "old_number_on_skiresort_map": 10,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 11,
+      "name_cn": "小龙道",
+      "name_en": "Xiaolong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 600,
+      "top_altitude_m": "856",
+      "avg_max_slope": "10°/18°",
+      "on_map": true,
+      "map_location": "半山腰横向蓝色连接道（K 区下方），从银龙道底部向左连到酷龙道/玉龙道",
+      "label_xy_on_recommended_map": [
+        3712,
+        2073
+      ],
+      "old_number_on_skiresort_map": 11,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 12,
+      "name_cn": "酷龙道",
+      "name_en": "Kulong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 799,
+      "top_altitude_m": "1792",
+      "avg_max_slope": "22°/25°",
+      "on_map": true,
+      "map_location": "中左半山蓝线，从小龙道向左下到 1/2 号索道底站方向（H 区左侧）",
+      "label_xy_on_recommended_map": [
+        3443,
+        2342
+      ],
+      "old_number_on_skiresort_map": 12,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 13,
+      "name_cn": "炫龙道",
+      "name_en": "Xuanlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1900,
+      "top_altitude_m": "1834",
+      "avg_max_slope": "22°/31°",
+      "on_map": true,
+      "map_location": "中部黑线，H/I 区右侧，从半山向下到 1/2 号索道底站",
+      "label_xy_on_recommended_map": [
+        3699,
+        2342
+      ],
+      "old_number_on_skiresort_map": 13,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 14,
+      "name_cn": "猛龙道",
+      "name_en": "Menglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1800,
+      "top_altitude_m": "1830",
+      "avg_max_slope": "22°/30°",
+      "on_map": true,
+      "map_location": "中部黑线，大奔头右侧，从半山（银龙道底部）直下到 1/2 号索道底站",
+      "label_xy_on_recommended_map": [
+        4057,
+        2508
+      ],
+      "old_number_on_skiresort_map": 14,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 15,
+      "name_cn": "银龙道",
+      "name_en": "Yinlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 1300,
+      "top_altitude_m": "2110",
+      "avg_max_slope": "12°/15°",
+      "on_map": true,
+      "map_location": "山顶中部蓝线，从山顶直下到半山（K 区右侧），与腾龙道上段并行；之后接小龙道或高级道",
+      "label_xy_on_recommended_map": [
+        4082,
+        1754
+      ],
+      "old_number_on_skiresort_map": 15,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 16,
+      "name_cn": "大奔头",
+      "name_en": "Dabentou",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "专家",
+      "difficulty_official_table": "高级",
+      "length_m": 400,
+      "top_altitude_m": "1908",
+      "avg_max_slope": "24°/30°",
+      "on_map": true,
+      "map_location": "中部 I 区与猛龙道之间的短陡坡，地图上为双钻（双钻高级道）图标；表中级别标‘高级’",
+      "label_xy_on_recommended_map": [
+        3878,
+        2406
+      ],
+      "old_number_on_skiresort_map": null,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 17,
+      "name_cn": "威龙道",
+      "name_en": "Weilong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 2000,
+      "top_altitude_m": "1663",
+      "avg_max_slope": "18°/26°",
+      "on_map": true,
+      "map_location": "中右黑线，从半山（银龙道底部）向下至 J 区右侧，接雨龙道/娇龙道；开板试滑常开（2026-10-23 首开即此道）",
+      "label_xy_on_recommended_map": [
+        4274,
+        2598
+      ],
+      "old_number_on_skiresort_map": 16,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 18,
+      "name_cn": "雨龙道",
+      "name_en": "Yulong (rain)",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 850,
+      "top_altitude_m": "1752",
+      "avg_max_slope": "13°/12°(sic)",
+      "on_map": true,
+      "map_location": "中下部斜向短道（注意：地图上画成黑线+黑钻图标，但雪道表级别为‘中级’，图表不一致，以表为准），从威龙道下段斜向左下到 1/2 号索道底站",
+      "label_xy_on_recommended_map": [
+        4261,
+        3019
+      ],
+      "old_number_on_skiresort_map": 17,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 19,
+      "name_cn": "娇龙道",
+      "name_en": "Jiaolong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "初级",
+      "difficulty_official_table": "初级",
+      "length_m": 700,
+      "top_altitude_m": "1646",
+      "avg_max_slope": "7°/10°",
+      "on_map": true,
+      "map_location": "山脚底部绿色横道，从 2 号索道底站经 4 号索道一直向右到 5/6 号索道底站",
+      "label_xy_on_recommended_map": [
+        4300,
+        3160
+      ],
+      "old_number_on_skiresort_map": 18,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 20,
+      "name_cn": "腾龙道",
+      "name_en": "Tenglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1900,
+      "top_altitude_m": "2018",
+      "avg_max_slope": "18°/28°",
+      "on_map": true,
+      "map_location": "中右长黑线，从山顶（腾龙道上段为蓝色，与银龙道并行）向下到 4 号索道底站附近",
+      "label_xy_on_recommended_map": [
+        4466,
+        2470
+      ],
+      "old_number_on_skiresort_map": 19,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 21,
+      "name_cn": "逸龙道",
+      "name_en": "Yilong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 650,
+      "top_altitude_m": "/",
+      "avg_max_slope": "/",
+      "on_map": true,
+      "map_location": "中右区 M 野雪区上方的短黑线，从海龙道下段分出",
+      "label_xy_on_recommended_map": [
+        4360,
+        1990
+      ],
+      "old_number_on_skiresort_map": 20,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 22,
+      "name_cn": "海龙道",
+      "name_en": "Hailong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1880,
+      "top_altitude_m": "2010",
+      "avg_max_slope": "19°/22°",
+      "on_map": true,
+      "map_location": "山顶中右第一条黑线（L 区左侧），向下接逸龙道/腾龙道方向",
+      "label_xy_on_recommended_map": [
+        4220,
+        1600
+      ],
+      "old_number_on_skiresort_map": 21,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 23,
+      "name_cn": "雾龙道",
+      "name_en": "Wulong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 400,
+      "top_altitude_m": "/",
+      "avg_max_slope": "/",
+      "on_map": true,
+      "map_location": "山顶中右短黑线，位于海龙道与霜龙谷之间（L 区左下）",
+      "label_xy_on_recommended_map": [
+        4340,
+        1630
+      ],
+      "old_number_on_skiresort_map": 22,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 24,
+      "name_cn": "霜龙道",
+      "name_en": "Shuanglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "专家",
+      "difficulty_official_table": "高级",
+      "length_m": 650,
+      "top_altitude_m": "2015",
+      "avg_max_slope": "25°/30°",
+      "on_map": true,
+      "map_location": "山顶中右，L 区与 N 区之间的短陡道，地图上为双钻图标；表中级别标‘高级’",
+      "label_xy_on_recommended_map": [
+        4480,
+        1630
+      ],
+      "old_number_on_skiresort_map": 23,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 25,
+      "name_cn": "雪龙道",
+      "name_en": "Xuelong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 550,
+      "top_altitude_m": "1993",
+      "avg_max_slope": "19°/28°",
+      "on_map": true,
+      "map_location": "N 区与 O 区之间的黑线，从山顶向下",
+      "label_xy_on_recommended_map": [
+        4600,
+        1770
+      ],
+      "old_number_on_skiresort_map": 24,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 26,
+      "name_cn": "风龙道",
+      "name_en": "Fenglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "专家",
+      "difficulty_official_table": "高级",
+      "length_m": 2600,
+      "top_altitude_m": "1991",
+      "avg_max_slope": "27°/29°",
+      "on_map": true,
+      "map_location": "中右区从 O 区下方斜向左下的黑线，地图上为双钻图标（表中‘高级’，平均坡度 27° 为全场最陡）；下接 5 号索道底站方向",
+      "label_xy_on_recommended_map": [
+        4730,
+        1990
+      ],
+      "old_number_on_skiresort_map": 25,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 27,
+      "name_cn": "云龙道",
+      "name_en": "Yunlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 2200,
+      "top_altitude_m": "2057",
+      "avg_max_slope": "12°/25°",
+      "on_map": true,
+      "map_location": "右半区 P 区与 Q/R 区之间的长黑线，从山顶到 5 号索道底站",
+      "label_xy_on_recommended_map": [
+        5030,
+        2330
+      ],
+      "old_number_on_skiresort_map": 26,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 28,
+      "name_cn": "绿龙道",
+      "name_en": "Lvlong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 1800,
+      "top_altitude_m": "2024",
+      "avg_max_slope": "18°/30°",
+      "on_map": true,
+      "map_location": "右半区 R 区与 S/T 区之间的长黑线，从山顶东侧直下到 6 号索道底站附近",
+      "label_xy_on_recommended_map": [
+        5544,
+        2355
+      ],
+      "old_number_on_skiresort_map": 27,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 29,
+      "name_cn": "紫龙道",
+      "name_en": "Zilong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 700,
+      "top_altitude_m": "1660",
+      "avg_max_slope": "10°/12°",
+      "on_map": true,
+      "map_location": "右下方短蓝线，五彩龙道末段向下到 6 号索道底站",
+      "label_xy_on_recommended_map": [
+        5746,
+        3025
+      ],
+      "old_number_on_skiresort_map": 28,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 30,
+      "name_cn": "五彩龙道",
+      "name_en": "Wucailong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "中级",
+      "difficulty_official_table": "中级",
+      "length_m": 1800,
+      "top_altitude_m": "1978",
+      "avg_max_slope": "16°/25°",
+      "on_map": true,
+      "map_location": "最右侧大弧形蓝线：从山顶东侧星空房车处沿 S/T 区外缘绕下，到 T 区下方分为紫龙道（去 6 索）和通往 7 号索道的连接道",
+      "label_xy_on_recommended_map": [
+        5793,
+        2059
+      ],
+      "old_number_on_skiresort_map": 29,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 31,
+      "name_cn": "赤龙道",
+      "name_en": "Chilong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 200,
+      "top_altitude_m": "1699",
+      "avg_max_slope": "20°/25°",
+      "on_map": true,
+      "map_location": "最右下角 U 区右侧短黑线，到 7 号索道底站",
+      "label_xy_on_recommended_map": [
+        6650,
+        3088
+      ],
+      "old_number_on_skiresort_map": 30,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    },
+    {
+      "number": 32,
+      "name_cn": "黄龙道",
+      "name_en": "Huanglong",
+      "name_en_note": "拼音音译，官方图无英文雪道名",
+      "difficulty": "高级",
+      "difficulty_official_table": "高级",
+      "length_m": 850,
+      "top_altitude_m": "1779",
+      "avg_max_slope": "22°/30°",
+      "on_map": true,
+      "map_location": "最右下角、赤龙道右侧的黑线，到 7 号索道底站（红花梁隧道上方）",
+      "label_xy_on_recommended_map": [
+        6821,
+        3119
+      ],
+      "old_number_on_skiresort_map": 31,
+      "source": "官方雪道全景图 2025.10版（66ski.com 转载原图）雪道信息表 + 图面目视；2026.09版表格一致；参数另见 chonglihuaxue.com/info.asp?id=240"
+    }
+  ],
+  "extra_features_on_map": [
+    {
+      "number": null,
+      "name_cn": "霜龙谷",
+      "name_en": "Shuanglong Gully",
+      "difficulty": "高级",
+      "on_map": true,
+      "map_location": "山顶中右，雾龙道与霜龙道之间的短黑线，带黑钻图标；不在 32 条雪道表内（疑为霜龙道旁的沟槽/野雪支线）",
+      "label_xy_on_recommended_map": [
+        4390,
+        1650
+      ],
+      "source": "官方图图面标注，未在雪道表中，属性待确认",
+      "uncertain": true
+    },
+    {
+      "number": null,
+      "name_cn": "恐龙谷",
+      "name_en": "Konglong Gully",
+      "difficulty": "高级",
+      "on_map": true,
+      "map_location": "08 恐龙道旁的黑钻标注，与恐龙道并行的沟槽；不在雪道表内",
+      "label_xy_on_recommended_map": [
+        3740,
+        1830
+      ],
+      "source": "官方图图面标注，未在雪道表中，属性待确认",
+      "uncertain": true
+    },
+    {
+      "number": null,
+      "name_cn": "腾龙道上段",
+      "name_en": "Tenglong Upper",
+      "difficulty": "中级",
+      "on_map": true,
+      "map_location": "山顶中部、银龙道右侧并行的蓝线，到半山后接腾龙道（黑）",
+      "label_xy_on_recommended_map": [
+        4290,
+        1850
+      ],
+      "source": "官方图图面标注（蓝色=中级），为 20 腾龙道的上段",
+      "uncertain": false
+    },
+    {
+      "number": null,
+      "name_cn": "初级练习区 / 单板练习区",
+      "name_en": "Beginner area / Snowboard practice area",
+      "difficulty": "初级",
+      "on_map": true,
+      "map_location": "山脚卧龙道东侧（初级练习区，魔毯），单板练习区在其上方紫色网格区域",
+      "label_xy_on_recommended_map": [
+        3170,
+        3330
+      ],
+      "source": "官方图图面标注",
+      "uncertain": false
+    },
+    {
+      "number": null,
+      "name_cn": "野雪区 A–U",
+      "name_en": "Off-piste / tree zones A–U",
+      "difficulty": "专家",
+      "on_map": true,
+      "map_location": "图中红圈字母 A–U 及橙色斜线区域，分布于雪道之间",
+      "source": "官方图图例‘野雪区’",
+      "uncertain": false
+    }
+  ]
+}

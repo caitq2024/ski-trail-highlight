@@ -1,0 +1,267 @@
+{
+ "image": "base.jpg",
+ "tracer": "scripts/trace_multi.py (skill v0.5; reproduces routes.json exactly, 2026-12-02)",
+ "notes": "Nanshan 2026-27 official map (nanshanski.com /nsjj, 4666x3499). base.jpg = original crop x180:4620, y40:3499 (4440x3459) resized x0.6 -> 2664x2075; original_xy = base_xy/0.6 + (180,40). Guide points eyeballed on full-res zoom crops (orig coords) and converted. Traced with (a scratch script) (scratch wrapper: 'lightblue' colour gate + track mode); plain trace_route.py does not know colour 'lightblue' (KeyError). Identification by legend: C1 老中级道 Old Intermediate Trail 500m 18deg; C2 新中级道 New Intermediate Trail 700m 15deg; C1/C2 circle labels sit on the traced lines.",
+ "routes": {
+  "mid_old": {
+   "label": "C1 老中级道 Old Intermediate Trail（中线4人缆车上站 → 左侧弧线 → 中线4人缆车下站）",
+   "color": "lightblue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 9.0,
+     "sigma": 4,
+     "note": "below the Midline chair top-station icon -> left arc -> above C1 label",
+     "guide": [
+      [
+       987.6,
+       853.8
+      ],
+      [
+       975.6,
+       870.0
+      ],
+      [
+       963.6,
+       900.0
+      ],
+      [
+       955.2,
+       948.0
+      ],
+      [
+       957.6,
+       1008.0
+      ],
+      [
+       975.6,
+       1062.0
+      ],
+      [
+       1003.2,
+       1113.0
+      ],
+      [
+       1029.6,
+       1146.0
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "note": "C1 label circle + arrowhead cover the line; bridged",
+     "guide": [
+      [
+       1029.6,
+       1146.0
+      ],
+      [
+       1105.2,
+       1221.0
+      ]
+     ]
+    },
+    {
+     "mode": "track",
+     "half": 9.0,
+     "sigma": 4,
+     "note": "after arrow -> down to Midline chair bottom station (B3 green merges alongside from x~2480)",
+     "guide": [
+      [
+       1105.2,
+       1221.0
+      ],
+      [
+       1152.0,
+       1270.8
+      ],
+      [
+       1212.0,
+       1330.8
+      ],
+      [
+       1272.0,
+       1386.0
+      ],
+      [
+       1332.0,
+       1435.2
+      ],
+      [
+       1380.0,
+       1477.2
+      ],
+      [
+       1422.0,
+       1509.6
+      ],
+      [
+       1467.0,
+       1533.6
+      ],
+      [
+       1485.0,
+       1537.2
+      ]
+     ]
+    }
+   ]
+  },
+  "mid_new": {
+   "label": "C2 新中级道 New Intermediate Trail（新中级道4人缆车上站 → 右侧 → 新中级道4人缆车下站）",
+   "color": "lightblue",
+   "difficulty": "中级",
+   "strokes": [
+    {
+     "mode": "track",
+     "half": 8.0,
+     "sigma": 4,
+     "note": "from the New-Intermediate chair top-station icon along the top edge (branch down to M2 at x~2100 ignored) to the C2 label",
+     "guide": [
+      [
+       1062.0,
+       817.2
+      ],
+      [
+       1066.8,
+       826.8
+      ],
+      [
+       1077.0,
+       832.2
+      ],
+      [
+       1092.0,
+       832.8
+      ],
+      [
+       1110.0,
+       827.4
+      ],
+      [
+       1128.0,
+       823.2
+      ],
+      [
+       1152.0,
+       822.0
+      ],
+      [
+       1182.0,
+       829.2
+      ],
+      [
+       1212.0,
+       841.2
+      ],
+      [
+       1279.2,
+       867.6
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "note": "C2 label + arrowhead",
+     "guide": [
+      [
+       1279.2,
+       867.6
+      ],
+      [
+       1359.0,
+       913.8
+      ]
+     ]
+    },
+    {
+     "mode": "track",
+     "half": 8.0,
+     "sigma": 4,
+     "note": "outer line; at (2715,1725) E1 wave trail forks off to the inside, C2 keeps the outer line",
+     "guide": [
+      [
+       1359.0,
+       913.8
+      ],
+      [
+       1452.0,
+       967.2
+      ],
+      [
+       1512.0,
+       1005.6
+      ],
+      [
+       1548.0,
+       1035.0
+      ],
+      [
+       1572.0,
+       1056.0
+      ],
+      [
+       1587.6,
+       1080.0
+      ]
+     ]
+    },
+    {
+     "fit": false,
+     "note": "second C2 label + arrowhead",
+     "guide": [
+      [
+       1587.6,
+       1080.0
+      ],
+      [
+       1683.0,
+       1146.0
+      ]
+     ]
+    },
+    {
+     "mode": "track",
+     "half": 8.0,
+     "sigma": 4,
+     "note": "down to the New-Intermediate chair bottom station; E1 rejoins from the inside at ~(3160,2160)",
+     "guide": [
+      [
+       1683.0,
+       1146.0
+      ],
+      [
+       1719.0,
+       1176.0
+      ],
+      [
+       1746.0,
+       1206.0
+      ],
+      [
+       1773.0,
+       1236.0
+      ],
+      [
+       1798.8,
+       1266.0
+      ],
+      [
+       1824.0,
+       1296.0
+      ],
+      [
+       1844.4,
+       1326.0
+      ],
+      [
+       1849.2,
+       1335.6
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

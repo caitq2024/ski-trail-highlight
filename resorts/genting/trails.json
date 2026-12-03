@@ -1,0 +1,707 @@
+{
+ "resort": "云顶滑雪公园 / 密苑云顶乐园 (Genting / Yunding Snow Park, Chongli)",
+ "recommended_map": "sohu_official_2024-25_3200.jpg (3200x1750)",
+ "coordinate_note": "map_location中的(x,y)为推荐图3200x1750像素上编号牌/标签的大致位置，目测估计，误差约±40px",
+ "official_summary": "官网雪场概况: 41条雪道(13高级/20中级/2初级/6野雪道和雪地公园)；第三方chonglihuaxue整理32条正式雪道+7个赛事场地",
+ "difficulty_source": "难度/长度/坡度来自chonglihuaxue.cn整理表；与图上绿/蓝/黑符号逐条核对一致",
+ "trails": [
+  {
+   "name_cn": "锦带花",
+   "name_en": "Easy Street",
+   "number": "3A",
+   "difficulty": "初级",
+   "length_m": 775,
+   "avg_width_m": 16,
+   "avg_slope_deg": 9,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "底部横向绿线，沿3号缆车下方从云顶大酒店向右到云顶世界；编号3A约(2115,1300)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "雪绒花",
+   "name_en": "Edelweiss",
+   "number": "5A",
+   "difficulty": "初级",
+   "length_m": 631,
+   "avg_width_m": 46,
+   "avg_slope_deg": 11,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右下，5号缆车左侧绿线，从云顶世界向上到5号缆车上站；编号5A约(2393,1208)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "风铃草",
+   "name_en": "Canterbury Bells",
+   "number": "22E",
+   "difficulty": "初级",
+   "length_m": 952,
+   "avg_width_m": null,
+   "avg_slope_deg": 5,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左下底部横向绿线，22号缆车下站→儿童区/酒店；编号22E约(1060,1408)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "曼陀罗",
+   "name_en": "MoonChaser-HongQi HS3",
+   "number": "1A",
+   "difficulty": "中级",
+   "length_m": 2094,
+   "avg_width_m": 40,
+   "avg_slope_deg": 19,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中央长蓝线，从金花阁(山顶)沿1号缆车左侧一路下到云顶大酒店；编号1A约(1872,602)和(1728,785)",
+   "note": "26-27开业首日开放道(见wechat_official_2026-27_opening.jpg)",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "玉竹",
+   "name_en": "Bamboo Strait",
+   "number": "1B",
+   "difficulty": "中级",
+   "length_m": 881,
+   "avg_width_m": 41,
+   "avg_slope_deg": 22,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中上，1C/1D右侧的短蓝线；编号1B约(1772,533)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "花锚",
+   "name_en": "Halina",
+   "number": "1C",
+   "difficulty": "中级",
+   "length_m": 1296,
+   "avg_width_m": 27,
+   "avg_slope_deg": 19,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "山顶向左横穿的蓝线(Halina)再向下；编号1C约(1553,562)、(1533,690)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "田旋花",
+   "name_en": "Morning Glory",
+   "number": "1F",
+   "difficulty": "中级",
+   "length_m": 749,
+   "avg_width_m": 34,
+   "avg_slope_deg": 17,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "山顶右下方蓝线，沿回转地形公园；编号1F约(2132,560)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "柳兰",
+   "name_en": "Fireweed",
+   "number": "1G",
+   "difficulty": "中级",
+   "length_m": 399,
+   "avg_width_m": 35,
+   "avg_slope_deg": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "金花阁右侧山脊蓝线(Fireweed)；图上未见1G编号，按名称对应",
+   "note": "编号未在图上标出",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "剪秋萝",
+   "name_en": "Sunchaser",
+   "number": "2A",
+   "difficulty": "中级",
+   "length_m": 313,
+   "avg_width_m": 47,
+   "avg_slope_deg": 10,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中下，1号缆车右侧短蓝线；编号2A约(1625,1195)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "芍药花",
+   "name_en": "Saxophone",
+   "number": "6A",
+   "difficulty": "中级",
+   "length_m": 2032,
+   "avg_width_m": 30,
+   "avg_slope_deg": 14,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "最右侧长蓝线，从山顶右侧绕到障碍追逐场地；编号6A约(2760,717)",
+   "note": "来源另列为'障碍追逐'赛道(6A)",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "薰衣草",
+   "name_en": "Lavender Land-HongQi HS7",
+   "number": "6B",
+   "difficulty": "中级",
+   "length_m": 1721,
+   "avg_width_m": 39,
+   "avg_slope_deg": 16,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右上，地形公园区中间的长蓝线；编号6B约(2490,517)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "紫丁香",
+   "name_en": "Lilac",
+   "number": "6C",
+   "difficulty": "中级",
+   "length_m": 786,
+   "avg_width_m": 49,
+   "avg_slope_deg": 21,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右上，6号缆车右侧蓝线，沿平行大回转场地；编号6C约(2393,560)",
+   "note": "来源另列为'平行大回转'赛道(6C)",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "翠菊花",
+   "name_en": "King's Pleasure",
+   "number": "6K",
+   "difficulty": "中级",
+   "length_m": 396,
+   "avg_width_m": 15,
+   "avg_slope_deg": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "山顶最右上方短蓝线(近云顶&万龙连接道)；标签约(2400,390)，图上未见6K编号",
+   "note": "编号未在图上标出",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "山丹丹",
+   "name_en": "Queen's Lane",
+   "number": "6L",
+   "difficulty": "中级",
+   "length_m": 602,
+   "avg_width_m": 78,
+   "avg_slope_deg": null,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右上，6B上方蓝线(Queen's Lane)；标签约(2575,455)，图上未见6L编号",
+   "note": "编号未在图上标出",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "花苜蓿",
+   "name_en": "White Clover",
+   "number": "6O",
+   "difficulty": "中级",
+   "length_m": 489,
+   "avg_width_m": 43,
+   "avg_slope_deg": 20,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "右上，6B与6A之间短蓝线；编号6O约(2680,610)",
+   "note": "编号为字母O(图上似'60')",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "向日葵",
+   "name_en": "Sunflower",
+   "number": "8C",
+   "difficulty": "中级",
+   "length_m": 712,
+   "avg_width_m": 48,
+   "avg_slope_deg": 28,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左中，8B右侧蓝线向下到空中技巧场地；编号8C约(1430,1190)",
+   "note": "来源另列为'空中技巧'(8C)",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "水杨梅",
+   "name_en": "Queen Bee",
+   "number": "8E",
+   "difficulty": "中级",
+   "length_m": 302,
+   "avg_width_m": 34,
+   "avg_slope_deg": 12,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左上，22号缆车上站右侧蓝线；编号8E约(1352,588)、(1365,718)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "百里香",
+   "name_en": "Thymus",
+   "number": "22D",
+   "difficulty": "中级",
+   "length_m": 1906,
+   "avg_width_m": 41,
+   "avg_slope_deg": 20,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "最左侧长蓝线，从22号缆车上站绕左侧下到22号缆车下站；编号22D约(862,1005)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "布勒道",
+   "name_en": "Buller Way",
+   "number": "22G",
+   "difficulty": "中级",
+   "length_m": 505,
+   "avg_width_m": null,
+   "avg_slope_deg": 11,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左中，22号缆车右侧弯曲蓝线；编号22G约(1170,958)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "野罂粟",
+   "name_en": "Poppy",
+   "number": "1D",
+   "difficulty": "高级",
+   "length_m": 603,
+   "avg_width_m": 37,
+   "avg_slope_deg": 30,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中上，1C与1B之间黑线；编号1D约(1620,597)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "蒲公英",
+   "name_en": "LAAX/Lions Tooth",
+   "number": "1E",
+   "difficulty": "高级",
+   "length_m": 1524,
+   "avg_width_m": 25,
+   "avg_slope_deg": 20,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中部，1号缆车右侧由山顶下来的长黑线；编号1E约(1955,770)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "金莲花",
+   "name_en": null,
+   "number": "6D",
+   "difficulty": "高级",
+   "length_m": 720,
+   "avg_width_m": 52,
+   "avg_slope_deg": 26,
+   "type": "trail",
+   "on_map": "uncertain",
+   "map_location": "来源称6D=坡面障碍技巧赛道；图上右上'坡面障碍技巧场地 Slopestyle'灰色赛道约(2390,680)，但图上无'金莲花'/6D标注",
+   "note": "对应关系为推断",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "银莲花",
+   "name_en": "Venus",
+   "number": "6E",
+   "difficulty": "高级",
+   "length_m": 670,
+   "avg_width_m": 58,
+   "avg_slope_deg": 30,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中右，6号缆车左侧黑线；编号6E约(2152,671)",
+   "note": "来源另列为'U型场地'(6E)，图上6E为普通黑道",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "野玫瑰",
+   "name_en": "Wild Rose-HongQi H9",
+   "number": "6F",
+   "difficulty": "高级",
+   "length_m": 1321,
+   "avg_width_m": 32,
+   "avg_slope_deg": 22,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中右，6E下方平行长黑线到6号缆车下站；编号6F约(2347,878)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "狼毒花",
+   "name_en": "Euphoria",
+   "number": "6G",
+   "difficulty": "高级",
+   "length_m": 473,
+   "avg_width_m": 35,
+   "avg_slope_deg": 29,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "中下偏右黑线；编号6G约(2218,1140)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "铁线莲",
+   "name_en": "Adrenaline",
+   "number": "8A",
+   "difficulty": "高级",
+   "length_m": 463,
+   "avg_width_m": 44,
+   "avg_slope_deg": 37,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左中，8B上方黑线；编号8A约(1568,1007)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "凤仙花",
+   "name_en": "Touch-me-not",
+   "number": "8B",
+   "difficulty": "高级",
+   "length_m": 540,
+   "avg_width_m": 49,
+   "avg_slope_deg": 33,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左中下黑线；编号8B约(1520,1140)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "太浩岩壁",
+   "name_en": "Palisades Tahoe",
+   "number": "8D",
+   "difficulty": "高级",
+   "length_m": 1468,
+   "avg_width_m": 39,
+   "avg_slope_deg": 23,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左中，从22号缆车上站附近向下到活动专属地形公园的长黑线；编号8D约(1225,1125)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "蓝刺头",
+   "name_en": "Globe Thistle/Descente (蓝刺头/迪桑特挑战之道)",
+   "number": "22A",
+   "difficulty": "高级",
+   "length_m": 465,
+   "avg_width_m": 38,
+   "avg_slope_deg": 37,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左上，22号缆车上站右侧黑线沿缆车下行；编号22A约(1293,747)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "野蔷薇",
+   "name_en": "Field Rose",
+   "number": "22B",
+   "difficulty": "高级",
+   "length_m": 906,
+   "avg_width_m": 39,
+   "avg_slope_deg": 30,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左上，22A左侧黑线；编号22B约(1123,748)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "天仙子",
+   "name_en": "Henbane",
+   "number": "22C",
+   "difficulty": "高级",
+   "length_m": 474,
+   "avg_width_m": 38,
+   "avg_slope_deg": 38,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左上，22B左侧黑线；编号22C约(1005,772)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "白芷花",
+   "name_en": "Angelica Flower",
+   "number": "22F",
+   "difficulty": "高级",
+   "length_m": 865,
+   "avg_width_m": 21,
+   "avg_slope_deg": 38,
+   "type": "trail",
+   "on_map": true,
+   "map_location": "左中下，22G下方黑线；编号22F约(1157,1170)",
+   "note": "",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "U型场地",
+   "name_en": "Half Pipe",
+   "number": "6E",
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "右上地形公园区，6号缆车上站右下的U型槽约(2560,770)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "平行大回转场地",
+   "name_en": "Parallel Giant Slalom",
+   "number": "6C",
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "右上，与紫丁香6C并行的灰色赛道约(2470,560)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "坡面障碍技巧场地",
+   "name_en": "Slopestyle",
+   "number": "6D",
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "右上，6号缆车右侧灰色波浪赛道约(2390,680)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "障碍追逐场地",
+   "name_en": "Cross",
+   "number": "6A",
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "右侧，6A旁灰色赛道终点约(2830,850)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "空中技巧场地",
+   "name_en": "Aerial Jump",
+   "number": "7A/8C",
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "右侧中部灰色短道约(2900,900)；另有左下8C旁'空中技巧场地'图标约(1430,1290)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "雪上技巧场地",
+   "name_en": "Moguls",
+   "number": "7B",
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "右侧，空中技巧场地下方灰色斜道约(2850,950)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "http://www.chonglihuaxue.cn/info.asp?id=169 (第三方旅行社整理, 日期2026-6-11; 编号/长度/坡度)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "坡面障碍地形公园",
+   "name_en": "Slopestyle Terrain Park",
+   "number": null,
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "山顶下方1A右侧白色地形公园约(2050,560)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "回转地形公园",
+   "name_en": "Slalom Terrain Park",
+   "number": null,
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "1F下方白色地形公园约(2000,690)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "初学者地形公园",
+   "name_en": "Beginner Terrain Park",
+   "number": null,
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "5号缆车上站下方网格区约(2420,1000)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "活动专属地形公园",
+   "name_en": "Activity Terrain Park",
+   "number": null,
+   "difficulty": null,
+   "type": "terrain_park/competition",
+   "on_map": true,
+   "map_location": "左下8D/8C终点附近紫色网格区约(1400,1330)",
+   "note": "赛事/地形公园场地，来源称赛事训练用基本不对外开放；难度未给出，未编造",
+   "source": [
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  },
+  {
+   "name_cn": "云顶&万龙连接道",
+   "name_en": "Genting Secret Garden & Wan Long Link Trails",
+   "number": null,
+   "difficulty": null,
+   "type": "link_trail",
+   "on_map": true,
+   "map_location": "右上山脊，6B上方两条通向画面外的蓝线，标签约(2610,300)",
+   "note": "通往万龙雪场的连接道，难度未标注",
+   "source": [
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)",
+    "sohu_official_2024-25_3200.jpg 图上标注(中英文名/编号/难度符号)"
+   ]
+  }
+ ]
+}
