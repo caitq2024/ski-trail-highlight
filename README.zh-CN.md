@@ -155,6 +155,6 @@ python3 scripts/vlm.py --image route_check/aranya_overview.png --prompt-file pro
 ## 致谢
 
 视觉风格参考了 Yihao（[Vincentwei1021](https://github.com/Vincentwei1021)）的 **[mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)**（MIT）里的风格卡：
-02 线条一笔画、12 Aurora 玻璃拟态、19 回形针贴纸、22 HUD/FUI。代码是另外独立实现的，详见 [ATTRIBUTION.md](ATTRIBUTION.md)。雪道图版权归各雪场所有。
+02 线条一笔画、12 Aurora 玻璃拟态、19 回形针贴纸、22 HUD/FUI。代码是另外独立实现的，详见 [ATTRIBUTION.md](ATTRIBUTION.md)。
 
-MIT © ski-trail-highlight contributors.
+MIT 许可 · Copyright (c) 2026 Tianqin Cai（[caitq2024](https://github.com/caitq2024)）。mg-styles-15 风格参考部分的版权仍属 Copyright (c) 2026 Vincentwei1021（MIT，见 [LICENSE-mg-styles-15](LICENSE-mg-styles-15)）。雪道图不在本仓库内，见 [ATTRIBUTION.md](ATTRIBUTION.md)。

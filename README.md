@@ -167,6 +167,6 @@ per page on a laptop. `--stills-only` previews take seconds.
 
 The visual language was designed from the style cards in **[mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)** by
 Yihao ([Vincentwei1021](https://github.com/Vincentwei1021)), MIT. The techniques used are 02 Line Art, 12 Aurora & Glass, 19 Sticker
-Explainer and 22 HUD/FUI; the code here is a separate implementation, and the details are in [ATTRIBUTION.md](ATTRIBUTION.md). Trail maps © their resorts.
+Explainer and 22 HUD/FUI; the code here is a separate implementation, and the details are in [ATTRIBUTION.md](ATTRIBUTION.md).
 
-MIT © ski-trail-highlight contributors.
+MIT License · Copyright (c) 2026 Tianqin Cai ([caitq2024](https://github.com/caitq2024)). The mg-styles-15 style references remain Copyright (c) 2026 Vincentwei1021 (MIT, see [LICENSE-mg-styles-15](LICENSE-mg-styles-15)). Trail maps are not part of this repo; see [ATTRIBUTION.md](ATTRIBUTION.md).

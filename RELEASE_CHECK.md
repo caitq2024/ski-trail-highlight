@@ -7,11 +7,12 @@ PAT='bedrock|anthropic|AKIA[0-9A-Z]{12,}|ABSK|sk-[A-Za-z0-9]{8,}|token|ec2-user|
 git ls-files -z | xargs -0 grep -nIiE "$PAT" | grep -v '^docs/preview/'
 ```
 
-一共 11 处命中，逐条看过，**都不是私有信息或凭证**：
+一共 14 处命中（不算 RELEASE_CHECK.md 自身，它里面写着检索词），逐条看过，**都不是私有信息或凭证**：
 
 | 命中 | 文件 | 结论 |
 |---|---|---|
 | `caitq2024` ×2 | README.md、README.zh-CN.md | 本仓库自己的 clone 地址，有意保留 |
+| `Tianqin Cai (caitq2024)` ×3 | LICENSE、README.md、README.zh-CN.md 的版权行 | 作者确认的版权人署名（2026-12-03），有意保留。除此之外，只有 mg-styles-15 的 Vincentwei1021 作为版权人出现（LICENSE-mg-styles-15、ATTRIBUTION.md、README 版权行） |
 | `RELEASE_CHECK.md` | README.md 目录表 | 文件名 |
 | `authorization=` 正则 | resorts/cuiyunshan/resort.json `url_regex` | 只是一条正则，用来在公开文章页里匹配图片链接；仓库里没有任何签名或 key。翠云山的图链带签名，所以运行时从页面上现抓 |
 | `Secret Garden` ×4 | genting 的 resort.json / trails.json / SOURCES.md | 雪场英文名「密苑」和官网域名 secretgardenresorts.com |
@@ -21,7 +22,7 @@ git ls-files -z | xargs -0 grep -nIiE "$PAT" | grep -v '^docs/preview/'
 
 - **没有**：Bedrock、Anthropic、AWS 的绑定、ARN、账号、内网 IP、`/home/...` 路径、`/efs` 路径、tmux 名，也没有任何 key 或 token。
 - 「Claude Code」只出现在说明 agent 兼容性的文字里，和 Codex、Cursor、OpenClaw 并列，没有绑定。
-- 人名：原 skill 里的作者名一律改成「作者」（脚本注释、JSON 备注、CHANGELOG、SOURCES）。键名 `on_tianqin_upload` 改成 `on_user_upload`，渲染不读这个键。
+- 人名：原 skill 里的作者名一律改成「作者」（脚本注释、JSON 备注、CHANGELOG、SOURCES）；只有 LICENSE 和 README 的版权行按作者要求署了 Tianqin Cai (caitq2024)。键名 `on_tianqin_upload` 改成 `on_user_upload`，渲染不读这个键。
 - 示例文案：`config/my_ski_log.example.yaml` 是作者已经公开发布的那支视频的原文，按 brief 允许保留。
 - 原 skill 里阿那亚旧截图上的小红书号已经隐去（只在 SOURCES.md 的文字描述里出现过），那张截图本身也不在仓库里。
 - 提交身份：`caitq2024 <167069970+caitq2024@users.noreply.github.com>`，是 GitHub 的 noreply 邮箱，没有用真实邮箱。
