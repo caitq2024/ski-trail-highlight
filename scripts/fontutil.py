@@ -23,6 +23,7 @@ _CANDIDATES = {
         _H + '/Library/Fonts/SourceHanSansSC-Bold.otf', '/Library/Fonts/SourceHanSansSC-Bold.otf',
         '/System/Library/Fonts/PingFang.ttc#0',
         'C:/Windows/Fonts/msyhbd.ttc', 'C:/Windows/Fonts/simhei.ttf',
+        '/usr/share/fonts/wqy-microhei/wqy-microhei.ttc', '/usr/share/fonts/truetype/wqy/wqy-microhei.ttc',
     ],
     'regular': [
         _H + '/.fonts/NotoSansCJKsc-Regular.otf', _H + '/.local/share/fonts/NotoSansCJKsc-Regular.otf',
@@ -34,6 +35,7 @@ _CANDIDATES = {
         _H + '/Library/Fonts/SourceHanSansSC-Regular.otf', '/Library/Fonts/SourceHanSansSC-Regular.otf',
         '/System/Library/Fonts/PingFang.ttc#0',
         'C:/Windows/Fonts/msyh.ttc', 'C:/Windows/Fonts/simsun.ttc',
+        '/usr/share/fonts/wqy-microhei/wqy-microhei.ttc', '/usr/share/fonts/truetype/wqy/wqy-microhei.ttc',
     ],
     'mono': [
         '/usr/share/fonts/adobe-source-code-pro/SourceCodePro-Medium.otf',
@@ -84,6 +86,16 @@ def find(role):
             return c
     for pat in sorted(glob.glob(_H + '/.fonts/*CJK*sc*' + ('Bold' if role == 'bold' else 'Regular') + '*')):
         return pat
+    if role == 'regular':
+        # fontconfig often maps "sans-serif:Regular" to a serif (Fang/Song) face; prefer the Regular sibling of
+        # whatever bold sans face was found (e.g. FandolHei-Bold -> FandolHei-Regular)
+        b = find('bold')
+        if b:
+            path, idx = split(b)
+            for old, new in (('Bold', 'Regular'), ('bold', 'regular'), ('Bd', 'Rg')):
+                sib = os.path.join(os.path.dirname(path), os.path.basename(path).replace(old, new))
+                if sib != path and os.path.isfile(sib):
+                    return sib
     return _fc_match(_FC[role], role != 'mono')
 
 
